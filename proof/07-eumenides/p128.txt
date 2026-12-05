@@ -1,0 +1,42 @@
+@page 128
+@speaker CHORUS
+’Tis not so black as spilling kindred blood.
+
+@speaker APOLLO
+Injurious hags, ye make of no account
+High Hera’s nuptial bond and Zeus’ troth-plight:
+Cypris the tenour of your pleading scoffs,
+%% FLAG: p. 128 (pdf 137) Everyman diff: 1924 "tenour" vs Everyman "tenor" [similar-word]
+That gives to men the dearest joys flesh knows.
+The marriage-bed a parcel is of Fate,
+Hedged by a holier law than all oaths else.
+If there be murder there, and thou relax,
+Not punish, nor bend thither an angry brow,
+I say, in law thou canst not ban Orestes.
+For I perceive ye burn with zeal ’gainst him,
+And show towards them a marvellous unconcern.
+Not so the Goddess when she tries the cause.
+
+@speaker CHORUS
+Not while Time lasts will I relinquish him.
+
+@speaker APOLLO
+Pursue him then and multiply thy travail.
+
+@speaker CHORUS
+Breathe no abridgement of my majesty.
+%% FLAG: p. 128 (pdf 137) Everyman diff: 1924 "abridgement" vs Everyman "abridgment" [similar-word]
+
+@speaker APOLLO
+Nay, were it tendered me I’d none of it.
+
+@speaker CHORUS
+Great art thou, ranked no lower than Zeus’ chair.
+Ha! I smell mother-blood! It leads me on
+To vengeance: I will hunt the miscreant down!
+@dir The Chorus rush out.
+
+@speaker APOLLO
+I will protect him, and draw him out of harm.
+Dreaded of men and feared in Heaven is the wrath
+Of him that sues for grace, if I forsake him.

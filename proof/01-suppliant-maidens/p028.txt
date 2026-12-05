@@ -1,0 +1,40 @@
+@page 28
+At cross-roads, that ye bring this seafarer
+To sit upon the hearths of the Holy Ones.
+
+@dir [Exit DANAUS with bodyguard.]
+
+@speaker CHORUS
+For him the word is spoken: let him go
+Since thou commandest it. But what of me?
+What shall I do, and where dost thou assign
+For me a place of safety?
+
+@speaker KING
+                            Leave thy branches
+Where thou art now as a token of distress.
+
+@speaker CHORUS
+I lay them where thy hand and tongue direct.
+
+@speaker KING
+Now thou art free to walk about this smooth
+And level lawn.
+
+@speaker CHORUS
+                  This lawn where all may tread?
+And how shall that protect me?
+
+@speaker KING
+                              Be content:
+’Tis not our purpose to expose thee here
+A prey for birds.
+
+@speaker CHORUS
+                  For birds? And what of foes
+More dangerous than serpents?
+
+@speaker KING
+                            Fair and softly!
+Thou see’st I speak thee fair.
+

@@ -1,0 +1,50 @@
+@page 144
+@speaker ORESTES
+I have my faith; my sire sends help from his
+grave.
+
+@speaker CHORUS
+What! Kill thy mother and put trust in
+ghosts!
+
+@speaker ORESTES
+She was aspersed with two-fold villainy.
+%% FLAG: p. 144 (pdf 153) Everyman diff: 1924 "two fold" vs Everyman "twofold" [hyphenation-1924]
+
+@speaker CHORUS
+How can that be? I charge thee, tell the
+court.
+
+@speaker ORESTES
+She slew her husband and struck down my
+father.
+
+@speaker CHORUS
+Thou liv’st; but she is quit by her bloody
+death.
+
+@speaker ORESTES
+Why did ye not hunt her while yet she lived?
+
+@speaker CHORUS
+She was not of one blood with him she slew.
+
+@speaker ORESTES
+Am I accounted of my mother’s blood?
+
+@speaker CHORUS
+Thou gory villain, was not thy body framed,
+Fed in her womb? Wilt thou deny thy mother?
+
+@speaker ORESTES
+Do Thou bear witness for me now; pro-nounce,
+%% FLAG: p. 144 (pdf 153) Everyman diff: 1924 "pro nounce," vs Everyman "pronounce," [hyphenation-1924]
+Apollo, if I slew her with just cause;
+For that ’twas done I have and do confess;
+But whether justly done or no, do Thou
+Give sentence, that the court may hear me plead.
+
+@speaker APOLLO
+To you, Athena’s great Consistory,
+Justly I’ll speak, and, withal, truthfully,
+For that I am a prophet and lie not.

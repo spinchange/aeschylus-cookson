@@ -1,0 +1,46 @@
+@page 39
+@speaker AGAMEMNON
+If some wise doctor had prescribed the rite,
+I would have vowed to do it.
+
+@speaker CLYTAEMNESTRA
+                What dost thou think
+Priam had done, if Priam had achieved
+The victory that’s thine?
+
+@speaker AGAMEMNON
+              Oh, he had trod
+Your sacrilegious purples.
+
+@speaker CLYTAEMNESTRA
+              Then fear not thou
+Man’s censure.
+
+@speaker AGAMEMNON
+      In the general voice resides
+A power not to be contemned.
+
+@speaker CLYTAEMNESTRA
+                Good lack!
+Unenvied never yet was fortunate!
+
+@speaker AGAMEMNON
+This is a war of words, a woman’s war;
+And yet a woman should not take delight
+In battle.
+
+@speaker CLYTAEMNESTRA
+’Tis a virtue that becomes
+Glory, in his triumphant hour to yield.
+
+@speaker AGAMEMNON
+While we stand here at odds, wilt thou pretend
+Thou carest for a victory so won?
+
+@speaker CLYTAEMNESTRA
+Nay, but thou shalt indulge me; thy consent
+Leaves thee my master still.
+
+@speaker AGAMEMNON
+                Have thine own way,
+Since nothing else contents thee. One of you

@@ -1,0 +1,42 @@
+@page 64
+@speaker CHORUS
+Go to: that thou art innocent of this blood
+What witness will avouch? Though, it may be,
+That Old Destroyer wove with thee the mesh.
+This bloody deluge, like an on-coming sea
+That may not halt until it makes the flood,
+Rolls its rough waves, with kindred-murder red,
+Till Justice lave the rank corruption bred
+Of that foul, cannibal roast of childish flesh.
+King, my king, how shall I weep for thee?
+      What shall my fond heart say?
+Thou liest in spider’s web-work; gaspingly
+In hideous death, the fleet life ebbs away!
+%% FLAG: p. 64 (pdf 73) Everyman diff: 1924 "fleet" vs Everyman "ficet" [different-word]
+      Woe, woe, that thou shouldst bow thy head
+      On this unkingly bed!
+By dagger-hand despatched and treason’s felony!
+%% FLAG: p. 64 (pdf 73) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar-word]
+
+@speaker CLYTAEMNESTRA
+Is he guile-free?
+      Hath he not slain
+His own, even my branch, raised up from him,
+Iphigeneia, wept with all my tears?
+      Ah, to the traitor, treachery!
+He hath discharged in blood his long arrears;
+  The measure he dealt is meted him again.
+  Then, let his big voice, in the dim
+  Darkness of Hell,
+  Sink low and sadly breathed;
+He hath his just quietus; this great quell
+Ripostes his stroke, who first the sword unsheathed.
+
+@speaker CHORUS
+Now like a weary wrestler
+  My fainting heart contends;
+Now that the house is falling,
+  Where shall I find me friends?
+
+But, oh, I fear, to whelm it
+  Red Ruin roars amain;

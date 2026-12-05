@@ -1,0 +1,36 @@
+@page 60
+@speaker CLYTAEMNESTRA
+I am no fool; you cannot touch me there;
+This shakes me not; I do but tell you that
+You know already. Whether you praise or blame
+Matters no jot. Look! This is Agamemnon;
+My sometime husband. Here’s the hand that hewed him;
+Was’t not well done? Is’t not a masterpiece
+Of Justice? Ay, admire it how you will,
+This is the fashion of it.
+
+@speaker CHORUS
+Woman, hast eaten some evil root,
+Or brewed thee drink of the bubbling sea,
+That thou hast nerved thee for this rite?
+A thousand voices shall hiss and hoot,
+%% FLAG: p. 60 (pdf 69) Everyman diff: 1924 "shall" vs Everyman "shail" [similar-word]
+A thousand curses thy soul shall blight,
+For the deed thou hast done this day!
+Thou hast cut off, cast down, and thou shalt be
+Thyself a castaway,
+A thing exorcised, excommunicate,
+A monster, loaded with thy people’s hate.
+
+@speaker CLYTAEMNESTRA
+Now, in the name of Justice thou hurl’st down
+Damnation and abhorrence on my head;
+But when need was, durst cast no stone at him,
+Who, with no more concern than for a beast
+Taken and slaughtered from a thousand flocks,
+Slew his own child, the darling of my womb,
+For witchery against the Thracian blow.
+Ought’st not thou rather for his wicked deed
+To have thrust him forth? You hear what I have done,
+And scowl, the truculent justicer! I’ll tell you
+This; I am ready for your threats; ’tis odds

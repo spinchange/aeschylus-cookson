@@ -1,0 +1,39 @@
+@page 138
+@speaker ATHENA
+Sir, what hast thou to answer touching this?
+Tell me thy land, thy lineage and all
+Thy griefs; and then speak in thine own defence,
+If that thou look’st for judgment; for that cause
+Harbourest at my hearth; all rites performed,
+A grave appellant, like Ixion old.
+Come, to all this make me your clear reply.
+
+@speaker ORESTES
+Sovran Athena, thou hast kept till last
+A grave misgiving I shall first dispel.
+I am no suppliant under ban; I come not
+To clasp Thine image with polluted hands.
+Proof mighty will I offer thereanent.
+By law the blood-stained murderer must be mute
+Till one with power to cleanse strike over him
+The sacrificial blood of sucking swine.
+Long since in homes not ours have we been purged
+With all due rites, dumb beast and running stream.
+Thus I resolve Thy doubt. By birth I am
+Argive; my sire—’tis well thou askest me—
+Was Agamemnon, Admiral of the sea,
+With whom thou didst dispeople Ilium,
+Yea, unstate Troy. Returned to his own house
+Foully he fell, by my black-hearted mother
+Cut down, ta’en, netted in the trammelling toils
+That bare grim witness of his bloody bath.
+I, then an exile, presently returned
+And killed my mother—I deny it not—
+In murderous revenge for my dear father.
+And Loxias with me is answerable,
+Who spake of torments dire to goad my heart,
+Except I dealt with them after their guilt.
+Judge Thou if I have justly done or no:
+Whate’er Thy doom, in Thee I rest content.
+%% FLAG: p. 138 (pdf 147) Everyman diff: 1924 "Whate’er" vs Everyman "What’er" [similar-word]
+

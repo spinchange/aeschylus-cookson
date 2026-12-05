@@ -1,0 +1,1708 @@
+# CHOEPHOROE
+@page 73
+
+@scene Argos: the Tomb of Agamemnon.
+@dir Orestes and Pylades.
+
+@speaker ORESTES
+O Chthonian Hermes, Steward of thy Sire,
+Receive my prayer, save me, and fight for my cause;
+For I am journeyed back from banishment,
+And on this mounded sepulchre I call
+On my dead sire to listen and give ear.
+
+This lock to Inachus for nurture; this
+For mourning.
+
+Father, I was not by to wail thy death
+Or with stretched hand despatch thine exsequies.
+%% FLAG: p. 73 (pdf 82) Everyman diff: 1924 "despatch" vs Everyman "dispatch" [similar-word]
+
+What’s this? Look you; what company of women
+With such ostent of sable stoles attired
+Moves on its way? What trouble’s in the wind?
+Hath some fresh sorrow fallen on the house?
+Or bring they these libations for my father,
+As my heart tells me, to appease the Shades?
+It cannot be aught else; there is my sister,
+Electra, walking with them, and she wears
+@page 74
+A woeful look. O Zeus, give me to venge
+My father’s murder, fight upon my side.
+Pylades, let’s withdraw; I would fain know
+What may this woman’s supplication mean.
+%% FLAG: p. 74 (pdf 83) Everyman diff: 1924 "" vs Everyman "I0 [They withdraw, and the CHORUS enters in ... rectangle about the altar. [18 words]" [Everyman-extra]
+@dir They withdraw, and the Chorus enter, with Electra;
+
+@speaker CHORUS
+  Forth from the house they bid me speed
+With graveyard-cups to pour and these ill-tuned
+Ungentle hands quick-throbbing drum-beat sent:
+  These cheeks in tender witness bleed,
+A fresh-turned fallow with a gleaming wound;
+And my heart’s bread is evermore lament.
+
+  I tore my robe of fair tissue
+And the poor rags, methought, with anguish cried,
+Being too linen-soft and delicate
+  To be so wronged; or as they knew
+They wrapped a breast where laughter long had died,
+Or wailed a new malignancy of Fate.
+
+  For terror wild with lifted hair
+Wrung from the soul of sleep, dark dream-adept,
+In the dead hour of night a cry aghast:
+  A shriek it was, a shrill nightmare
+That broke from the bower, and where we women slept
+In heaviness and sullen anger passed.
+
+  And they whose judgment can expound
+The meaning of such dreams let a great cry,
+The word of power that doth God’s word engage:
+@page 75
+  “Underneath the earth’s dark ground
+Are grieving spirits wroth exceedingly;
+And’tis against their murderers they rage.”
+
+And now with gifts wherein is no remede
+    I come these woes to ward;
+For, oh, Earth-Mother, thus in her sore need
+Woos pardon and peace a woman God-abhorred.
+How dare I breathe that word? Where shall be found
+Ransom for blood that’s drenched the ground?
+O hearth Calamity enwraps;
+O royal siege swift Ruin saps;
+What sunless glooms of Night inhearsed,
+By human horror held accursed,
+Darkeneth thee, thou house of pride
+For the deaths thy masters died?
+
+The sovran awe uncombated, unquelled,
+    That through the general ear
+Smote on the common heart, hath now rebelled;
+And yet, God wot, there are who fear.
+Our infirm flesh boon Fortune deifies;
+The man, grown God, high God outvies.
+But Judgment swings through her swift arc
+And censuring all doth poise and weigh:
+And she can set a soul in light,
+Or on the confine of the dark
+The lingering agony delay;
+Or whelm with elemental night.
+
+Blood, and more blood; ’tis drunk of the dark ground;
+  This earth, that bred it, kneads it in her clay,
+Till it become, indissolubly bound,
+  A Power, that shall itself arise and slay!
+@page 76
+Até with no hot haste to Vengeance spurs,
+  Though tireless in pursuit, once entered in;
+Still she adjourns; the Day of Doom defers,
+  Till there be full sufficiency of Sin.
+
+Who hath unlatched the door of chastity,
+  Enforcing there the bridal bliss embowered,
+Shall never turn again the golden key;
+  And ravished once is evermore deflowered.
+
+So, though all strains be affluent to one end,
+%% FLAG: p. 76 (pdf 85) Everyman diff: 1924 "strains" vs Everyman "streams" [similar-word]
+  Lucid and sweet to wash away the stain
+Of blood from guilty hands, they do but spend
+  Their onward-flowing clarity in vain.
+
+But I—the hard constraint of heaven
+Environing my city; driven
+From home, my portion slavery—
+If good or evil they debate
+Must smother up my bitter hate
+And be the mute of sovreignty.
+And yet behind my veil I weep
+My rightful master’s wasted days,
+And this hush sorrow on me lays
+The ache of winter’s frozen sleep.
+
+@speaker ELECTRA
+Bondmaids, the household’s rule and regimen,
+Since in this office ye are postulants
+With me, I pray you counsel me herein.
+What shall I say when these kind cups I pour?
+How find fair words to vow them to my sire?
+‘Love’s gift to love’,—Shall I commend them so?
+@page 77
+‘Husband from wedded wife? ‘Oh, not from her,
+Not from my mother; I should want for that
+A tongue of brass; I have no form of prayer
+To pour these offerings on my father’s grave.
+Or shall I come with customary terms
+And ask a blessing on their heads that sent
+These garlands; for fair deeds fair recompense?
+Or, in dishonouring silence, as my father
+Perished, drain out the drench for Earth to drink,
+And get me hence; like one that casts out filth
+Fling the crock from me with averted looks?
+Resolve me, friends, that you may share my blame;
+We live in a community of hate;
+Hide not your heart’s deep thoughts for any fear;
+The thing determined waiteth for the free
+And him that’s at another’s beck and nod.
+Know you a better way acquaint me with it.
+
+@speaker CHORUS
+Awful as altar is thy father’s tomb;
+%% FLAG: p. 77 (pdf 86) Everyman diff: 1924 "thy" vs Everyman "they" [similar-word]
+And at thy bidding I will speak my mind.
+
+@speaker ELECTRA
+Speak by that awe thou ow’st his sepulchre.
+
+@speaker CHORUS
+Pour on; but ask good things for all leal souls.
+
+@speaker ELECTRA
+  Which of my friends be they? how shall I name them?
+
+@speaker CHORUS
+Thyself, and, after, all that hate Aegisthus.
+
+@speaker ELECTRA
+  Then shall I offer prayer for thee and me?
+
+@speaker CHORUS
+I see thy heart instructs thee how to pray.
+
+@speaker ELECTRA
+And add no name beside?
+
+@page 78
+@speaker CHORUS
+                Remember yet
+%% indent capped at 8 em (print: about 11 em)
+Absent Orestes in thine orisons.
+
+@speaker ELECTRA
+  Oh, well admonished! Excellently said!
+
+@speaker CHORUS
+Mindful of them that did the deed of blood,—
+
+@speaker ELECTRA
+What then? pray on and I’ll pray after thee.
+%% FLAG: p. 78 (pdf 87) Everyman diff: 1924 "I’ll" vs Everyman "PI" [different-word]
+
+@speaker CHORUS
+Ask that on them, carnal or ghostly,come—
+%% FLAG: p. 78 (pdf 87) Everyman diff: 1924 "ghostly,come" vs Everyman "ghostly, come" [run-together-1924]
+
+@speaker ELECTRA
+  Doomster or doom’s executant?
+
+@speaker CHORUS
+                A stern
+%% indent capped at 8 em (print: about 13 em)
+Avenger; ’twill suffice; ask nothing more.
+
+@speaker ELECTRA
+Is that a holy thing to ask the Gods?
+
+@speaker CHORUS
+Nay, how should it not be a holy thing
+With evil to reward an enemy?
+
+@speaker ELECTRA
+Great Herald of the Heights and Deeps, be thou
+My helper, Chthonian Hermes; cry for me,
+And bid the Spirits of the Depths give ear,
+That are the Stewards of my father’s house.
+Cry to the Earth that brings forth life and then
+Of all she nursed receives again the seed.
+I will pour these libations to the Shades,
+Saying, “O Father, have compassion on me
+And on Orestes; how shall we bring him home?
+We are sold for a price; yea, she that gave us birth
+Hath dispossessed us, taken to her bed
+Aegisthus, with her guilty of thy blood.
+I’m but a slave; banished Orestes hath
+@page 79
+No portion of thy substance; with thy labours
+They go apparelled in their insolence.
+I pray, not knowing how it shall befal,
+%% FLAG: p. 79 (pdf 88) Everyman diff: 1924 "befal," vs Everyman "befall," [similar-word]
+Orestes may come home: hear me, my father!
+And for myself I ask a purer heart
+Than hath my mother and more innocent hands.
+This for ourselves; but on our enemies
+I pray Avenging Justice may rise up
+And hew them down, even as they hewed thee.
+And so, betwixt my prayers that ask good things
+Stands this, that imprecates evil on their heads.
+For us send benedictions, by the help
+Of Heaven and Earth and Justice Triumphing.”
+Now I pour out these cups, which you must wreathe
+With customary crownets of your cries,
+Chanting the dismal pæan of the dead.
+
+@speaker CHORUS
+Fall, perishable tears, with plashing sound;
+Fall for our fallen lord;
+And, while the abominable cup is poured,
+The rite confound;
+The good avert,
+And, to the miscreant’s hurt,
+The evil bring to pass,
+And, though death dull thy soul and deaf thine ear,
+Hearken, O King; majestic shadow, hear!
+      Alas! Alas! Alas!
+Oh, for the armed deliverer;
+The wielder of a mighty spear;
+The archer that shall bend against the foe,
+Till horn meet horn, the Scythic bow,
+Or, foot to foot and face to face,
+Beat caitiffs to the earth with huge, self-hafted mace!
+
+@page 80
+@speaker ELECTRA
+  Dark Earth hath drunk her potion; in his grave
+My father hath it now. But hear what’s strange
+And passing strange.
+
+@speaker CHORUS
+          Speak, I implore thee! Speak!
+For, oh, my fearful heart is wildly stirred!
+
+@speaker ELECTRA
+  Here is a lock of hair; laid on the tomb.
+
+@speaker CHORUS
+Whose? What tall youth’s? Or what deep-girdled girl’s?
+
+@speaker ELECTRA
+  Why, only look; it is not hard to guess.
+
+@speaker CHORUS
+I’m an old woman, and shall youth teach me?
+
+@speaker ELECTRA
+There’s none would shed a hair for him but I.
+
+@speaker CHORUS
+Yea, foes are they should mourn with shaven head.
+
+@speaker ELECTRA
+  ’Tis like; a feather of the self-same wing—
+
+@speaker CHORUS
+Whose hair is’t like? I am on thorns to know.
+
+@speaker ELECTRA
+’Tis very like the hair of mine own head.
+
+@speaker CHORUS
+Not young Orestes’ gift in secret brought?
+
+@speaker ELECTRA
+  It is a tendril of that vine, I swear.
+
+@speaker CHORUS
+It is? But how dared he adventure hither?
+
+@page 81
+@speaker ELECTRA
+  ’Twas sent, this shearling of his filial love.
+
+@speaker CHORUS
+That’s no less worth my tears to think that he
+Will never again set foot in his own land.
+
+@speaker ELECTRA
+  To me it is the surging of a sea
+Bitter as gall; an arrow through my heart.
+These tears are but the thirsty thunder-drops
+Escaped from unwept deluges; the flood
+Is yet to come. Who else that’s native here
+Could show the fellow to this goodly tress?
+Nor was it clipped by her that murdered him;
+’Tis not my mother’s: what a name is that
+For her that hates her own and denies God!
+But howsoe’er by this and that I vow
+This shining jewel is my best beloved,
+Orestes’ own, I am beguiled by hope.
+Oh me!
+Would it had sense; a voice to make report
+That I be shook no longer to and fro,
+But roundly bid to curse and spew it from me,
+If ’tis indeed shorn from a murderer’s head;
+Or that ’twould prove its kin and with me mourn,
+%% FLAG: p. 81 (pdf 90) Everyman diff: 1924 "Or" vs Everyman "Of" [different-word]
+This grave’s bright ornament, my father’s pride.
+But, when we call upon the Gods, they know
+By what great storms, like mariners at sea,
+We are tossed and whirled. And, if they mean to save,
+Then from small seed a mighty stem may grow.
+Ha! Here are footprints! here is double proof!
+Look! They are like! They tally with mine own!
+Nay, there’s a pair,—each in outline distinct!
+He hath been here with some companion!
+Heel, length of tendon, all agrees with mine.
+The hope within me struggles to be born,
+And I am crazed until it come to birth.
+
+@page 82
+@speaker ORESTES
+@dir (disclosing himself)
+Henceforth pay fruitful vows to the good Gods
+For answered prayer.
+
+@speaker ELECTRA
+            Wherefore stand I now
+So high in heaven’s favour?
+
+@speaker ORESTES
+                Thou hast sight
+%% indent capped at 8 em (print: about 9 em)
+Of that which thou didst pray so long to see.
+
+@speaker ELECTRA
+Know’st thou whom my soul craves of all the world?
+
+@speaker ORESTES
+I know thy heart is woe for Orestes.
+
+@speaker ELECTRA
+How have my prayers prospered?
+
+@speaker ORESTES
+                Here am I;
+%% indent capped at 8 em (print: about 14 em)
+No further seek; for I am all thou lov’st.
+
+@speaker ELECTRA
+Sir, art thou come to take me in a snare?
+
+@speaker ORESTES
+An if I do, I plot against myself.
+
+@speaker ELECTRA
+I fear you mean to mock my misery.
+
+@speaker ORESTES
+I jest at mine, if yours can make me merry.
+
+@speaker ELECTRA
+Art thou indeed Orestes?
+
+@speaker ORESTES
+                You are slow
+%% indent capped at 8 em (print: about 10 em)
+To know me when you see me face to face;
+And yet this snip of hair could give you wings;
+@page 83
+And when you looked upon it you saw me;
+A footprint of your make was proof but now.
+Come, put the shorn tress to the shaven head;
+Look at this stuff; ’tis of your loom; your spathe
+Smoothed it; you broidered this brave brede of beasts.
+Refrain thy heart, lest joy unhinge thy wits:
+For our dear kin are our most mortal foes.
+
+@speaker CHORUS
+Thou darling of thy father’s house; sole hope
+Of saving seed, watered with many tears! many.
+%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "many." vs Everyman "" [1924-extra]
+Now show thy mettle; win back thine own home.
+
+@speaker ELECTRA
+Thou eye that centres all sweet thoughts; four selves
+Composed in one; for there is none but thee
+Left to call father, and the tender love
+That was my mother’s, ere she earned my hate,
+Yearns all to thee; and all I felt for her
+Twin-sown with me and pitilessly slain;
+And ever my true brother; my one name
+Of awe; may Power and Justice be with thee
+And Zeus, the greatest of the trinity.
+
+@speaker ORESTES
+Zeus, Zeus, be perfect witness of these woes.
+Lo, the young eagles desolate: their sire
+Dead in the tight-drawn knot, the twisted spire
+%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "spire" vs Everyman "coils" [different-word]
+Of a fell viperess. Orphans are we
+And faint, unfed; unable for the prey
+Our father took and to our eyrie bear—
+%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "bear" vs Everyman "bare" [similar-word]
+So stand I in thy sight; so standeth she,
+%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "standeth" vs Everyman "" [1924-extra]
+%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "" vs Everyman "stands," [Everyman-extra]
+The sad Electra; fatherless children both;
+And either’s home is outcast homelessness.
+The young of him, Thy sacrificial priest,
+A mighty honourer of Thine, if Thou
+@page 84
+Cut off, what hand will such rich guerdon give?
+And if the eaglets Thou destroy, there’s none
+To send and show Thy tokens among men;
+This royal stem if it be quite consumed
+Steads not Thy altars when fat bulls are slain.
+Tend it; and out of nothingness exalt
+A house that seemeth rased even with the ground.
+%% FLAG: p. 84 (pdf 93) Everyman diff: 1924 "rased" vs Everyman "razed" [similar-word]
+
+@speaker CHORUS
+Oh, you salvation of your father’s house,
+Hush; or some rogue, sweethearts, will hear of this
+And with his pick-thank tongue carry the tale
+To our cursed masters, whom I pray to God
+I may see fry in bubbling pinewood blaze!
+
+@speaker ORESTES
+Great Loxias’ word shall never play me false,
+That bade me hold upon my perilous way,
+Entoning high, and horrors freezing cold,
+To make hot livers lumps of ice, forth-telling,
+If I tracked not my father’s murderers
+As they tracked him, nor took my full revenge
+With brute, bull-fury gold cannot allay:
+My life must answer for it, charged with all
+Afflictions that can rob us of our joy.
+Of death in life, earth’s sop to malice old,
+He with dread voice in our frail hearing told;
+As, foul serpigoes cankering the flesh,
+Gnawing the native wholesomeness away,
+Till all be furred with the white leprosy.
+Next, of the Haunting Furies, conjured up
+To take full vengeance for a father’s blood,
+Seen in the dark, with horrible amaze
+Of eyes at stretch and twitch of tortured brows;
+And that black arrow winged by pining ghosts
+Of murdered kindred, madness and wild fear
+Shaped on the night to harry and hound him forth,
+Raw with the excommunicating scourge.
+@page 85
+He tastes not of the loving cup; none spills
+With him the red wine in the banquet-hall;
+The sightless spirits of his father’s wrath
+Forbid him every altar; none will house
+Nor lodge with him; all sweet civilities
+Denied, and no man he may call his friend,
+He dies at last, death in each part of him,
+A mummied wretch, embalmed in rottenness.
+Well, should I hearken to these oracles?
+If I do not, the deed is yet to do.
+All impulses concur to one great end;
+A God’s commands, grief for my father, loss
+Of all that I am heir to, shame and scorn
+That that most famous breed in all the world,
+High hearts that humbled Troy, my noble Argives,
+Should knee it, like knaves, to a pair of women;
+For he is not a man; or if he be
+The man he is he passing soon shall see.
+
+@speaker CHORUS
+Ye Mighty Destinies, march on,
+God with you, till the goal be won
+Where Justice’ face is set.
+‘To tongue of gall the bitter word,’
+Loud is the voice of Vengeance heard,
+When she exacts the debt.
+‘To dagger-hand the dagger-law,’
+‘The doer quit,’—’tis an old saw
+Whose salt hath savour yet.
+
+@speaker ORESTES
+O father, father of our woe!
+How can I serve thee now by word or deed?
+From this far world what homing wind shall blow
+Where the Eternal Anchors hold thee fast?
+    There thy long day is night:
+And at this gate of death where thou hast passed,
+Our grief that are of Atreus’ royal seed
+Is all thou hast of glory and delight.
+
+@page 86
+@speaker CHORUS
+Child, the proud spirit of the dead
+Succumbs not to the ravening tooth of fire.
+Their passions work, when life is fled:
+    The mourner’s wail
+Discovers him that did the wrong.
+And lamentation for a murdered sire
+A hunter is, that rallies to the trail
+    All dogs that e’er gave tongue.
+
+@speaker ORESTES
+Harken then, father, our lament,
+%% FLAG: p. 86 (pdf 95) Everyman diff: 1924 "Harken" vs Everyman "Hearken" [similar-word]
+While at thy mounded tomb our salt tears flow;
+An alternating song, of sad concent,
+Dirged by thy children; suppliants that crave
+Access to thee; banned, both, from thy high hall,
+Met at the common refuge of thy grave.
+What’s here of good? Where’s aught that is not woe?
+And is not Doom the master of us all?
+
+@speaker CHORUS
+But God can touch the broken strings To melody divine;
+And for this unrejoicing round,
+The burden of sepulchral ground,
+In the high banquet-hall of kings
+    Blithe song bring in new wine.
+
+@speaker ORESTES
+Oh, if ’neath Ilium’s wall,
+Gashed by some Lycian spear,
+Father, thou hadst fall’n in fight,
+Then hadst thou left thy house great praise,
+And to thy children in the public ways
+Honour in the eyes of all.
+Then thine had been a sepulchre
+Builded of many hands beyond the sea,
+And easy would our burden be,
+And all its weight of earth how light!
+
+@page 87
+@speaker CHORUS
+  And in the Kingdom of the Dark,
+Welcome wert thou to souls that nobly died;
+    A lord of majesty and mark,
+        The cupbearer
+Of Hell’s vast Thrones; for while thou yet hadst
+      breath
+Thou wast a King; and, in that Kingdom wide,
+Next them that the huge orb of Fate upbear,
+    Their rod and sceptre Death!
+
+@speaker ELECTRA
+No, not on Troy’s far plain
+Would I have thee lie, interred,
+Where Scamander’s waters flow,
+With meaner men that fell to the spear,
+But none, oh, none, that was thy peer.
+Death should have first thy murderers slain;
+And, haply, we had heard
+Some far-off rumour of their dying,
+And never ate the bread of sighing
+Nor tasted of this cup of Woe.
+
+@speaker CHORUS
+Thy tongue, child, tells of things more worth Than any weight of gold,
+%% FLAG: p. 87 (pdf 96) Everyman diff: 1924 "tongue," vs Everyman "tongve," [similar-word]
+    Or aught of fabled bliss that’s told
+Of that far bourne beyond the bright North Star.
+So may’st thou range in fancy uncontrolled;
+But our hard hands scourge this unfeeling earth,
+And at the massy gate fast shut of old
+The summons knocks where our sole helpers are.
+They lift not white hands at heaven’s judgment-bar
+Who triumph now, under God’s malison;
+Yea, and by this the children’s cause is won.
+
+@speaker ORESTES
+Oh, ’twas fledged, that word, it clave
+The dull ear that sleeps in the grave.
+%% FLAG: p. 87 (pdf 96) Everyman diff: 1924 "dull" vs Everyman "duil" [similar-word]
+@page 88
+Zeus, O Zeus, if Thy command
+Conjures from the Deeps below
+Ghostly Vengeance, footing slow,
+Stretching forth an arm to gripe
+Sinful soul and felon hand,
+Evil lendings, fully ripe,
+Loan and interest shall have.
+
+@speaker CHORUS
+Oh, to rend the air with a shout
+When in their blood they lie,
+The woman and her mate!
+    What wing of Deity
+Hovers about me and about?
+I cannot hide this huge unrest;
+    My spirit passionate
+Doth like a straining vessel breast
+    The bitter blast of hate!
+
+@speaker ELECTRA
+And when will Zeus, the strong Godhead,
+Grasp the bolt with grapplings dread
+To cleave their climbing crests amain?
+%% FLAG: p. 88 (pdf 97) Everyman diff: 1924 "" vs Everyman "Cia AESCHYLUS: PLAYS" [Everyman-extra]
+May firm affiance keep our land;
+I sue for nothing at God’s hand
+But that after oppression long
+Justice walk the world again.
+Hear, Earth; and all the Chthonian throng
+Throned in the darkness of the dead!
+
+@speaker CHORUS
+It is the Law; when man’s blood falls
+    Man’s blood shall pay full cess:
+With ‘Haro! Haro! ‘Murder calls
+    God’s fell Erinyes,
+And in some late succeeding age
+    For souls slain long ago
+Fresh horrors mount the bloody stage
+    For blacker deeds of woe.
+
+@page 89
+@speaker ORESTES
+Oho! O heigh! Ye dim Dominions!
+Princedoms of Death! Ye potent malisons
+Of murdered men! Behold and see
+Of Atreus’ noble tree
+The poor, the pitiful, the last
+Scantling, from home and kingly state outcast!
+Hear us, O Zeus, for we have none but Thee!
+
+@speaker CHORUS
+I listen and tremble; thy cry of dole Fevers my heart; anon
+  Faint for wan hope am I;
+It thicks my blood, it clouds my soul,
+  Thy passing piteous cry!
+    But when the fit is gone,
+And my fixed heart is firm to dare,
+Pain stands far off; and calm and fair
+    And cool the brightening sky.
+
+@speaker ELECTRA
+How move the dead? How prosper in our plea?
+Oh, what can wring them like our misery!
+This cloud that overhangs
+Our house, these parent-pangs?
+Traitress! She could fawn and glose,
+But she can never cheat us of our woes;
+We are her children and have wolfish fangs.
+
+@speaker CHORUS
+I beat to the sound of the Arian dirging,
+  Yea, to the Kissian wailer’s cry;
+  With wild hands lifted high and high,
+Clashing and clutching and tossing and surging; Faster, faster, never ending;
+A tempest of blows on my head descending;
+And the noise, like a hammer, dinned through my brain;
+  A passion of Sorrow, a tumult of Pain!
+
+@page 90
+@speaker ELECTRA
+Oh, mother, deep in all
+  Damnation! Oh, remorseless enemy!
+A king borne out to unkind burial,
+    No liegeman by!
+A husband thrust in his grave, and none
+  To wail or weep or chant an orison!
+
+@speaker ORESTES
+Ha! Did she use him so despitefully?
+  She shall aby full dearly her despite!
+  With Heaven to help and hands to smite,
+I’ll slay her in her blood and die!
+
+@speaker CHORUS
+Hacked like a thief, by her that felon-wise
+  Graved him; in her cold malice, that his doom
+  Might insupportably thy days consume;
+These were thy father’s last death-agonies.
+
+@speaker ELECTRA
+They would have none of me; humbled and chidden,
+  Like a pestilent hound, a cur unwhipped,
+  Closeted up in the castle-crypt;
+There in the kennelled darkness hidden
+  Freelier flowed my secret weeping
+  Than ever careless laughter leaping
+When the world was gay and my heart was light.
+Brother, my wrongs in thy memory write!
+
+@speaker CHORUS
+Let that thy courage brace,
+Like steel-drilled marble, mortised and made one
+  With thy calm heart’s unshaken base.
+      What’s done is done:
+But stick not till Expectancy behold
+The sequel: on; be firm as thou art bold.
+
+@speaker ORESTES
+Father, be with us! Father, thee I call!
+
+@page 91
+@speaker ELECTRA
+And I with heavy heart and streaming eyes!
+
+@speaker CHORUS
+And all our many voices sound as one! Rise, oh, rise,
+    And feel the sun:
+Be with us ’gainst the common enemy of all!
+
+@speaker ORESTES
+Plea shall encounter Plea, Power grapple Power!
+
+@speaker ELECTRA
+The righteous cause, ye Gods, judge righteously!
+%% FLAG: p. 91 (pdf 100) Everyman diff: 1924 "righteously!" vs Everyman "righzeously!" [similar-word]
+
+@speaker CHORUS
+I listen, and I shudder while ye pray: Destiny
+    Abides alway,
+But prayer can hasten on the inevitable hour!
+
+@speaker ORESTES
+Oh, heritage of Grief! Incarnate Woe!
+Oh, Bloody Hand of Doom that jars the strings!
+Now is the voice of melody brought low!
+
+@speaker ELECTRA
+Oh, how they grate, these harsh chords Sorrow wrings!
+
+@speaker ALL
+Pang on pang, and throe on throe!
+
+@speaker ORESTES
+Within there is no styptic for this wound,
+And the wide world is powerless to aid;
+By our own hands our safety must be found,
+
+@speaker ELECTRA
+Fury with fury, blood in blood be stayed.
+
+@speaker ALL
+This is our hymn to the Gods Earth-bound.
+
+@speaker CHORUS
+Hear, ye Earth-dwellers all, that have
+@page 92
+Power and bliss beyond the grave!
+The seed of Childhood succour and save!
+
+@speaker ORESTES
+Father, by thy unkingly death, grant me
+In thy high house lordship and mastery!
+
+@speaker ELECTRA
+Take away my rebuke, let not men say, ‘Behold,
+Aegisthus’ chattel, marketed and sold!’
+
+@speaker ORESTES
+Then, as our fathers used, feasts shall be spread
+For thee; else at the banquets of the Dead
+Among the steaming bakemeats thou shalt pine.
+
+@speaker ELECTRA
+And of my rich dower, plenished from thy store,
+To thee refreshing draughts my cup shall pour;
+First of all sepulchres I will honour thine.
+
+@speaker ORESTES
+Earth, grant our sire our combat sore to see!
+
+@speaker ELECTRA
+Give, Persephassa, beauteous victory!
+
+@speaker ORESTES
+Think, father, of the bath, thy life-blood dyed.
+
+@speaker ELECTRA
+Think of the cunning net, the deep and wide!
+
+@speaker ORESTES
+In gyves, no smith e’er hammered, caught and bound!
+
+@speaker ELECTRA
+Veilings of Shame about thee, treason-wound!
+
+@speaker ORESTES
+Doth not that sting thee, rouse thee from thy bed?
+
+@page 93
+@speaker ELECTRA
+Wilt not lift up thy well-beloved head?
+%% FLAG: p. 93 (pdf 102) Everyman diff: 1924 "beloved" vs Everyman "belovéd" [similar-word]
+
+@speaker ORESTES
+Bid Justice rise and battle for thine own;
+Or let us close with them, as thou wast thrown,
+If thou wouldst quell their might that dealt thee doom!
+
+@speaker ELECTRA
+Hear this last cry, my father, hear and save!
+Lo, the young eagles gather at thy grave;
+Pity the man-child and the woman’s womb!
+
+@speaker ORESTES
+Let not this seed of Pelops be destroyed!
+For then, in spite of Death, thou art not dead.
+
+@speaker ELECTRA
+Children are voices that shake off the lethe
+Of drowsy Death; yea, floats, whereby the thread
+And thin-wove line of Being is up-buoyed
+Above the swallowing gulfs that yawn beneath.
+
+@speaker ORESTES
+Hear for thy sake the voice of our despair;
+Thou sav’st thyself if thou receive our prayer.
+
+@speaker CHORUS
+Right well have ye discoursed your argument,
+Fit homage to an evil fate unmourned.
+And now, since thou hast nerved thee for the act,
+Dare it, and put thy Fortune to the touch.
+
+@speaker ORESTES
+So shall it be; ’tis nothing from my course
+To ask the meaning of these cups, and why
+Her after-scruple tends a cureless sorrow.
+Is Death a simpleton that she dares make
+Such poor amends? What shall I think of these
+Sorry bestowals for her huge offence?
+Why, if a man should lavish all he has
+For one least drop of blood, ’twere labour lost.
+I prithee, if thou can’st, enlighten me.
+
+@page 94
+@speaker CHORUS
+Son, I was there; she was so shook with dreams
+And terrors of the night, her wicked heart
+So scared, she tremblingly despatched these cups.
+%% FLAG: p. 94 (pdf 103) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar-word]
+%% FLAG: p. 94 (pdf 103) Everyman diff: 1924 "" vs Everyman "K" [Everyman-extra]
+
+@speaker ORESTES
+Told she her dream?
+
+@speaker CHORUS
+        She did; ‘Methought ‘she cried
+‘I was delivered of a viper!’
+
+@speaker ORESTES
+                Well,
+%% indent capped at 8 em (print: about 9 em)
+Finish thy story.
+
+@speaker CHORUS
+      Then, as ’twere a child,
+She hushed and wrapped it up in cradle-clothes.
+
+@speaker ORESTES
+And what meat craved the dragon-worm new hatched?
+
+@speaker CHORUS
+She gave it her own breast, ay, in her dream.
+
+@speaker ORESTES
+Did she so? Then I warrant her paps are sore.
+
+@speaker CHORUS
+It milked her, and sucked out the curded blood.
+
+@speaker ORESTES
+There was a meaning in this vision.
+
+@speaker CHORUS
+She cried in her sleep and started broad awake.
+And all the palace-lamps, that hung blind-eyed
+In darkness, blazed up for the mistress’ sake.
+And, presently, she sends these loving-cups;
+She thinks them surgery for distempered thoughts.
+
+@page 95
+@speaker ORESTES
+O parent earth, sepulchre of my father,
+Answer my prayer and make this dream come true!
+In my interpretation all coheres.
+For, look you, if the asp came whence I came,
+If it was wound in swaddling clothes, and gaped
+With mumbling mouth about the breast that nursed me,
+And mingled mother-milk with curded blood,
+By this, and by her shriek that saw the dream,
+Then, as she gave suck to a devilish thing,
+She dies in her blood; and I am dragon-fanged
+To kill her as the dream would have me do.
+
+@speaker CHORUS
+Oh, good; your reading of it contents me well;
+And Heaven fulfil it; but give us first some clew:
+Which shall be actors here and who look on.
+
+@speaker ORESTES
+In sooth, a simple story: she must within,
+And it shall be your charge to cloak my plot.
+So, as their treason slew a royal man,
+They may be tricked and the same noose they rove
+Strangle themselves, even as Loxias spake,
+Apollo, Prince and Prophet ne’er found false.
+My guise a traveller, all my traps complete,
+With Pylades here I’ll to the palace-gates,
+As a friend of the house,—trusty—oh, true as steel!
+And he and I will talk Parnassian,
+Mimic the parle of Phocis for the nonce.
+’Tis like enough their varlets will not smile
+A welcome, there’s such devilment within.
+No matter; we will wait; and passers-by
+Will say ‘How comes it Ægisthus denies
+A stranger, if he be not gone abroad?’
+But once across the threshold of the court,
+And if I find him on my father’s throne,
+@page 96
+Or he come anon and look me in the face,
+Hell gapes for him, down drop his dastard eyes,
+Ere he can quaver ‘What’s your country? ‘I
+Will spit him on my sword a carcase for crows.
+And then Erinys, that stints not her cups,
+Shall quaff full healths of slaughter unallayed.
+Go, sister; have an eye to all within,
+That nothing in our business go agley.
+@dir (To the Chorus)
+And see that ye offend not with your tongue;
+Speak, or say nothing, as occasion serves.
+@dir (To Pylades)
+Hither to me: second me with thine eye;
+Put mettle in my heart and point my sword.
+@dir Exeunt Orestes and Pylades.
+
+@speaker CHORUS
+The tribes of earth are fierce and strong;
+And in the arms of ocean throng
+The monster enemies of man:
+From highest heaven’s noonday throne
+Flashes and falls the thunderstone
+On four-foot beast and feathered clan;
+Yea, and remember the hurricane
+With his cloak of wrath outblown.
+
+But the pride of man’s spirit what tongue can tell,
+Or woman’s unruly desires, that fell
+And hungry flock that feed on death?
+These lawless yearnings of the blood
+That master wanton womanhood
+Corrupt sworn truth with venal breath
+%% FLAG: p. 96 (pdf 105) Everyman diff: 1924 "truth" vs Everyman "troth" [similar-word]
+And break the bond that comforteth
+Man and beast in field and flood.
+@page 97
+Is that a fetch of thought beyond thy wing?
+Learn of the plot that ill-starred Thestias fired,
+And her own child’s untimely death conspired, Casting into the flame
+The rusty brand, of his nativity
+Prime comrade and coeval, numbering
+His minutes, from that hour when with a cry
+    Forth from her womb he came
+To the last day appointed him to die.
+
+Or wist ye not of the girl-murderess
+Whose infamy yet lives in legend old?
+That for a carcanet of Cretan gold,
+    King Minos’ gift, by foes
+Suborned, delivered up a well-loved head?
+Stealing from Nisus the immortal tress,
+What time—Oh, heart of dog!—in his noon-bed
+Breathing he lay in deep repose;
+And Hermes drew him down among the dead.
+
+But since old sorrows I recall
+  That suck no balm from honeyed shower,
+Pour out to brim the cup of gall
+  The sanguine wine of wedlock sour.
+      Oh, bid them from thy hall
+      And bid them from thy bower
+These dark imaginings of woman’s wit
+      Against her warrior,
+Whose mien the foe with darkness smit,
+      The majesty of war.
+Bright shines the hearth were no fierce passions throng
+%% FLAG: p. 97 (pdf 106) Everyman diff: 1924 "were" vs Everyman "where" [similar-word]
+And woman’s valour when she shrinks from wrong.
+
+So in the roll of antique time
+  Her primacy black Lemnos bears;
+@page 98
+Her shame is cried in every clime;
+  And all that horror dreads or dares
+      Of that cursed Lemnian crime
+      The sable likeness wears.
+She feels the ache of God’s most grievous ban:
+      And her despiséd race
+Under the general scorn of man
+      Is gone to their own place.
+That which displeases God none holds in awe;
+What cite I here that contradicts His law?
+
+There is a sword, whose biting thrust
+God’s Law drives home; plunged to the hilt
+Clean through the naked heart; for guilt
+Lies not down-trodden in the dust
+That men may trample as of right
+On all that’s holy in God’s sight.
+
+Now Justice’ anvil standeth fast;
+The Armourer, Doom, beats out her blade;
+Within is privily conveyed
+A Child that quits the bloody past;
+That true-born Child Erinys brings;
+Dark are her deep imaginings.
+
+@scene Before the Palace. Orestes and Pylades. Chorus.
+
+@speaker ORESTES
+Boy! Boy! Do you hear me knock? What, boy, I say!
+Who’s there? Open, if in Aegisthus’ halls
+Be welcome for a stranger.
+
+@page 99
+@speaker DOORKEEPER
+                Ay, have done!
+%% indent capped at 8 em (print: about 11 em)
+I hear ye. What’s your country, and whence come you?
+
+@speaker ORESTES
+Announce me to your masters; I bring news
+Meant for their ear. And set about it quickly;
+For now the chariot of night comes on
+Darkling; it is the hour when travel casts
+Anchor in hostelries and roadside inns.
+Let one of charge and consequence come forth,—
+Some worthy dame,—or, stay, a man were best;
+For then nice manners need not overcast
+Frank speech; a man is to his brother man
+Open in converse, free without offence.
+
+Clytæmnestra appears at the Palace-door with Electra.
+
+@speaker CLYTAEMNESTRA
+Sirs, what’s your will? Here is such entertain-ment
+%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "entertain ment" vs Everyman "entertainment" [hyphenation-1924]
+As fits my house; warm baths, an easy couch
+For tired limbs, and looks of honest welcome.
+But if there’s graver business to despatch,
+%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "despatch, That’s" vs Everyman "dispatch, That ’s" [phrase]
+That’s men’s concern and they must hear of it.
+
+@speaker ORESTES
+I come from Phocis; I am a Daulian;
+And on the road with mine own merchandise
+To Argos here, which is my journey’s end,
+A man to me unknown, as I to him,
+Met me, enquired my way and told me his;
+%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "enquired" vs Everyman "inquired" [similar-word]
+Strophius the Phocian, as appeared anon.
+‘Sir’ quoth he, ‘since you are travelling to Argos,
+@page 100
+Do me the service to inform his parents
+Their son Orestes is no more; forget not;
+And whether they decide to have him home,
+Or leave him ours for ever, bury him
+In his adopted land, bring word again.
+Meantime, his urn clips in its brazen round
+The ashes of a man right nobly mourned.’
+That was his message; whether chance-delivered
+To whom it concerns, who may herein command,
+I cannot tell; but they whose son he is
+Must surely be apprised of it.
+
+@speaker CLYTAEMNESTRA
+                Oh me!
+%% indent capped at 8 em (print: about 11 em)
+How are we stormed upon, broke, breached, despoiled!
+Unmastered curse of our unhappy house
+How wide thy range! Things out of reach thy bolt
+Brings down from far, and thou dost pluck from me
+To the last hair all, all, that I hold dear!
+And now Orestes; he that thought to plant
+His foot out of the mire of muddy death,
+The hope that physicked this debauch of blood,
+Pricked in thy roster answers to his name.
+
+@speaker ORESTES
+Would I had better news to recommend me
+To my so honourable entertainers
+And grace their proffered welcome. What can warm
+The heart like kindness betwixt host and guest?
+And yet it had been wicked to my thinking
+Not to discharge an office laid on me
+Both by my pledged word and your courtesy.
+
+@speaker CLYTAEMNESTRA
+Oh, not for that will we scant your deserts
+Or make you the less welcome to our house.
+Another had brought these tidings, if not thou.
+But it is time that day-long travellers
+
+@page 101
+@speaker IOI
+Find full suppliance for the weary road.
+@dir (To Electra)
+Do you bestow him in the men’s guest-chambers,
+His company and all his retinue.
+Let them be treated as becomes our house;
+And be it done as you shall answer it.
+@dir Electra, Orestes and Pylades enter the Palace.
+These news we will impart unto our lord;
+And he and I, with help of our good friends,
+Take counsel touching this calamity.
+@dir Clytæmnestra follows.
+
+@speaker CHORUS
+Content! Content! Oh, when shall we,
+Dear’st handmaidens, fully lustily
+%% FLAG: p. 101 (pdf 110) Everyman diff: 1924 "fully" vs Everyman "full" [similar-word]
+Orestes’ triumph-song resound?
+Majestic earth! Thou cliff high-shored,
+Whose shadow sleeps on the longships’ lord,
+Give ear and send us present aid!
+Now is the hour of combat knolled,
+And Parley, with the tongue of gold,
+In guile unguessed moves darkly dight,
+And Nether Hermes cloaked in Night
+Shall watch this grim and bloody round
+Fought to the death with naked blade.
+@dir The Nurse is seen passing within.
+The mischief works! His hand is in, our guest!
+Orestes’ nurse, all tear-bedabbled. Hist!
+Where steps Kilissa at the dark entry,
+Unsalaried Sorrow all her company?
+@dir The Nurse comes to the door.
+
+@page 102
+@speaker NURSE
+Why, I am bidden by my lady run
+And fetch Aegisthus; she’ll have this confirmed;
+%% FLAG: p. 102 (pdf 111) Everyman diff: 1924 "she’ll" vs Everyman "she °l" [phrase]
+And man to man before it has time to cool
+They are to piece it out. Among her slaves
+She wears a knitted brow, but in her eyes
+Lurks laughter for this finish and fair close
+Of her much care; though ’tis of care compact
+For us, this traveller’s tale that cleft my heart.
+Ah, God, when he has heard it, probed and proved,
+How will his spirit dance for joy.
+                Heigh-ho!
+%% indent capped at 8 em (print: about 13 em)
+Sorrows bygone, ill with worse ill confounding,
+%% FLAG: p. 102 (pdf 111) Everyman diff: 1924 "bygone," vs Everyman "begone," [similar-word]
+The long, sick agonies of Atreus’ line,
+Did, in the coming of them, wring my heart.
+But none of them were half so grievous-heavy,
+And I found patience to bear them all.
+But my dear Orestes, spendings of my soul,
+Whom I took from his mother’s womb, nursed in my lap,
+And at his peevish piping broke my rest,
+And was so patient with him, trudge and drudge,
+And get no thanks. ’Tis but a witless thing,
+We have to nurse, no whelp more whimsical.
+It can’t speak plain, a weanling in long clothes;
+Woo’t drink? woo’t eat? make water, woo’t? God made
+The little belly a law unto itself.
+I would divine his wants, and oft as not
+Go wrong; and fall to washing dirty napkins,
+Laundress and nurse too, all for my sweet babe.
+Oh, turn and turn about, I plied both trades
+When I took Orestes from his father’s arms.
+Alack, and now they tell me he is dead;
+@page 103
+And I must get me to this dunghill dog
+Will take my tidings with a greedy ear.
+
+@speaker CHORUS
+How did she bid him come,—in what array?
+%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "K" [Everyman-extra]
+
+@speaker NURSE
+How? Say’t again: I do not understand thee.
+
+@speaker CHORUS
+Or with his bodyguard or unattended?
+
+@speaker NURSE
+She bade him bring his Yeomen of the Guard.
+
+@speaker CHORUS
+Never deliver to the brute her message!
+Tell him to come alone, that he may hear
+From lips unawed; say, ‘quickly, cheerly come!’
+A tale that’s warped oft straightens in the telling!
+
+@speaker NURSE
+Dost mean that these are welcome news to thee?
+
+@speaker CHORUS
+’Tis an ill wind Zeus cannot turn to good.
+
+@speaker NURSE
+Good? And our hope, our dear Orestes dead?
+
+@speaker CHORUS
+’Twere no mean prophet could expound my text.
+
+@speaker NURSE
+What mean’st? Hast aught that squares not with the tale?
+
+@speaker CHORUS
+Run! Take thy message, do as thou art bid:
+Safe in Heaven’s Hands is all that touches Heaven.
+
+@speaker NURSE
+Well, I will suffer ye to have it so;
+And by the bounty of God may all end well.
+%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "CHORAL HyMN" [Everyman-extra]
+@dir [Exit Nurse.
+
+@page 104
+@speaker CHORUS
+Father of Heaven, hear me in this hour;
+Raise up a fallen house; vouchsafe to bless
+  Hearts that thirst and eyes that ache
+  To see the Face of Soothfastness.
+  Justice is all the plea I make;
+    Uphold it with the Hand of Power.
+
+Oh, Zeus! Him in yon house of kings
+  Prefer above his enemies,
+And he shall bring Thee free-will offerings,
+  With triple lauds and threefold sacrifice.
+
+’Tis but a Colt, bethink Thee, sired of One
+Beloved, that’s linked to the Iron Car of Woe!
+  Collect those fiery paces! Mete
+  The measure of his stride, that so
+  With steady rhythm of galloping feet
+  He break not till the course be run!
+
+Ye Dwellers of the inmost shrine, adorned
+  With vessels of fine gold,
+Hearken! Ye Gods, that with us wept and mourned!
+  Cancel with fresh Doom the blood of old
+  Shed guiltily, till all’s undone!
+Nevermore, come Time, come Tide,
+In the House where Ye abide
+  Grizzled Murder get a Son!
+
+God of the Grot, the vaulted Fane,
+  Give these blind walls back their sight!
+Make them Man’s fair home again!
+  Give them Freedom! Give them Light!
+Through this dark Veil, of Thy Grace,
+  Make them show a shining face!
+@page 105
+Meet is it Maia’s child with subtlest craft
+  Our dubious venture speed:
+Is none so deft, so nimble-light, to waft
+  To port the hazard of a dextrous deed!
+He opes or shuts with ‘Yea ‘and ‘Nay’
+  The gold of His hid Treasury;
+  His Word is night to the seeing eye,
+And darkness in the broad noonday.
+
+Then, for deliverance from Despair,
+  For a steady breeze and strong,
+We’ll harp and sing to a merry air
+  The mumping witch-wives’ song:
+
+“The ship rides free; come, fill my lap;
+  Put money in my purse;
+Largesse, fair Sirs, for your good hap
+  And the boon of a broken Curse.’
+
+Thou to the deed march boldly on;
+And, when thou hear’st her cry,—‘My Son’
+Answer—‘Not thine!’—and with one blow
+In blameless blood-guilt blot this Woe!
+
+On! Lest a word should win thee,
+  A look break down thy guard;
+Harden the heart within thee,
+  As Perseus’ heart was hard!
+
+Make stern amends; relent not;
+  Doth the wronged ghost forgive?
+Relax not, pause, repent not!
+  They ask it that yet live!
+
+Strike, strike for Hate’s allaying,
+  The House of Hate within,
+@page 106
+And with one sinless Slaying
+  Slaughter the Seed of Sin!
+@dir Enter Aegisthus.
+
+@speaker AEGISTHUS
+I come not here unasked; a message reached me;
+I’m told there’s a strange rumour, certain men,
+Our guests, have brought, little to pleasure me;
+Orestes’ death. That were with a fresh load
+To chafe a sore that runs with fears unstaunched,
+And open bygone Murder’s aching scars.
+Shall I concede it true? Look’st forth clear-eyed?
+Or null and void as woman’s vain alarms;
+%% FLAG: p. 106 (pdf 115) Everyman diff: 1924 "Or" vs Everyman "Of" [different-word]
+A flight of sparks that presently come to nought?
+What canst thou tell me that shall clear my doubt?
+
+@speaker CHORUS
+Only that we have heard it: go within:
+Question the strangers, man to man; there lies
+The marrow and pith of all the news e’er brought.
+
+@speaker AEGISTHUS
+I’ll see this messenger and question him
+Again, if he was present at the death;
+Or vents a tale that hath no substance in it.
+They that would steal my wits first steal my eyes.
+@dir [Exit.
+
+@speaker CHORUS
+Open my lips, order my prayers aright,
+    O God above!
+Give them the strength, the breadth, the depth, the height,
+    Of my exceeding love!
+@page 107
+Now on the soilure of one slaughterous sword Hangs Doom and Death
+For all the race of Agamemnon Lord;
+    Or light and breath
+Of Liberty on its keen edge shall glance;
+    And, by those brandished fires,
+He shall possess a Kingdom’s governance
+    And the glory of his sires.
+And, in this gest, a solitary knight,
+    Two crafty foes grips he,
+Even Orestes, girt with a hero’s might;
+    God give him Victory!
+@dir A shriek is heard within the Palace.
+Hark!—Hush!—which way
+Went the battle? What is Heaven’s will,
+    O House, for thee this day?
+Let’s go aside that in this dark event
+It may be thought that we are innocent:
+What’s done is done; or be it good or ill.
+
+@scene The Inner Court.
+
+@speaker DOORKEEPER
+Alas, my master! Oh, my lord, Aegisthus!—
+A bloody, bloody end! Open!—Be quick!
+Unbar the women’s gates! Muscle and brawn,
+Mettle of manly youth, we need you now,—
+But not—God help us for the helpless dead!
+Ho there, within! Oho!
+’Tis shouting to the deaf; they are asleep;
+They heed me not! Where’s Clytaemnestra? What
+%% FLAG: p. 107 (pdf 116) Everyman diff: 1924 "heed" vs Everyman "need" [similar-word]
+@page 108
+Doth she? Fore God, her neck is for the knife;
+Yea, by the hand of Judgement she must fall!
+%% FLAG: p. 108 (pdf 117) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]
+@dir Enter Clytæmnestra.
+
+@speaker CLYTAEMNESTRA
+  What’s this? Why do you keep this bawling here?
+
+@speaker DOORKEEPER
+The dead have come to life and slain the quick.
+
+@speaker CLYTAEMNESTRA
+Ah, God! Ah, God! I read your riddle; we
+Are to perish even as we slaughtered him,
+Tricked and betrayed! Bring me a battle-axe!
+We’ll know if we mount high or fall full low;
+I touch the bound and bourn of all my woe.
+%% FLAG: p. 108 (pdf 117) Everyman diff: 1924 "" vs Everyman "of AEGISTHUS" [Everyman-extra]
+@dir Enter Orestes, Pylades with him.
+
+@speaker ORESTES
+I am come to fetch thee; thy fellow hath his fill.
+
+@speaker CLYTAEMNESTRA
+Oh, my dear’st love, Aegisthus,—dead -dead—dead!
+
+@speaker ORESTES
+Thou lov’st him? Good! Then thou shalt lie with him
+In’s grave; there thy false heart can never betray him.
+
+@speaker CLYTAEMNESTRA
+Oh, hold thy hand! My child,—my babe -look here!
+@page 109
+My breast; be tender to it; thy soft gums
+Did in thy drowze so often drink its milk.
+%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "drowze" vs Everyman "drowse" [similar-word]
+
+@speaker ORESTES
+Pylades, what now? Shall I be tender to her?
+
+@speaker PYLADES
+What then were Loxias’ prophesyings worth,
+His holy oracles? What oaths deep-sworn?
+Better the world thine enemy than Heaven!
+
+@speaker ORESTES
+Thou art my better mind; thou counsellest well.
+Come here; I mean to slay thee where he lies,
+Whom thou didst count a better than my father.
+Sleep with him in death since thou lov’st him, and hat’st
+Him whom thou oughtest truly to have loved.
+
+@speaker CLYTAEMNESTRA
+I nursed thee; I would fain grow old with thee!
+
+@speaker ORESTES
+What? Kill my father and make thy home with me!
+%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "Kill" vs Everyman "Kiil" [similar-word]
+
+@speaker CLYTAEMNESTRA
+Destiny, dear child, was partner in my guilt.
+
+@speaker ORESTES
+And Destiny accomplishes thy doom.
+
+@speaker CLYTAEMNESTRA
+Child, fear’st thou not a mother’s malison?
+
+@speaker ORESTES
+Mother! You cast me out to misery!
+
+@speaker CLYTAEMNESTRA
+Not cast thee out. They were our trusty friends!
+
+@page 110
+@speaker ORESTES
+You basely sold me, born a free man’s son.
+
+@speaker CLYTAEMNESTRA
+Where is the price that I received for thee?
+
+@speaker ORESTES
+I am ashamed to tell thee openly.
+
+@speaker CLYTAEMNESTRA
+Nay, do; but leave not out thy father’s sins!
+
+@speaker ORESTES
+He wrought for thee while thou sat’st safe at home.
+
+@speaker CLYTAEMNESTRA
+’Tis nature, child; unmanned we ache and pine.
+
+@speaker ORESTES
+They win ye bread that ye may eat at ease.
+
+@speaker CLYTAEMNESTRA
+Is it even so? Child, wilt thou slay thy mother?
+
+@speaker ORESTES
+  Thou slay’st thyself, it is not I that kill thee.
+
+@speaker CLYTAEMNESTRA
+Beware the ban-dogs of a mother’s fury!
+%% FLAG: p. 110 (pdf 119) Everyman diff: 1924 "ban dogs" vs Everyman "bandogs" [hyphenation-1924]
+
+@speaker ORESTES
+Except I do this how shall I ’scape my father’s?
+
+@speaker CLYTAEMNESTRA
+I am like one that cries to the deaf grave!
+
+@speaker ORESTES
+  My father’s fate strikes thee with airs of death.
+
+@speaker CLYTAEMNESTRA
+Thou art the aspic I brought forth and nursed!
+
+@speaker ORESTES
+Thy fearful dream was prophet of thy woe,
+And thy foul sin pays forfeit in thy sorrow.
+@dir Orestes drags in Clytemnestra, followed by Pylades.
+
+@page 111
+@speaker CHORUS
+Oh, my heart’s heavy even for their fall.
+But since the gory edifice of woe
+Orestes copes and crowns; ’tis better so
+Than he be quenched who was the eye of all.
+
+  There came on Priam’s sons at last
+  Judgement and Retribution sore:
+%% FLAG: p. 111 (pdf 120) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]
+There came two Lions wrapped in one tawny hide
+To Agamemnon’s house, yea, two-fold War.
+  But, warned at Pytho, furious and fast,
+The banished man drove on amain, with God for Guide.
+
+  Shout! Shout, Ho! with a jubilant rouse!
+  Shout for my lord and my lord’s house
+  Delivered from evil; from the twain that defiled
+    His hearth and his substance squandered!
+Farewell, the lone, the trackless wild,
+    The waste of Woe we wandered!
+
+Came He that loves the dark surprise
+  Deep Retribution subtly planned;
+And Zeus’ own Daughter in this combat dire
+  Her finger laid on the avenger’s hand;
+Men call her Justice—on her enemies
+  She vents the blast of her consuming ire.
+
+  The Voice of Loxias,
+In great Parnassus’ rocky cavern heard,
+  The word of guile where no guile was,
+  Though long deferred,
+  Hath come to pass.
+The power of God can never pass away
+  Because no evil thing is holp thereby;
+Meet is it, then, we worship and obey
+  His governance Whose Hand sustains the starry sky.
+@page 112
+  The dawn breaks fair; the night is spent;
+  The bit is loosed and the bridle unbound;
+  Rise, walls! Rise, tower and battlement,
+  Ye shall no more lie levelled to the ground.
+
+  And it shall not be long
+Ere pardoning Time, the world’s great Hierarch,
+  Shall pass with sound of charming song
+    These portals dark,
+    Absolve the wrong,
+And break the spell that bound them, utterly.
+Fortune shall throw a main and sweep the board;
+  And we shall see her face and hear her cry;
+‘Here will I make my home, to your fair house restored.’
+
+The scene discovers Orestes and Pylades standing over
+the dead bodies of Clytæmnestra and Aegisthus.
+
+@speaker ORESTES
+Behold the tyrants that oppressed your land,
+Slayers of fathers, plunderers of kings’ houses.
+But now they kept great state, seated on thrones;
+Yea, and, methinks, they yet lie lovingly
+In death, true honourers of their oath and bond.
+They sware that they would kill my father, sware
+To die together, and were not forsworn.
+Behold, ye judges of their heinous crimes,
+The thing they wrought, the links that bound my father,
+Gyves for his wrists and fetters for his feet.
+Shake it abroad, stand round me in a ring,
+Hang out these trappings, that a father’s eye,
+Not mine, but he that watcheth all the world,
+@page 113
+Helios, may view my mother’s handiwork;;
+Ay, and hereafter testify for me
+That justly I pursued even to the death
+My mother; I reck not Aegisthus’ end;
+For by the law the adulterer shall die.
+But she that hatched this horror for her lord,
+By whom she went with child, carried the load
+Of sometime love, but this tells you ’twas hate!—
+What? Had she conger’s teeth or adder’s fangs,
+She had corrupted where her tooth not bit,
+So absolute was she in iniquity.
+How shall I name this right and use fair words?
+Trap for a beast? Clout for a dead man’s feet?
+A towel is’t? Fore God, a trapper’s toil;
+A noose; a gown that trips the wearer up;
+Some rascal publican might get one like it,
+That robs his guests for a living; ay, with this,
+Put scores away and feel no cold fit after.
+I pray God one like her may never house
+With me, I’d liefer go childless to my grave.
+
+@speaker CHORUS
+Aiai! the woeful work! This hideous death
+Ends thee; thy pride and all thy passions cold;
+For him that yet must draw this lethal breath
+The flower of suffering begins to unfold.
+
+@speaker ORESTES
+Was this her work or not? This proves it, this
+Robe, sullied with Aegisthus’ dagger-plunge.
+The tinct of murder, not the touch of Time
+Alone, hath—here and here—spoiled its rich brede.
+I’ll praise and mourn him now, I was not by
+To mourn and praise, with his death-robe before me.
+Sad act, sad end, thrice-wretched race, triumph
+No man need envy, soilure of my soul.
+
+@page 114
+@speaker CHORUS
+Time grants not our so perishable clay
+Bliss that endures or glory that shall last;
+Heaviness wears the instant hour away,
+Or it will come before the next be passed.
+
+@speaker ORESTES
+Mark this: for I know not where it will end,
+Dragged like a driver of hot, headlong horses
+Quite from the track; beaten and borne afar
+By break-neck thoughts; fear at my heart, at stretch
+%% FLAG: p. 114 (pdf 123) Everyman diff: 1924 "break neck" vs Everyman "breakneck" [hyphenation-1924]
+To strike up the grim tune, whereto ’twill dance.
+While I am in my senses, I protest
+I slew not, friends, my mother save with cause,
+My father’s blood upon her, and Heaven’s hate.
+I lay it on the charm that made me bold;
+On Pytho’s prophet, Loxias, that charged
+Me do the deed, and sware to hold me guiltless
+If done; if not, I sink the consequence:
+No bolt ere shot can hit that height of suffering.
+And now behold and see how I am furnished
+With branch and wreath, and, thus apparelled, go
+To earth’s great nombril-precincts, Loxias ‘ground,
+And that famed fount of indestructible fire,
+Kin-murder’s outlaw; at no hearth but His
+Did Loxias bid me look for sanctuary.
+Hereafter let all Argives bear me out
+Not without strong compunction did I deal
+So ruefully with her that gave me life.
+I am a wanderer now, I have no friends,
+But, live or die, this shall be told of me.
+
+@speaker CHORUS
+Thou hast done well; let words of evil note
+Be far from thy lips: give not ill fancies speech.
+Thou hast delivered all the land of Argos;
+Sawn off with one sword-sweep two dragon-heads.
+%% FLAG: p. 114 (pdf 123) Everyman diff: 1924 "" vs Everyman "Iroo" [Everyman-extra]
+
+@page 115
+@speaker ORESTES
+Ha! Ha!
+Women, they come about me,—Gorgon shapes,
+Sheeted in grey,—clasped round with scaly folds
+Of intertwisted snakes,—away! away!
+
+@speaker CHORUS
+True son to thy father, what fantastic thoughts
+Are these? Stand fast! thou hast triumphed; fear for nought.
+
+@speaker ORESTES
+These fearful torments are no phantasies;
+These are the leashed sleuth-hounds my mother slips!
+
+@speaker CHORUS
+Because the blood is fresh upon thy hands,
+Therefore this sudden frenzy rocks thy soul.
+
+@speaker ORESTES
+Apollo! Prince! Look, look!—They come in crowds,—
+And from their eyeballs blood drips horribly!
+
+@speaker CHORUS
+Haste thee where cleansing is! To Loxias!
+Hold fast to him and find deliverance!
+
+@speaker ORESTES
+Ye see them not, but I see them; they turn
+Upon me! Hunt me forth! Away! Away!
+@dir [He rushes out.
+
+@speaker CHORUS
+Fair Fortune go with him; God be his Guide;
+God keep him ceaselessly, and send him peace!
+
+There rose Three Winds and shook thee, sad palace where Power sat throned,
+And now the third bloweth over, the last that the first atoned.
+The First Wind came with crying of children slain long ago;
+@page 116
+Long, long was it a-dying, the Thyestean Woe!
+The next Wind swept with slaughter, but not by the foeman’s sword;
+All bloody was the water that laved Achaia’s lord.
+Now the Third Storm hath struck thee from the vast of an infinite gloom;
+Shall I hail thee Wind of Deliverance, or art thou a blast of doom?
+Oh, when will thy course be finished, when wilt thou change and cease,
+And the stormy heart of Havoc be lulled into lasting peace?
+@dir [Exeunt.

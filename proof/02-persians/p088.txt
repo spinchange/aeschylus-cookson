@@ -1,0 +1,40 @@
+@page 88
+I envy thee in death: yea, count it bliss
+Not to have lived to search the black abyss,
+The bottomless pit of sorrow. Dear my lord,
+Darius, to sum all in one brief word;
+Persia lies waste—a kingdom desolate!
+
+@speaker DARIUS
+Speak’st thou of plague and famine! Or is the state
+By rancour of domestic faction rent?
+
+@speaker QUEEN
+Nothing of this; her mighty armament
+Hath suffered ruin round the Athenian coast.
+
+@speaker DARIUS
+Tell me; what son of mine led forth our host?
+
+@speaker QUEEN
+Impetuous Xerxes: and to fill his train
+Emptied of manhood Asia’s vasty plain.
+
+@speaker DARIUS
+And on this rash attempt, of folly born,
+Went he by land or sea?
+
+@speaker QUEEN
+                          With either horn,
+Broadening the thrust of his battle-front, he planned
+A double enterprise by sea and land.
+
+@speaker DARIUS
+How found he means o’er all the realms that lie
+’Twixt us and Persia, plains and mountains high,
+To launch on foot an armament so vast?
+
+@speaker QUEEN
+A yoke on Helle’s stormy frith he cast
+And made a causeway through the unruly sea.
+

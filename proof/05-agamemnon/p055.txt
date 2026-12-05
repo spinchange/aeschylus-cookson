@@ -1,0 +1,51 @@
+@page 55
+@speaker CASSANDRA
+                My hour is come:
+%% indent capped at 8 em (print: about 11 em)
+To fly would nothing profit me.
+
+@speaker CHORUS
+                Thou hast
+%% indent capped at 8 em (print: about 9 em)
+A patient and a valiant spirit.
+
+@speaker CASSANDRA
+                You praise
+%% indent capped at 8 em (print: about 9 em)
+Not as men praise the happy.
+
+@speaker CHORUS
+                Yet to die
+%% indent capped at 8 em (print: about 9 em)
+Nobly is to have honour among men.
+
+@speaker CASSANDRA
+Oh, father, father, I am woe for thee
+And all thy noble children.
+@dir She moves to the door of the palace, but recoils.
+
+@speaker CHORUS
+Ha!
+Why dost thou start? What terror waves thee back?
+
+@speaker CASSANDRA
+Foh! Foh!
+
+@speaker CHORUS
+What’s this offends thy nostrils? Or is’t the mind
+That’s sick with fear?
+
+@speaker CASSANDRA
+Pah! The house smells of blood.
+
+@speaker CHORUS
+Nay, nay, it is the smell of sacrifice.
+
+@speaker CASSANDRA
+It reeks like an open grave.
+
+@speaker CHORUS
+                No Syrian nard,
+%% indent capped at 8 em (print: about 11 em)
+God wot!
+

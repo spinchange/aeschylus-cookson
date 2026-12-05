@@ -1,0 +1,30 @@
+@page 122
+For evermore deliverance from thy sorrow.
+I speak, that bade thee strike thy mother down.
+
+@speaker ORESTES
+O Prince Apollo, Thou know’st to do right;
+Let not thy lore, oblivious, lapse from use.
+Thy puissance to effect is my sure bond.
+
+@speaker APOLLO
+I charge thee, think on that: fail not from fear.
+@dir He turns to the statue of Hermes.
+And thou, My blood-brother, My Father’s Son,
+Hermes, be Thou his Keeper; prove Thy Name,
+Great Guide: be Pastor of my sheep that cries
+To me; Zeus careth for the castaway,
+With Thy fair escort sent among mankind.
+@dir Exit Orestes. Apollo retires into the Sanctuary.
+@dir Enter the Ghost of Clytæmnestra.
+
+@speaker GHOST OF CLYTAEMNESTRA
+Sleep then: Sleep on! And whereto serve your slumbers?
+I only must endure your contumely
+In death: the rebuke of my assassination
+Clings to me yet among unbodied ghosts;
+A vagabond, an outcast! Let me tell ye
+They lay a sore indictment to my charge.
+And for these fearful wrongs, mine own dealt me,
+Not one of all the Invisible Powers is wroth,
+Though mine own child lifted his hand against me!

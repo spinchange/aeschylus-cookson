@@ -1,0 +1,41 @@
+@page 173
+Am I to be reformed, and made a show
+Of infamy to Zeus.
+
+@speaker CHORUS
+                            He hath a heart
+Of iron, hewn out of unfeeling rock
+Is he, Prometheus, whom thy sufferings
+Rouse not to wrath. Would I had ne’er beheld them,
+For verily the sight hath wrung my heart.
+
+@speaker PROMETHEUS
+Yea, to my friends a woeful sight am I.
+
+@speaker CHORUS
+Hast not more boldly in aught else transgressed?
+
+@speaker PROMETHEUS
+I took from man expectancy of death.
+
+@speaker CHORUS
+What medicine found’st thou for this malady?
+
+@speaker PROMETHEUS
+I planted blind hope in the heart of him.
+
+@speaker CHORUS
+A mighty boon thou gavest there to man.
+
+@speaker PROMETHEUS
+Moreover, I conferred the gift of fire.
+
+@speaker CHORUS
+And have frail mortals now the flame-bright fire?
+
+@speaker PROMETHEUS
+Yea, and shall master many arts thereby.
+
+@speaker CHORUS
+And Zeus with such misfeasance charging thee—
+

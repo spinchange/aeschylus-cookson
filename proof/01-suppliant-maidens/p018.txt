@@ -1,0 +1,41 @@
+@page 18
+@speaker CHORUS
+That I may ne’er become bondslave and thrall
+Unto Ægyptus’ race.
+
+@speaker KING
+                            And is it hate
+That prompts thy plea, or reverence of law?
+
+@speaker CHORUS
+Nay, who amongst their own blood kin would buy
+Their lords and masters?
+
+@speaker KING
+                        Yet it is a match
+That makes for power.
+
+@speaker CHORUS
+                    And if misfortune come
+Who cares if wife so wed be put away?
+
+@speaker KING
+What shall I do then that I may be found
+To-you-ward a respecter of the Right?
+
+@speaker CHORUS
+Refuse to yield us up to Ægyptus’ sons
+When they demand us of thee.
+
+@speaker KING
+                      There thou broachest
+Grave matters, that envisage dangerous war.
+
+@speaker CHORUS
+Yet Justice champions these that fight for her.
+%% FLAG: WS/OCR p. 18: WS "that fight" / OCR "mai tight" (block)
+
+@speaker KING
+If I had had my share in these events
+From the beginning—
+

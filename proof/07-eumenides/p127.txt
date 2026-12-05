@@ -1,0 +1,48 @@
+@page 127
+Go, griesly goats! Get hence, unshepherded!
+No Son of Heaven would deign to pasture ye!
+
+@speaker CHORUS
+Now listen to our answer, King Apollo!
+Thou art, I say not the abettor of this,—
+But the sole Doer; Thou and only Thou.
+
+@speaker APOLLO
+How, I beseech thee? So far thou may’st
+speak.
+
+@speaker CHORUS
+Thou bad’st the guestling feigned do
+matricide.
+
+@speaker APOLLO
+I bade him venge his father; what of that?
+
+@speaker CHORUS
+Red-handed Thou receivedst the murderer.
+
+@speaker APOLLO
+I charged him haste for cleansing to My
+house.
+
+@speaker CHORUS
+And dost Thou rail at them that holp him
+hither?
+
+@speaker APOLLO
+Ye are not fit to enter where I dwell.
+
+@speaker CHORUS
+It is our bounden duty and our charge.
+
+@speaker APOLLO
+What dignity is this? Cry me your worth!
+
+@speaker CHORUS
+We harry mother-murderers from men’s
+homes.
+
+@speaker APOLLO
+What do ye to a wife that kills her hus-band?
+%% FLAG: p. 127 (pdf 136) Everyman diff: 1924 "hus band?" vs Everyman "husband" [hyphenation-1924]
+

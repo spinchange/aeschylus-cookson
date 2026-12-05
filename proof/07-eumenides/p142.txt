@@ -1,0 +1,35 @@
+@page 142
+Unearthly laughter shall his summons mock
+    Whose soul is fuel for the fires of Sin.
+He boasted he would never see that day,
+    But now his Angel sees him weak and spent,
+Powerless to top those seas; and, all his teen
+    And travail cast away,
+On the unchartered reef of Justice rent,
+%% FLAG: p. 142 (pdf 151) Everyman diff: 1924 "unchartered" vs Everyman "uncharted" [similar-word]
+He sinks with none to wail him and is no more seen.
+
+@scene Scene. The Areopagus.
+
+@speaker ATHENA
+Make proclamation, herald; keep the press back,
+And let the braying trump Tyrrhenian
+That’s heard in Heaven, filled with thy man’s breath,
+Sound in the public ear a mighty parle.
+For while the synod fills my Judgement Hall
+%% FLAG: p. 142 (pdf 151) Everyman diff: 1924 "synod" vs Everyman "synods" [similar-word]
+%% FLAG: p. 142 (pdf 151) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]
+There must be silence; so shall the whole realm
+Learn my commandments everlastingly,
+And these, my chosen, that they judge aright.
+@dir Enter Apollo.
+
+@speaker CHORUS
+Apollo! King! O’er what is Thine bear rule!
+Say, wherefore art Thou come to meddle here?
+
+@speaker APOLLO
+First I am come to testify; for ye
+Have here a suitor and a suppliant
+Of mine; his blood-guilt I did purge and cleanse.
+Next, I am in the bill, myself arraigned

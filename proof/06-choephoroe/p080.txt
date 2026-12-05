@@ -1,0 +1,46 @@
+@page 80
+@speaker ELECTRA
+  Dark Earth hath drunk her potion; in his grave
+My father hath it now. But hear what’s strange
+And passing strange.
+
+@speaker CHORUS
+          Speak, I implore thee! Speak!
+For, oh, my fearful heart is wildly stirred!
+
+@speaker ELECTRA
+  Here is a lock of hair; laid on the tomb.
+
+@speaker CHORUS
+Whose? What tall youth’s? Or what deep-girdled girl’s?
+
+@speaker ELECTRA
+  Why, only look; it is not hard to guess.
+
+@speaker CHORUS
+I’m an old woman, and shall youth teach me?
+
+@speaker ELECTRA
+There’s none would shed a hair for him but I.
+
+@speaker CHORUS
+Yea, foes are they should mourn with shaven head.
+
+@speaker ELECTRA
+  ’Tis like; a feather of the self-same wing—
+
+@speaker CHORUS
+Whose hair is’t like? I am on thorns to know.
+
+@speaker ELECTRA
+’Tis very like the hair of mine own head.
+
+@speaker CHORUS
+Not young Orestes’ gift in secret brought?
+
+@speaker ELECTRA
+  It is a tendril of that vine, I swear.
+
+@speaker CHORUS
+It is? But how dared he adventure hither?
+

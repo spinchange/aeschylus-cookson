@@ -1,0 +1,44 @@
+@page 136
+@speaker ATHENA
+I heard a voice calling me when I chanced
+On far Scamander’s side, to enfeoff me there
+In my new land, the which the kings and captains
+Achæan quartered me from their war-spoils,
+Mine in eternal seisin absolute,
+But set apart, a gift to Theseus’ sons.
+Thence come I speeding not with way-worn foot,
+Or wing, but rapt on ægis rustling wide,
+My harnessed colts high-couraged and my car.
+And now this visitation, though I own
+No touch of fear, presents a wonder to me.
+In wonder’s name who are ye? I say to all,
+And to yon alien seated at mine image,
+Your like I know not amongst things create,
+%% FLAG: p. 136 (pdf 145) Everyman diff: 1924 "amongst" vs Everyman "among" [similar-word]
+Whether they be sights gazed on by the Gods
+Or aught in the similitude of man.
+But to revile deformity offends
+Good neighbourhood and much revolts from justice.
+
+@speaker CHORUS
+Daughter of Zeus, I will in brief inform thee.
+We are night’s children grey and grim and old;
+In Hell, our home, called maledictions dire.
+
+@speaker ATHENA
+This tells your title and your lineage.
+
+@speaker CHORUS
+Thou art yet to know our state and our high
+charge.
+
+@speaker ATHENA
+Clearly expound and I shall quickly learn.
+
+@speaker CHORUS
+Man-slayers we drive forth from the homes
+of men.
+
+@speaker ATHENA
+Where is the bound set for the slayer’s feet?
+

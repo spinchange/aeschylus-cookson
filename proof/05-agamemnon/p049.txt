@@ -1,0 +1,42 @@
+@page 49
+And bodingly thy passionate utterance flows;
+Who made so strait thy path of prophecy
+And taught thy tongue to utter only ill?
+
+@speaker CASSANDRA
+Wooing of Paris, thou hast won us woe!
+Wedding of Paris, thou hast made us weep!
+Native Scamander, where thy waters flow,
+      I waxed to womanhood;
+Now by Acherontian gorges deep,
+Or where Cocytus pours his wailing flood,
+      My boding heart foretells
+I presently shall chant my oracles.
+
+@speaker CHORUS
+Oh, what is this dark meaning leaps to light?
+A child could understand thee, thy keen pangs
+Stab through and through me, like the venomous bite
+Of serpent’s tooth, when he fleshes his fangs;
+And I am broken by the wailing cry,
+So passing piteous is thine agony.
+
+@speaker CASSANDRA
+Oh, lost lost labour! Low the city lies,
+A wreck, a ruin; rased are tower and wall;
+%% FLAG: p. 49 (pdf 58) Everyman diff: 1924 "rased" vs Everyman "razed" [similar-word]
+Vainly my father lavished sacrifice
+      With holocausts of kine,
+Poor, pastoral beasts, that nothing stayed her fall!
+Oh, heart of flame, Oh, fiery heart of mine,
+      Go, burn among the dead!
+I come—I come-—for me the net is spread.
+
+@speaker CHORUS
+Still harping on that chord of coming fate!
+An Evil Spirit, bidding thee despair,
+Sweeps through thy soul with insupportable weight,
+And calls from thee this wild and wailful air,
+Sorrow and Death making one melody;
+And, oh, I know not what the end shall be!
+

@@ -1,0 +1,40 @@
+@page 121
+@speaker CHORUS
+The builded city groans,—as if a voice
+Spake from the ground! Oh, we are compassed in
+On every side!
+
+@speaker ETEOCLES
+                            Is’t not enough that I
+With all resources wisdom can command
+Confront these perils?
+
+@speaker CHORUS
+                        Loud and louder yet!—
+The knocking at the gate!
+
+@speaker ETEOCLES
+                                  Stifle thy cries!
+Must the whole city hear thee?
+
+@speaker CHORUS
+                                  O ye Gods,
+Keep troth! Betray not to the enemy
+The City ye have promised to defend!
+
+@speaker ETEOCLES
+Curse thee! Wilt hold thy peace—possess thy soul
+In patience?
+
+@speaker CHORUS
+                        O divine co-denizens,
+Free while ourselves are free, save me from bondage!
+
+@speaker ETEOCLES
+Ye do enslave yourselves; country and king,
+Ye make both thrall!
+
+@speaker CHORUS
+                      O Zeus Omnipotent!
+Strike the foe dead—dead—with thy bolt!
+

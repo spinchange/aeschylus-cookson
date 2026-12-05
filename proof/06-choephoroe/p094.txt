@@ -1,0 +1,46 @@
+@page 94
+@speaker CHORUS
+Son, I was there; she was so shook with dreams
+And terrors of the night, her wicked heart
+So scared, she tremblingly despatched these cups.
+%% FLAG: p. 94 (pdf 103) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar-word]
+%% FLAG: p. 94 (pdf 103) Everyman diff: 1924 "" vs Everyman "K" [Everyman-extra]
+
+@speaker ORESTES
+Told she her dream?
+
+@speaker CHORUS
+        She did; ‘Methought ‘she cried
+‘I was delivered of a viper!’
+
+@speaker ORESTES
+                Well,
+%% indent capped at 8 em (print: about 9 em)
+Finish thy story.
+
+@speaker CHORUS
+      Then, as ’twere a child,
+She hushed and wrapped it up in cradle-clothes.
+
+@speaker ORESTES
+And what meat craved the dragon-worm new hatched?
+
+@speaker CHORUS
+She gave it her own breast, ay, in her dream.
+
+@speaker ORESTES
+Did she so? Then I warrant her paps are sore.
+
+@speaker CHORUS
+It milked her, and sucked out the curded blood.
+
+@speaker ORESTES
+There was a meaning in this vision.
+
+@speaker CHORUS
+She cried in her sleep and started broad awake.
+And all the palace-lamps, that hung blind-eyed
+In darkness, blazed up for the mistress’ sake.
+And, presently, she sends these loving-cups;
+She thinks them surgery for distempered thoughts.
+

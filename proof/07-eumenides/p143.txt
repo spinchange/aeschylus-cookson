@@ -1,0 +1,50 @@
+@page 143
+For this man’s mother’s murder.
+_(To Athena)_ Call the case;
+And, as thou knowest how, maintain the Right.
+
+@speaker ATHENA
+_(To the Furies)_ The word’s with you; the trial may proceed;
+And’tis sound law and justice both, that he
+Who doth prefer the charge shall first begin.
+
+@speaker CHORUS
+Though we be many, we shall use few words.
+Do thou make answer as I question thee.
+And tell us first if thou didst slay thy mother.
+
+@speaker ORESTES
+Yea, I make no denial; I killed her.
+
+@speaker CHORUS
+So, in this thrice encounter one round ends.
+
+@speaker ORESTES
+Ye have not thrown your man, ye crow too
+soon.
+
+@speaker CHORUS
+No matter; how was’t thou didst take her
+life?
+
+@speaker ORESTES
+I answer,--with my sword; I cut her throat.
+
+@speaker CHORUS
+By whom seduced? Whose ill admonish-ment?
+%% FLAG: p. 143 (pdf 152) Everyman diff: 1924 "admonish ment?" vs Everyman "admonishment" [hyphenation-1924]
+
+@speaker ORESTES
+At His behest: Himself is witness for me.
+
+@speaker CHORUS
+The Prophet bade thee murder thine own
+mother?
+
+@speaker ORESTES
+Even so; and to this hour I rue it not.
+
+@speaker CHORUS
+Not? But a pebble-cast may change thy
+tune.
+

@@ -1,0 +1,39 @@
+@page 8
+“For wrung with ruth is Artemis,
+  “White flower of maidenhood,
+“Wroth with her Father’s wingèd hounds,
+  “That shed the trembler’s blood,
+
+“Poor doe, that limped with wombed young:
+%% FLAG: p. 8 (pdf 17) Everyman diff: 1924 "wombed" vs Everyman "wombéd" [similar-word]
+  “That meat she doth abhor.
+“Be Sorrow, Sorrow’s burden sung,
+  “But crown Joy conqueror!
+%% FLAG: p. 8 (pdf 17) Everyman diff: 1924 "Joy" vs Everyman "Foy" [different-word]
+
+“Fair One, as thy love can bless
+“Little whelps as weak as dew
+“Of the ravening lioness;
+“And at breast all beastlings small
+“Shield through forests virginal;
+“Wingèd weird that fair doth show,
+“And yet darkly worketh woe,
+“To some happy end ensue!
+“And, O Healer, hear my prayer,
+“Lest in wrath the Goddess rouse
+“Baffling winds that will not change,
+“All the Danaan fleet laid by;
+“Speeding that unlawful, strange,
+“Unfestal feast, that rite accursed,
+“Of a quarrel inly nursed,
+“To a true man perilous,
+“The abhorred artificer.
+“For, behold, within the house
+“Coiled and fanged Conspiracy
+“Turns to strike with forkèd tongue,
+“Mindful of her murdered young.”
+
+So thundered the voice of Calchas,
+  From birds with doom in their wings,
+Encountered by the marching host,
+  Telling the Fate of Kings.

@@ -1,0 +1,37 @@
+@page 159
+@speaker HERALD
+’Tis my most strict command that thou forbear!
+Flout not authority!
+
+@speaker ANTIGONE
+                            And it is mine
+That thou refine not on thy herald’s office.
+
+@speaker HERALD
+Let me say this: a people long oppressed
+When they win free, turn savage.
+
+@speaker ANTIGONE
+                                    Let them be
+As savage as you please,—he shall have his grave.
+
+@speaker HERALD
+And wilt thou pay the honours cf the grave
+To one whom the supreme authority
+Holdeth accurst?
+
+@speaker ANTIGONE
+                      Alas! The Gods, methinks,
+Have meted out to him his meed of honour.
+
+@speaker HERALD
+For grievous outrage on the commonweal!
+He did most wickedly imperil her!
+
+@speaker ANTIGONE
+Gave back what he received! Evil for evil!
+
+@speaker HERALD
+To be revenged upon one man, his foe,
+He struck at all!
+

@@ -1,0 +1,49 @@
+@page 110
+@speaker ORESTES
+You basely sold me, born a free man’s son.
+
+@speaker CLYTAEMNESTRA
+Where is the price that I received for thee?
+
+@speaker ORESTES
+I am ashamed to tell thee openly.
+
+@speaker CLYTAEMNESTRA
+Nay, do; but leave not out thy father’s sins!
+
+@speaker ORESTES
+He wrought for thee while thou sat’st safe at home.
+
+@speaker CLYTAEMNESTRA
+’Tis nature, child; unmanned we ache and pine.
+
+@speaker ORESTES
+They win ye bread that ye may eat at ease.
+
+@speaker CLYTAEMNESTRA
+Is it even so? Child, wilt thou slay thy mother?
+
+@speaker ORESTES
+  Thou slay’st thyself, it is not I that kill thee.
+
+@speaker CLYTAEMNESTRA
+Beware the ban-dogs of a mother’s fury!
+%% FLAG: p. 110 (pdf 119) Everyman diff: 1924 "ban dogs" vs Everyman "bandogs" [hyphenation-1924]
+
+@speaker ORESTES
+Except I do this how shall I ’scape my father’s?
+
+@speaker CLYTAEMNESTRA
+I am like one that cries to the deaf grave!
+
+@speaker ORESTES
+  My father’s fate strikes thee with airs of death.
+
+@speaker CLYTAEMNESTRA
+Thou art the aspic I brought forth and nursed!
+
+@speaker ORESTES
+Thy fearful dream was prophet of thy woe,
+And thy foul sin pays forfeit in thy sorrow.
+@dir Orestes drags in Clytemnestra, followed by Pylades.
+

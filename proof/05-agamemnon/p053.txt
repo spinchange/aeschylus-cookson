@@ -1,0 +1,47 @@
+@page 53
+@speaker CASSANDRA
+                There’s no art
+Can mend my speech.
+
+@speaker CHORUS
+            Not, if the thing must be;
+But God forbid.
+
+@speaker CASSANDRA
+      Thou makest prayer to God,
+But they make ready to kill.
+
+@speaker CHORUS
+                Name me the man!
+%% indent capped at 8 em (print: about 9 em)
+
+@speaker CASSANDRA
+Thou dost not understand me.
+
+@speaker CHORUS
+                Troth, I know
+%% indent capped at 8 em (print: about 12 em)
+No way at all to compass the king’s death.
+
+@speaker CASSANDRA
+And yet I speak good Greek, your tongue I know
+Too well.
+
+@speaker CHORUS
+So doth the Pythian oracle,
+Yet are his divinations wondrous dark.
+
+@speaker CASSANDRA
+Oh, misery!
+I burn! I burn! I am on fire with thee,
+Apollo! Wolf-Slayer! Woe is me!
+The lioness that wantoned with the wolf,
+The kingly lion being from her side,
+Shall take away my life; for she hath sworn
+To add my wages to the hell-broth she
+Brews; while she whets a dagger for her lord
+Means in my blood to pay my coming here.
+Why do I wear this motley? Why these wands?
+These wreaths about my neck for prophecy?
+Your death for mine, vile gauds! To Hell with you,
+And I will follow after! Go, make rich

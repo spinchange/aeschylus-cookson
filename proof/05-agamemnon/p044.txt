@@ -1,0 +1,43 @@
+@page 44
+Step from thy waggon then and be not proud.
+%% FLAG: p. 44 (pdf 53) Everyman diff: 1924 "waggon" vs Everyman "wagon" [similar-word]
+Alcmena’s son, thou know’st, was sold for a price
+And did endure to eat slave’s barley-bread.
+He that must call Wealth lord may bless his stars
+When ’tis of honourable antiquity.
+Who look for nothing and reap affluence
+Are cruel masters, stand upon no law;
+But here thou shalt be used as use prescribes.
+
+@speaker CHORUS
+She waits thine answer; being caught and caged
+Yield, if thou mean’st to yield; but, it may be,
+Thou’lt not.
+
+@speaker CLYTAEMNESTRA
+Speaks she some barbarous babblement,
+Some chittering swallow-talk, that she’s so slow
+To take my meaning?
+
+@speaker CHORUS
+          Lady, ’twere best submit;
+She offers all that thy extremity
+Gives room to hope for: leave thy waggon-throne,
+%% FLAG: p. 44 (pdf 53) Everyman diff: 1924 "waggon" vs Everyman "wagon" [similar-word]
+And follow her, poor princess.
+
+@speaker CLYTAEMNESTRA
+                While she sticks
+%% indent capped at 8 em (print: about 9 em)
+Fast at my door, I waste my precious time;
+The dumb beasts stand about the central hearth
+Waiting the knife, and there’s to be great slaughter,
+Meet for a boon vouchsafed beyond our hope.
+Make no more halt, an thou wilt bear a part.
+Come, mistress, if you cannot murder Greek,
+Make your hand talk and do your jargoning.
+
+@speaker CHORUS
+One should interpret for her, she looks wild;
+A hunted deer new-taken in the toils.
+

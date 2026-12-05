@@ -1,0 +1,43 @@
+@page 57
+If, for old crimes, he presently must die,
+  That of death’s glory not a beam be shorn,
+  Who that hath ears to hear can boast him born
+Under a star of scatheless destiny?
+
+@speaker AGAMEMNON
+_Within the palace._ Oh, I am wounded with a mortal wound!
+
+@speaker CHORUS
+Hush! Who is he that crieth out? Who shrieks
+Wounded unto the death?
+
+@speaker AGAMEMNON
+Again! O God!
+
+@speaker CHORUS
+Now by the crying of the king I know
+The deed is done; but what shall we do?
+%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "ifr" [Everyman-extra]
+
+@speaker CHORUS (1)
+                Oh,
+%% indent capped at 8 em (print: about 18 em)
+      Summon the citizens!
+%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "Ph" [Everyman-extra]
+
+@speaker CHORUS (2)
+                Break in! Break in!
+%% indent capped at 8 em (print: about 12 em)
+      And put to proof this corrigible sin
+      At the sword’s point!
+%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "Sh," [Everyman-extra]
+
+@speaker CHORUS (3)
+                There thou and I are one,
+%% indent capped at 8 em (print: about 11 em)
+      What is to do, let it be quickly done.
+
+@speaker CHORUS (4)
+  It leaps to light; now is their signal flown;
+      This flourish sets oppression on its throne.
+

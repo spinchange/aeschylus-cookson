@@ -1,0 +1,47 @@
+@page 51
+@speaker CHORUS
+                We are nice
+%% indent capped at 8 em (print: about 9 em)
+When Fortune’s kind, ’tis nothing singular.
+
+@speaker CASSANDRA
+He was a stormy wooer and wrought hard
+To win me.
+
+@speaker CHORUS
+  Was’t e’en so? And came ye then,
+As is the way of love, to getting children?
+
+@speaker CASSANDRA
+I did consent with Loxias and broke
+My promise.
+
+@speaker CHORUS
+  Had’st thou then the divine gift
+Of prophecy?
+
+@speaker CASSANDRA
+    Even then I told my people
+All that they had to suffer.
+
+@speaker CHORUS
+              How could’st ’scape
+The wrath of Loxias?
+
+@speaker CASSANDRA
+            This was my doom;
+That none to whom I spake believed on me.
+
+@speaker CHORUS
+But we have heard thee speak, and we believe
+Thy words are truth.
+
+@speaker CASSANDRA
+          Ah-h,—God! Again
+The pang—the rocking blast—the reeling brain,
+%% FLAG: p. 51 (pdf 60) Everyman diff: 1924 "pang the" vs Everyman "aces" [phrase]
+And the clear vision through the pain!
+Look there! They sit—they have come home to roost
+These babes, the sorry semblance of sick dreams!
+Dead children, dead—butchered by their own kin!
+Their hands are full of meat; their mess; their own

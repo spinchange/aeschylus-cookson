@@ -1,0 +1,52 @@
+@page 13
+@speaker CHORUS
+Have taken—troth, thy words have taken wing;
+I think my unfaith scared them.
+
+@speaker CLYTAEMNESTRA
+                Troy is taken;
+%% indent capped at 8 em (print: about 9 em)
+Troy—do you mark me?—in the Achæans’ hands.
+
+@speaker CHORUS
+Oh, joy! too sweet, too sudden! It draws tears
+From these old eyes.
+
+@speaker CLYTAEMNESTRA
+          Indeed, they speak for thee;
+They vouch a loyal heart.
+
+@speaker CHORUS
+              But is it true?
+And hast thou any proof?
+
+@speaker CLYTAEMNESTRA
+              Oh, proof enough—
+Or we are gulled by God.
+
+@speaker CHORUS
+              Whether art thou
+In credulous mood under the power of dreams?
+
+@speaker CLYTAEMNESTRA
+’Tis not my way to noise abroad a nothing
+That nods to me in sleep.
+
+@speaker CHORUS
+              Then has a tale
+Wing-swift made fat your hope?
+
+@speaker CLYTAEMNESTRA
+                You rate me low,
+%% indent capped at 8 em (print: about 10 em)
+You reckon me a giddy girl.
+
+@speaker CHORUS
+                How long
+Is’t since the town was taken?
+
+@speaker CLYTAEMNESTRA
+                This same night
+%% indent capped at 8 em (print: about 9 em)
+That’s now in travail with the birth of day.
+

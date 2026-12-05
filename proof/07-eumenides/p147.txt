@@ -1,0 +1,40 @@
+@page 147
+@speaker ATHENA
+Shall I direct them now to cast their votes,
+As conscience dictates? Hath enough been said?
+
+@speaker CHORUS
+We have shot every arrow from our bow;
+Nothing remains but to abide the event.
+
+@speaker ATHENA
+Surely. (To Apollo and Orestes) And how
+shall I do right by you?
+
+@speaker APOLLO
+Ye have heard what ye have heard: think on your oaths;
+Carry to the urn the verdict of your hearts.
+
+@speaker ATHENA
+Ye men of Athens, hear my law; ye judges
+That try this cause, the first for man’s blood shed.
+Henceforth to Aegeus’ congregated host
+%% FLAG: p. 147 (pdf 156) Everyman diff: 1924 "Aegeus’" vs Everyman "Aegus’" [similar-word]
+This Court shall be an ordinance for ever;
+This Hill of Ares, once a place of arms
+Where leaguering Amazons pitched their tents, what time
+They warred with Theseus and their jealous towers
+New-raised against our sovran citadel;
+And sacrificed to Ares, whence the Rock
+Is called the Rock Areian. There shall Awe,
+With civil Fear, her kinsman, night and day
+Perpetual sessions hold to punish wrong,
+If that my sons depart not from my law.
+For, an thou foul the spring with flood or mire
+The fresh and sparkling cup thou’lt find no more.
+Nor anarchy nor arbitrary power
+Would I have Athens worship or uphold,
+Nor utterly banish Fear from civic life.
+For who is virtuous except he fear?
+This seat of Awe kept ever formidable
+Shall be a wall, a bulwark of salvation,

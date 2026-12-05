@@ -1,0 +1,38 @@
+@page 29
+So sudden was the blow, our men so spent,
+Our fleet so shattered. And, if any of them
+Is alive to-day, certes, they give us up
+For lost, as we think them.
+                Hope for the best.
+%% indent capped at 8 em (print: about 11 em)
+And yet of Menelaus your first thought
+Must be that he is sore distressed. Howbeit,
+If any ray of the sun bring note of him,
+His leaf unwithered and his eye unclosed,
+There is a hope, that by some artifice
+Of Zeus, not minded yet to destroy his house,
+He may come home again. Now you have heard
+My story, and may warrant all is true.
+@dir [Exit.
+
+@speaker CHORUS
+      Tell me who it was could frame
+      So unerringly her name?
+      Was’t not one we cannot see,
+      Prophet of Futurity?
+      Did not Fate his tongue inspire,
+      Calling on her naming day
+      Her, world’s strife, and world’s desire,
+      Bride of Battle, “Helena”?
+      Helen! Ay, Hell was in her kiss
+%% FLAG: p. 29 (pdf 38) Everyman diff: 1924 "Ay," vs Everyman "Ah," [different-word]
+      For ships and men and polities,
+      When, from behind her amorous veil,
+      She sallied forth with proud, full sail,
+      And Love’s dallying wind blew fair,
+      That Iris to earth-born Zephyr bear.
+%% FLAG: p. 29 (pdf 38) Everyman diff: 1924 "bear." vs Everyman "bare." [similar-word]
+      Then followed after, in full cry,
+      As hounds and huntsmen take the field,
+      Of gallants a fair company,
+      That pressed their suit with lance and shield.

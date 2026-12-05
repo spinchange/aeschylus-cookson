@@ -1,0 +1,42 @@
+@page 156
+@speaker CHORUS
+O Fate! How heavy is thy hand!
+  How grievous are the gifts that thou dost bring!
+Great shade of Œdipus who banned
+  His own offspring,—
+Offended ghost—Erinys black as hell,
+Surely thou art of might unconquerable!
+
+@speaker ANTIGONE
+Now thou know’ St thou didst transgress!
+
+@speaker ISMENE
+Now thou own’st thy wickedness!
+
+@speaker ANTIGONE
+Back returned with murderous stride!
+
+@speaker ISMENE
+Fugitive and fratricide!
+
+@speaker ANTIGONE
+Oh, the woeful victory!
+
+@speaker ISMENE
+Oh, the sorry sight to see!
+
+@speaker ANTIGONE
+Wail the grief!
+
+@speaker ISMENE
+Weep the wrong!
+
+@speaker ANTIGONE
+To home and country both belong!
+
+@speaker ISMENE
+Mine the woe!
+
+@speaker ANTIGONE
+This long anguish ends even so!
+

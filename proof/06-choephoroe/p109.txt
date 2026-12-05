@@ -1,0 +1,42 @@
+@page 109
+My breast; be tender to it; thy soft gums
+Did in thy drowze so often drink its milk.
+%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "drowze" vs Everyman "drowse" [similar-word]
+
+@speaker ORESTES
+Pylades, what now? Shall I be tender to her?
+
+@speaker PYLADES
+What then were Loxias’ prophesyings worth,
+His holy oracles? What oaths deep-sworn?
+Better the world thine enemy than Heaven!
+
+@speaker ORESTES
+Thou art my better mind; thou counsellest well.
+Come here; I mean to slay thee where he lies,
+Whom thou didst count a better than my father.
+Sleep with him in death since thou lov’st him, and hat’st
+Him whom thou oughtest truly to have loved.
+
+@speaker CLYTAEMNESTRA
+I nursed thee; I would fain grow old with thee!
+
+@speaker ORESTES
+What? Kill my father and make thy home with me!
+%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "Kill" vs Everyman "Kiil" [similar-word]
+
+@speaker CLYTAEMNESTRA
+Destiny, dear child, was partner in my guilt.
+
+@speaker ORESTES
+And Destiny accomplishes thy doom.
+
+@speaker CLYTAEMNESTRA
+Child, fear’st thou not a mother’s malison?
+
+@speaker ORESTES
+Mother! You cast me out to misery!
+
+@speaker CLYTAEMNESTRA
+Not cast thee out. They were our trusty friends!
+

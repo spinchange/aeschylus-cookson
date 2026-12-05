@@ -1,0 +1,35 @@
+@page 101
+@speaker IOI
+Find full suppliance for the weary road.
+@dir (To Electra)
+Do you bestow him in the men’s guest-chambers,
+His company and all his retinue.
+Let them be treated as becomes our house;
+And be it done as you shall answer it.
+@dir Electra, Orestes and Pylades enter the Palace.
+These news we will impart unto our lord;
+And he and I, with help of our good friends,
+Take counsel touching this calamity.
+@dir Clytæmnestra follows.
+
+@speaker CHORUS
+Content! Content! Oh, when shall we,
+Dear’st handmaidens, fully lustily
+%% FLAG: p. 101 (pdf 110) Everyman diff: 1924 "fully" vs Everyman "full" [similar-word]
+Orestes’ triumph-song resound?
+Majestic earth! Thou cliff high-shored,
+Whose shadow sleeps on the longships’ lord,
+Give ear and send us present aid!
+Now is the hour of combat knolled,
+And Parley, with the tongue of gold,
+In guile unguessed moves darkly dight,
+And Nether Hermes cloaked in Night
+Shall watch this grim and bloody round
+Fought to the death with naked blade.
+@dir The Nurse is seen passing within.
+The mischief works! His hand is in, our guest!
+Orestes’ nurse, all tear-bedabbled. Hist!
+Where steps Kilissa at the dark entry,
+Unsalaried Sorrow all her company?
+@dir The Nurse comes to the door.
+

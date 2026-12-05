@@ -1,0 +1,43 @@
+@page 154
+@speaker ISMENE
+Wail the woe!
+
+@speaker ANTIGONE
+Make grief thy song!
+
+@speaker ISMENE
+Let thy tears flow!
+
+@speaker ANTIGONE AND ISMENE
+Misery! Ah, misery!
+
+@speaker ANTIGONE
+Oh, maddened breast!
+
+@speaker ISMENE
+Oh, moaning heart!
+
+@speaker ANTIGONE
+Wept with all tears thou art!
+
+@speaker ISMENE
+And thou of all unhappy things unhappiest!
+
+@speaker ANTIGONE
+Slain by thine own thou liest dead!
+
+@speaker ISMENE
+Yea, and this hand its own blood shed!
+
+@speaker ANTIGONE
+So is a tale of grief twice told!
+
+@speaker ISMENE
+A double horror to behold!
+
+@speaker ANTIGONE
+Two woes in dreadful neighbourhood!
+
+@speaker ISMENE
+They lie together mingled in their blood!
+

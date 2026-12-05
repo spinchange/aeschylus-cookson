@@ -1,0 +1,41 @@
+@page 86
+@speaker CHORUS
+Child, the proud spirit of the dead
+Succumbs not to the ravening tooth of fire.
+Their passions work, when life is fled:
+    The mourner’s wail
+Discovers him that did the wrong.
+And lamentation for a murdered sire
+A hunter is, that rallies to the trail
+    All dogs that e’er gave tongue.
+
+@speaker ORESTES
+Harken then, father, our lament,
+%% FLAG: p. 86 (pdf 95) Everyman diff: 1924 "Harken" vs Everyman "Hearken" [similar-word]
+While at thy mounded tomb our salt tears flow;
+An alternating song, of sad concent,
+Dirged by thy children; suppliants that crave
+Access to thee; banned, both, from thy high hall,
+Met at the common refuge of thy grave.
+What’s here of good? Where’s aught that is not woe?
+And is not Doom the master of us all?
+
+@speaker CHORUS
+But God can touch the broken strings To melody divine;
+And for this unrejoicing round,
+The burden of sepulchral ground,
+In the high banquet-hall of kings
+    Blithe song bring in new wine.
+
+@speaker ORESTES
+Oh, if ’neath Ilium’s wall,
+Gashed by some Lycian spear,
+Father, thou hadst fall’n in fight,
+Then hadst thou left thy house great praise,
+And to thy children in the public ways
+Honour in the eyes of all.
+Then thine had been a sepulchre
+Builded of many hands beyond the sea,
+And easy would our burden be,
+And all its weight of earth how light!
+

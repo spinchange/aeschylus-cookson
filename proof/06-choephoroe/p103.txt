@@ -1,0 +1,48 @@
+@page 103
+And I must get me to this dunghill dog
+Will take my tidings with a greedy ear.
+
+@speaker CHORUS
+How did she bid him come,—in what array?
+%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "K" [Everyman-extra]
+
+@speaker NURSE
+How? Say’t again: I do not understand thee.
+
+@speaker CHORUS
+Or with his bodyguard or unattended?
+
+@speaker NURSE
+She bade him bring his Yeomen of the Guard.
+
+@speaker CHORUS
+Never deliver to the brute her message!
+Tell him to come alone, that he may hear
+From lips unawed; say, ‘quickly, cheerly come!’
+A tale that’s warped oft straightens in the telling!
+
+@speaker NURSE
+Dost mean that these are welcome news to thee?
+
+@speaker CHORUS
+’Tis an ill wind Zeus cannot turn to good.
+
+@speaker NURSE
+Good? And our hope, our dear Orestes dead?
+
+@speaker CHORUS
+’Twere no mean prophet could expound my text.
+
+@speaker NURSE
+What mean’st? Hast aught that squares not with the tale?
+
+@speaker CHORUS
+Run! Take thy message, do as thou art bid:
+Safe in Heaven’s Hands is all that touches Heaven.
+
+@speaker NURSE
+Well, I will suffer ye to have it so;
+And by the bounty of God may all end well.
+%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "CHORAL HyMN" [Everyman-extra]
+@dir [Exit Nurse.
+

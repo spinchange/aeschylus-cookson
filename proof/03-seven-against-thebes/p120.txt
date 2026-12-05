@@ -1,0 +1,37 @@
+@page 120
+@speaker ETEOCLES
+These be men’s matters,—blood of sacrifice,
+Offerings to oracles, when deedy war
+Puts all things to the test; your business
+Is submiss silence, and to bide within.
+
+@speaker CHORUS
+It is the Gods who keep yet unsubdued
+The land wherein we dwell; our walléd town
+Unravaged of this armed multitude:
+Shall what we do then call their vengeance down?
+
+@speaker ETEOCLES
+I grudge not that to the high heavenly race
+Ye pay all honour: but, lest ye corrupt,
+As cravens can, the manhood of the realm
+Calm your wild transports; this is fear’s excess.
+
+@speaker CHORUS
+The sudden girding on of warlike gear
+Confused upon my startled senses came,
+Confounding them the more; surprised by fear
+I sought this castled crag of ancient fame.
+
+@speaker ETEOCLES
+I charge ye, if they tell of wounds and death
+Fasten not on the tale with frantic cries,
+For human carnage is God Ares’ meat.
+
+@speaker CHORUS
+I hear the neighing steeds!
+
+@speaker ETEOCLES
+                              Hear if thou must!
+Yet seem not so discernibly to hear!
+

@@ -1,0 +1,46 @@
+@page 93
+@speaker ELECTRA
+Wilt not lift up thy well-beloved head?
+%% FLAG: p. 93 (pdf 102) Everyman diff: 1924 "beloved" vs Everyman "belovéd" [similar-word]
+
+@speaker ORESTES
+Bid Justice rise and battle for thine own;
+Or let us close with them, as thou wast thrown,
+If thou wouldst quell their might that dealt thee doom!
+
+@speaker ELECTRA
+Hear this last cry, my father, hear and save!
+Lo, the young eagles gather at thy grave;
+Pity the man-child and the woman’s womb!
+
+@speaker ORESTES
+Let not this seed of Pelops be destroyed!
+For then, in spite of Death, thou art not dead.
+
+@speaker ELECTRA
+Children are voices that shake off the lethe
+Of drowsy Death; yea, floats, whereby the thread
+And thin-wove line of Being is up-buoyed
+Above the swallowing gulfs that yawn beneath.
+
+@speaker ORESTES
+Hear for thy sake the voice of our despair;
+Thou sav’st thyself if thou receive our prayer.
+
+@speaker CHORUS
+Right well have ye discoursed your argument,
+Fit homage to an evil fate unmourned.
+And now, since thou hast nerved thee for the act,
+Dare it, and put thy Fortune to the touch.
+
+@speaker ORESTES
+So shall it be; ’tis nothing from my course
+To ask the meaning of these cups, and why
+Her after-scruple tends a cureless sorrow.
+Is Death a simpleton that she dares make
+Such poor amends? What shall I think of these
+Sorry bestowals for her huge offence?
+Why, if a man should lavish all he has
+For one least drop of blood, ’twere labour lost.
+I prithee, if thou can’st, enlighten me.
+

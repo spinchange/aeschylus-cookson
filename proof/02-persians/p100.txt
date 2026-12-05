@@ -1,0 +1,34 @@
+@page 100
+@speaker CHORUS
+        Fraught with awe for thy fate
+        My weeping shall be;
+        Whelmed ’neath the weight
+        Of the weltering sea
+I am fain to wail forth my lament for thy realm and thy house and for thee!
+
+@speaker XERXES
+Ionia’s embattled might,
+Ionia’s men-of-war,
+In Ares’ fatal armour dight,
+Spurred by the foaming oar,
+Swept men, ships, honour, all, away:
+And there was left the wild waves’ play
+Heard in the lone of loveless night
+On that disastrous shore.
+
+@speaker CHORUS
+Woe! Woe! thrice woe!
+
+@speaker XERXES
+Inquire of me and ask all ye are fain to know.
+
+@speaker CHORUS
+Where, where is that great multitude,
+Leal vassals of thy throne,
+Pharandaces, Agabatas,
+Susas and Pelagon?
+Oh, tell me where is Psammis?
+Where is Susiskanes,
+Who from Ecbatana rode forth,—
+And Dotamas?
+

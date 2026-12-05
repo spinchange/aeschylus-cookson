@@ -1,0 +1,34 @@
+@page 160
+@speaker ATHENA
+Take all my thanks; my heart goes with your prayers.
+Myself will lead you by the torches’ blaze
+Down to your habitation ’neath the earth
+With these my ministrants round my Statua
+On duteous watch; the apple of the eye
+Of Theseus’ land, a famous company
+Of little ones and wives and beldames old.
+We’ll mantle them in cloaks of scarlet fine
+And all about them shake the bright fireshine,
+Give these New Dwellers noble welcoming
+That goodly men from their goodwill may spring.
+
+@speaker ESCORT
+    Pass on your way, ye mighty,
+      Ye Jealous in honour pass on,
+    Children of Night unbegotten,
+      Seed of her womb unsown,
+    With pomp and triumph and holy mirth,
+      (Hush! Good words, all ye people!)
+    And prayer and sacrifice descend
+    Down to the dark, diluvial earth.
+      (Hush! Good words all ye people!)
+    Come, ye Majestic Spirits, come,
+    Bring good luck to your new-found home
+    By the glad bright light of the burning brand!
+      (Cry, cry aloud with jubilee!)
+    Peace to thee and peace to thee
+    And peace for ever in Pallas’ land!
+    Partnered with happy Destiny
+    All-seeing Zeus hath wrought to this end!
+      (Cry, cry aloud with jubilee!)
+@dir Exeunt.

@@ -1,0 +1,40 @@
+@page 10
+@speaker DANAUS
+                              May he look
+Graciously on us: if it pleases him,
+All will be well. Call now upon this child
+Of Zeus.
+
+@speaker CHORUS
+                  I call upon the radiant Sun,
+The saving source of health, to heal our woes,
+And pure Apollo once exiled from heaven;
+God though he is, he knows this earthly lot,
+And feels perhaps for frail mortality.
+
+@speaker DANAUS
+May he in very deed commiserate
+And stand a ready helper by our side.
+
+@speaker CHORUS
+Which of these Gods shall I next invoke?
+
+@speaker DANAUS
+                              I see
+The trident of the Isthmian King.
+
+@speaker DANAUS
+%% FLAG: misprint kept as printed: "Danaus" (WS corrects to "Chorus"), p. 10
+
+                            He gave
+Fair passage to our vessel: welcome fair
+May he accord on land.
+
+@speaker DANAUS
+                    And here is Hermes,
+After the way the Hellenes fashion him.
+
+@speaker CHORUS
+Well met indeed: I pray that he may prove
+A herald of glad tidings.
+

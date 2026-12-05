@@ -1,0 +1,41 @@
+@page 179
+@speaker PROMETHEUS
+A load of toil and a light mind withal.
+
+@speaker OCEANUS
+Then give me leave to call that sickness mine.
+Wise men accounted fools attain their ends.
+
+@speaker PROMETHEUS
+But how if I am galled by thine offence?
+
+@speaker OCEANUS
+There very palpably thou thrustest home.
+
+@speaker PROMETHEUS
+Beware lest thou through pity come to broils.
+
+@speaker OCEANUS
+With one established in Omnipotence?
+
+@speaker PROMETHEUS
+Of him take heed lest thou find heaviness.
+
+@speaker OCEANUS
+I am schooled by thy calamity, Prometheus!
+
+@speaker PROMETHEUS
+Pack then! And, prithee, do not change thy mind!
+
+@speaker OCEANUS
+Thou criest ‘On’ to one in haste to go.
+For look, my dragon with impatient wings
+Flaps at the broad, smooth road of level air.
+Fain would he kneel him down in his own stall.
+
+@dir [Exit OCEANUS.
+
+@speaker CHORUS (after alighting)
+I mourn for thee, Prometheus, minished and brought low,
+Watering- my virgin cheeks with these sad drops, that flow
+%% FLAG: WS/OCR p. 179: odd spacing/punctuation "g- m" in WS text (stray hyphen or space?); check against scan (artefact)

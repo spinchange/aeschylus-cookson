@@ -1,0 +1,32 @@
+@page 109
+@speaker CHORUS
+Woe! Woe! Woe!
+
+@speaker XERXES
+And whence ye came with footstep slow
+And cry of wail and weeping go.
+
+@speaker CHORUS
+Woe! Woe! Woe!
+
+@speaker XERXES
+Through all the city let your voice be sent!
+
+@speaker CHORUS
+Through all the city one lament.
+
+@speaker XERXES
+Groan, ye who did so delicately tread!
+
+@speaker CHORUS
+O Persian earth, I stumble on your dead!
+
+@speaker XERXES
+Yea, yea, yea!
+In the oared galleys they were cast away!
+
+@speaker CHORUS
+My groanings shall thine escort be!
+I’ll play thee home with such sad minstrelsy!
+
+@dir [Exeunt

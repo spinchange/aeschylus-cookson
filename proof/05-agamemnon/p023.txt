@@ -1,0 +1,46 @@
+@page 23
+If in old time returning majesty
+Your bright looks graced, beam now on a royal man
+After long years restored. Day after night
+To you, to us and all in presence here,
+Comes Agamemnon King. Oh, greet him well,—
+For it becomes you well—that hewed down Troy
+With the great cross-axe of Justice-dealing Zeus;
+Broke up her soil and wasted all her seed.
+Such grievous bondage fastened on Troy’s neck
+Cometh the King, old Atreus’ son first-born;
+A happy man! Of all men now alive
+Most worthy to be had in honour. Not
+Lord Paris, nor the guilty city, dare
+Boast they dealt us measure more bountiful
+Than we requited unto them with tears.
+Judged guilty both of rape and larceny,
+His spoil is forfeit; he hath harvested
+The total ruin of his father’s house.
+So Priam’s sons pay twofold for his crimes.
+
+@speaker CHORUS
+Joy to thee, herald of the Achæan host!
+
+@speaker HERALD
+My joy is at the full; now let me die;
+I’ll not complain to the Gods, death comes too soon.
+%% FLAG: p. 23 (pdf 32) Everyman diff: 1924 "I’ll" vs Everyman "I Il" [phrase]
+%% FLAG: p. 23 (pdf 32) Everyman diff: 1924 "" vs Everyman "Coo" [Everyman-extra]
+
+@speaker CHORUS
+I see how ’tis with thee: love of thy land
+Proved a sore exerciser of thy heart.
+
+@speaker HERALD
+So sore, that now mine eyes are wet withtears
+%% FLAG: p. 23 (pdf 32) Everyman diff: 1924 "withtears" vs Everyman "with tears" [run-together-1924]
+In joy’s revulsion.
+
+@speaker CHORUS
+        Then ’twas a sweet distemper.
+
+@speaker HERALD
+Was it so sweet? You must expound me that
+Or I shall never master it.
+

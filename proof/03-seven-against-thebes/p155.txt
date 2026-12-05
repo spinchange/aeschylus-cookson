@@ -1,0 +1,42 @@
+@page 155
+@speaker CHORUS
+O Fate! How heavy is thy hand!
+  How grievous are the gifts that thou dost bring!
+Great shade of Œdipus who banned
+  His own offspring,—
+Offended ghost—Erinys black as hell,
+Surely thou art of might unconquerable!
+
+@speaker ANTIGONE AND ISMENE
+Misery! ah, misery!
+
+@speaker ANTIGONE
+Sorrow’s gifts are ill to see!
+
+@speaker ISMENE
+These back from exile thou didst bring to me!
+
+@speaker ANTIGONE
+He fought and slew; yet home is far away!
+
+@speaker ISMENE
+He won the cause, but perished in the fray!
+
+@speaker ANTIGONE
+Ill he sped—for he is fled!
+
+@speaker ISMENE
+And this poor soul is numbered with the dead!
+
+@speaker ANTIGONE
+Bad brotherhood was this!
+
+@speaker ISMENE
+Yea, and they had but little bliss!
+
+@speaker ANTIGONE
+One sorrow! One death-song!
+
+@speaker ISMENE
+Bewept with tears that weep a threefold wrong!
+

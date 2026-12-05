@@ -1,0 +1,35 @@
+@page 106
+And with one sinless Slaying
+  Slaughter the Seed of Sin!
+@dir Enter Aegisthus.
+
+@speaker AEGISTHUS
+I come not here unasked; a message reached me;
+I’m told there’s a strange rumour, certain men,
+Our guests, have brought, little to pleasure me;
+Orestes’ death. That were with a fresh load
+To chafe a sore that runs with fears unstaunched,
+And open bygone Murder’s aching scars.
+Shall I concede it true? Look’st forth clear-eyed?
+Or null and void as woman’s vain alarms;
+%% FLAG: p. 106 (pdf 115) Everyman diff: 1924 "Or" vs Everyman "Of" [different-word]
+A flight of sparks that presently come to nought?
+What canst thou tell me that shall clear my doubt?
+
+@speaker CHORUS
+Only that we have heard it: go within:
+Question the strangers, man to man; there lies
+The marrow and pith of all the news e’er brought.
+
+@speaker AEGISTHUS
+I’ll see this messenger and question him
+Again, if he was present at the death;
+Or vents a tale that hath no substance in it.
+They that would steal my wits first steal my eyes.
+@dir [Exit.
+
+@speaker CHORUS
+Open my lips, order my prayers aright,
+    O God above!
+Give them the strength, the breadth, the depth, the height,
+    Of my exceeding love!

@@ -1,0 +1,45 @@
+@page 24
+@speaker CHORUS
+              ’Twas love
+For love, longing for longing.
+
+@speaker HERALD
+                You would say
+That all your heart went with the army, all
+Our thoughts were turned towards home.
+
+@speaker CHORUS
+                Ay, oftentimes
+%% indent capped at 8 em (print: about 12 em)
+I groaned aloud for dim disquietude.
+
+@speaker HERALD
+But why so ill at ease? Why such black thoughts
+About the war?
+
+@speaker CHORUS
+      Pardon me; I have found
+Long since silence lays balm to a bruised heart.
+
+@speaker HERALD
+Why, the princes gone, were there ill-doers here
+Ye stood in dread of?
+
+@speaker CHORUS
+          In so much that now—
+Said ye not so?—’twere joy to die.
+
+@speaker HERALD
+                In truth
+%% indent capped at 8 em (print: about 11 em)
+We have done well; but take it all in all,
+A man may say that, as the years went by,
+We had our good times and our bad times. Who,
+Except the Gods, lives griefless all his days?
+Our sorry lodging and our seldom rest—
+And we lay hard with all our miseries,
+Would furnish forth a tale—why is there aught
+Costs men a groan we knew not every day?
+These were sea hardships; but ’twas worse ashore.
+There we must lie down under enemy walls.
+The sky dropped rain, the earth did ceaselessly

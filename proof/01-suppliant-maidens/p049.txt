@@ -1,0 +1,37 @@
+@page 49
+@speaker HERALD
+Get thee aboard and with a better grace;
+Else shall thy gauzes, muslins and thy veils
+Cry out for ruth and rending reck them not.
+
+@speaker CHORUS
+They overpower me! Chiefs, lords, princes, save!
+
+@speaker HERALD
+Anon, anon! Courage! Thou soon shalt have
+Princes enow: Ægyptus’ fifty sons!
+Be of good cheer; thou shalt not lack for lords!
+
+@speaker CHORUS
+Lost, lost—O King—O sacrilegious slave!
+
+@speaker HERALD
+I have thee now; heave her aboard by the hair:
+She’s a slack one and slow of hearing.
+
+@dir [Enter KING with armed ATTENDANTS.
+
+@speaker KING
+                                    Hold!
+Ruffian, what’s this? How darest thou insult
+Pelasgian soil, ay, and Pelasgia’s sons?
+Or dost thou think thou’rt come to a land where none
+But women dwell? Barbarian to Greek
+Is used to be more humble. Thou wilt find
+That thy wild shooting misses the just scope
+And aim of action, reckoning up thy wrong.
+
+@speaker HERALD
+I take thee at thy word and ask thee, where
+I reach beyond what law and justice warrant?
+

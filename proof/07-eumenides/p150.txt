@@ -1,0 +1,42 @@
+@page 150
+@speaker APOLLO
+Sirs, count the votes; make strictest scrutiny,
+With holy fear, lest Judgement go awry.
+%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]
+A vote o’er-looked may work most grievous wrong:
+%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "o’er looked" vs Everyman "o’erlooked" [hyphenation-1924]
+A single pebble save a tottering house.
+@dir A pause.
+
+@speaker ATHENA
+The accused is found ‘not guilty ‘of the charge;
+The tellers certify an equal count.
+
+@speaker ORESTES
+O Pallas! O Preserver of my race!
+To my lost realm my father once possessed
+Thou hast restored me! Now shall all Greece say,
+‘True Son of Argos, lord of his father’s substance,
+He dwelleth with his own.’ Pallas wrought this
+And Loxias and the Almighty Third,
+The Saviour. Moved by my sire’s fate, He saw,
+And saved from them that pled my mother’s cause.
+Now e’er I go to mine own house I swear
+Unto Thy land and all Thy host an oath
+Succeeding ages shall fulfil: no prince
+Of earth shall carry here the barbed spear.
+%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "barbed" vs Everyman "barbéd" [similar-word]
+When we are in our graves we will confound
+Who break this oath with sorry misadventure;
+Their ways be weariness, their paths forbid,
+And for their rapine they shall reap but ruth.
+But if they shall keep faith, gird them with might
+For Pallas’ city, we will show them grace.
+Goddess, farewell; be matchless still in arms,
+Find still a valiant people strong to throw
+All who rise up against Thee; keep Thee safe
+And with their sword win victory for Thee!
+%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "victory" vs Everyman "" [1924-extra]
+%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "" vs Everyman "victory!" [Everyman-extra]
+@dir Exit.
+

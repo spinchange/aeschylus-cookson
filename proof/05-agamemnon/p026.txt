@@ -1,0 +1,40 @@
+@page 26
+@speaker CLYTAEMNESTRA
+Oh, ages since I raised my jubilant shout,
+When the first fiery messenger of night
+Told Ilium was taken, and her stones
+Rased, ruined and removed. And one of you
+%% FLAG: p. 26 (pdf 35) Everyman diff: 1924 "Rased," vs Everyman "Razed," [similar-word]
+Did gird me then, saying, “Dost think Troy sacked
+“Because men set a match to wood?—By God,
+“A woman’s heart is lightly lifted up.”
+So they supposed me crazed; and still I made
+Oblation; and a general cry of joy—
+Most womanly!—rent the air; and in the shrines
+They fed sweet spices to the hungry flame.
+And now I will not hear thee more at large;
+I shall know all from the king’s lips. There’s much
+Asks swift despatch, that my most sacred lord
+%% FLAG: p. 26 (pdf 35) Everyman diff: 1924 "despatch," vs Everyman "dispatch," [similar-word]
+May have noblest of welcomes. Sweet the day,
+Sweetest of all days in a woman’s life,
+When for her husband she flings wide the gates
+And he comes back from service, saved by God!
+Take back this message; that he come with speed,
+For his land loves him; tell him he will find
+A true wife waiting when he comes, as true
+As her he left; the watch-dog of his house,
+Loyal to him, but savage to his foes;
+In nothing changed; one that has broke no seal,
+Nor known delight in other’s arms, nor felt
+The breath of censure more than she has dipped
+Cold steel in blood.
+@dir [Exit.
+
+@speaker HERALD
+        Strange how she boasts! Is’t not
+Though charged with truth, and something over charged,
+Scarce decent in a high-born lady’s mouth?
+
+@speaker CHORUS
+Well, she has done; you heard her, and I think

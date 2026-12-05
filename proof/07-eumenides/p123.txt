@@ -1,0 +1,33 @@
+@page 123
+Look at these wounds! Behold them with thy heart!
+When the soul sleeps the inward eye is bright:
+No glance of Fate is glimpsed in the waking day.
+Times without number at my hand ye lapped
+Your draughts not mixed with wine, abstemious cups;
+Your solemn midnight suppers I have roast
+At mine own hearth, when no God else is served.
+Acd yet all this is trampled in the dust;
+%% FLAG: p. 123 (pdf 132) Everyman diff: 1924 "Acd" vs Everyman "And" [different-word]
+And he is fled, gone like a fleet-foot fawn,
+As lightsome leapt the toils, and laughs full loud.
+Give ear! For I have pled for soul, for life,
+For being! Wake, Goddesses of the Deep!
+A dream that once was Clytaemnestra calls.
+@dir A noise of whining
+Whimper and whine, but you have lost your man.
+He hath his friends, and they are not like mine.
+@dir Whining
+Thou sleepst too sound; thou car’st not for my wrong;
+Orestes that spilled his mother’s blood flits free.
+@dir Growling
+Thou snarling slug-a-bed! Wilt not get up?
+What hast thou done but evil since Time was?
+@dir Growling
+Weariness and Sleep, the arch-conspirators,
+Have stolen the fell Dragon’s strength away!
+@dir Two sharp howls
+
+@speaker A FURY (still asleep)
+There, there, there, there!
+Ware, hound!
+

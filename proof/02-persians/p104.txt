@@ -1,0 +1,35 @@
+@page 104
+@speaker XERXES
+So great a host, and all are gone!
+And I am left, a thing men look upon
+And weep and wail!
+
+@speaker CHORUS
+                        O royal Persian!
+What hast thou not lost?
+
+@speaker XERXES
+                      Nay, behold and see
+Of sumptuous superfluity
+The poor remains: the remnant left to me!
+
+@speaker CHORUS
+Yea, yea; thou hast lost ships, men, gear—
+
+@speaker XERXES
+But worse remains: all Persia’s power is here,
+Clapped in the compass of an arrow-case!
+
+@speaker CHORUS
+Ye gods, into how little space
+Is crept thy treasure still unspent!
+
+@speaker XERXES
+Yet in this quiver there is room enough
+To hold the relics of my armament.
+
+@speaker CHORUS
+Of bag and baggage, store and stuff,
+Artillery and equipage, O King,
+Hast thou brought back safe home this despicable thing?
+

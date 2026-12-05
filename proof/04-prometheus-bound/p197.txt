@@ -1,0 +1,44 @@
+@page 197
+@speaker PROMETHEUS
+                        Why dost thou ask
+What I may not declare?
+
+@speaker IO
+                              And shall he quit
+The throne of all the worlds, by a new spouse
+Supplanted?
+
+@speaker PROMETHEUS
+                She will bear to him a child,
+And he shall be in might more excellent
+Than his progenitor.
+
+@speaker IO
+%% FLAG: WS/OCR p. 197: WS "IO" / OCR "-" (ws-extra)
+                                And he will find
+No way to parry this, strong stroke of fate?
+
+@speaker PROMETHEUS
+None save my own self—when these bonds are loosed.
+
+@speaker IO
+And who shall loose them if Zeus wills not?
+
+@speaker PROMETHEUS
+                          One
+Of thine own seed.
+
+@speaker IO
+                  How say’st thou? Shall a child
+Of mine release thee?
+
+@speaker PROMETHEUS
+                            Son of thine, but son
+The thirteenth generation shall beget.
+
+@speaker IO
+A prophecy oracularly dark.
+
+@speaker PROMETHEUS
+Then seek not thou to know thine own fate.
+

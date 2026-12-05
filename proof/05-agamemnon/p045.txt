@@ -1,0 +1,44 @@
+@page 45
+@speaker CLYTAEMNESTRA
+Mad, sirrah, mad, and listening to her own
+Contrarious heart; a captive newly caught,
+Champing the bit, until her puny strength
+She foam away in blood. Enough of this:
+I’ll waste no more words to be so disdained.
+@dir Exit.
+
+@speaker CHORUS
+My heart’s too full of pity to be wroth.
+Sad lady, leave thy car; there is no way
+But this, come down and take thy yoke upon thee.
+
+@speaker CASSANDRA
+            Woe! Woe! Woe!
+            Apollo! Apollo!
+
+@speaker CHORUS
+Why dost thou mourn for Loxias? Is he
+Natured like us to ask a threnody?
+
+@speaker CASSANDRA
+Woe! Woe! Woe!
+      Apollo! Apollo!
+
+@speaker CHORUS
+Again! she doth affront the God; not so
+Must we draw nigh him, wailing, wailing woe.
+
+@speaker CASSANDRA
+Apollo! Apollo! God of the great
+Wide ways of the world, my path is made strait!
+Not twice shall I shun thee, my Foe and my Fate!
+
+@speaker CHORUS
+Ha! Her own grief’s her theme; the God-given Mind
+Bondage can break not, no, nor fetters bind!
+
+@speaker CASSANDRA
+Apollo! Apollo! God of the Ways,
+What road is this, thou darkener of my days?
+What house that bends on me so stern a gaze?
+

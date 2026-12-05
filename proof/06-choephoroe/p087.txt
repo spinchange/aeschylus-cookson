@@ -1,0 +1,41 @@
+@page 87
+@speaker CHORUS
+  And in the Kingdom of the Dark,
+Welcome wert thou to souls that nobly died;
+    A lord of majesty and mark,
+        The cupbearer
+Of Hell’s vast Thrones; for while thou yet hadst
+      breath
+Thou wast a King; and, in that Kingdom wide,
+Next them that the huge orb of Fate upbear,
+    Their rod and sceptre Death!
+
+@speaker ELECTRA
+No, not on Troy’s far plain
+Would I have thee lie, interred,
+Where Scamander’s waters flow,
+With meaner men that fell to the spear,
+But none, oh, none, that was thy peer.
+Death should have first thy murderers slain;
+And, haply, we had heard
+Some far-off rumour of their dying,
+And never ate the bread of sighing
+Nor tasted of this cup of Woe.
+
+@speaker CHORUS
+Thy tongue, child, tells of things more worth Than any weight of gold,
+%% FLAG: p. 87 (pdf 96) Everyman diff: 1924 "tongue," vs Everyman "tongve," [similar-word]
+    Or aught of fabled bliss that’s told
+Of that far bourne beyond the bright North Star.
+So may’st thou range in fancy uncontrolled;
+But our hard hands scourge this unfeeling earth,
+And at the massy gate fast shut of old
+The summons knocks where our sole helpers are.
+They lift not white hands at heaven’s judgment-bar
+Who triumph now, under God’s malison;
+Yea, and by this the children’s cause is won.
+
+@speaker ORESTES
+Oh, ’twas fledged, that word, it clave
+The dull ear that sleeps in the grave.
+%% FLAG: p. 87 (pdf 96) Everyman diff: 1924 "dull" vs Everyman "duil" [similar-word]

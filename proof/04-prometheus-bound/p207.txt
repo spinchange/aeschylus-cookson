@@ -1,0 +1,41 @@
+@page 207
+@speaker PROMETHEUS
+                          Revel, forsooth!
+I would my enemies might hold such revels
+And thou amongst the first.
+
+@speaker HERMES
+                          Dost thou blame me
+For thy misfortunes?
+
+@speaker PROMETHEUS
+                        I hate all the Gods,
+Because, having received good at my hands,
+They have rewarded me with evil.
+
+@speaker HERMES
+                                      This
+Proves thee stark mad!
+
+@speaker PROMETHEUS
+                          Mad as you please, if hating
+Your enemies is madness.
+
+@speaker CHORUS
+                              Were all well
+With thee, thou’dst be insufferable!
+
+@speaker PROMETHEUS
+                                  Alas!
+
+@speaker HERMES
+Alas, that Zeus knows not that word, Alas!
+
+@speaker PROMETHEUS
+But ageing Time teacheth all knowledge.
+
+@speaker HERMES
+                                        Time
+Hath not yet taught thy rash, imperious will
+Over wild impulse to win mastery.
+

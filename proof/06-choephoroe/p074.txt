@@ -1,0 +1,33 @@
+@page 74
+A woeful look. O Zeus, give me to venge
+My father’s murder, fight upon my side.
+Pylades, let’s withdraw; I would fain know
+What may this woman’s supplication mean.
+%% FLAG: p. 74 (pdf 83) Everyman diff: 1924 "" vs Everyman "I0 [They withdraw, and the CHORUS enters in ... rectangle about the altar. [18 words]" [Everyman-extra]
+@dir They withdraw, and the Chorus enter, with Electra;
+
+@speaker CHORUS
+  Forth from the house they bid me speed
+With graveyard-cups to pour and these ill-tuned
+Ungentle hands quick-throbbing drum-beat sent:
+  These cheeks in tender witness bleed,
+A fresh-turned fallow with a gleaming wound;
+And my heart’s bread is evermore lament.
+
+  I tore my robe of fair tissue
+And the poor rags, methought, with anguish cried,
+Being too linen-soft and delicate
+  To be so wronged; or as they knew
+They wrapped a breast where laughter long had died,
+Or wailed a new malignancy of Fate.
+
+  For terror wild with lifted hair
+Wrung from the soul of sleep, dark dream-adept,
+In the dead hour of night a cry aghast:
+  A shriek it was, a shrill nightmare
+That broke from the bower, and where we women slept
+In heaviness and sullen anger passed.
+
+  And they whose judgment can expound
+The meaning of such dreams let a great cry,
+The word of power that doth God’s word engage:

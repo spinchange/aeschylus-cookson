@@ -1,0 +1,45 @@
+@page 91
+@speaker ELECTRA
+And I with heavy heart and streaming eyes!
+
+@speaker CHORUS
+And all our many voices sound as one! Rise, oh, rise,
+    And feel the sun:
+Be with us ’gainst the common enemy of all!
+
+@speaker ORESTES
+Plea shall encounter Plea, Power grapple Power!
+
+@speaker ELECTRA
+The righteous cause, ye Gods, judge righteously!
+%% FLAG: p. 91 (pdf 100) Everyman diff: 1924 "righteously!" vs Everyman "righzeously!" [similar-word]
+
+@speaker CHORUS
+I listen, and I shudder while ye pray: Destiny
+    Abides alway,
+But prayer can hasten on the inevitable hour!
+
+@speaker ORESTES
+Oh, heritage of Grief! Incarnate Woe!
+Oh, Bloody Hand of Doom that jars the strings!
+Now is the voice of melody brought low!
+
+@speaker ELECTRA
+Oh, how they grate, these harsh chords Sorrow wrings!
+
+@speaker ALL
+Pang on pang, and throe on throe!
+
+@speaker ORESTES
+Within there is no styptic for this wound,
+And the wide world is powerless to aid;
+By our own hands our safety must be found,
+
+@speaker ELECTRA
+Fury with fury, blood in blood be stayed.
+
+@speaker ALL
+This is our hymn to the Gods Earth-bound.
+
+@speaker CHORUS
+Hear, ye Earth-dwellers all, that have

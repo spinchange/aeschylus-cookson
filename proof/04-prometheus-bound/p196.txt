@@ -1,0 +1,43 @@
+@page 196
+From pain; but now of suffering there is
+No end in sight till Zeus shall fall.
+
+@speaker IO
+%% FLAG: WS/OCR p. 196: WS "IO" / OCR "-" (ws-extra)
+                                  And shall
+Zeus fall? His power be taken from him?—
+No matter when if true—
+
+@speaker PROMETHEUS
+                        ’Twould make thee happy
+Methinks, if thou could’st see calamity
+Whelm him.
+%% FLAG: WS/OCR p. 196: WS "Whelm" / OCR "\\'helm" (word)
+
+@speaker IO
+                    How should it not when all my woes
+Are of his sending?
+
+@speaker PROMETHEUS
+                    Well, then, thou may’st learn how
+These things shall be.
+
+@speaker IO
+                      Oh, who will snatch away
+The tyrant’s rod?
+
+@speaker PROMETHEUS
+                      Himself by his own vain
+And fond imaginings.
+
+@speaker IO
+                          But how? Oh, speak,—
+If the declaring draw no evil down!
+
+@speaker PROMETHEUS
+A marriage he shall make shall vex him sore.
+
+@speaker IO
+A marriage? Whether of gods or mortals? Speak!
+If this be utterable!
+

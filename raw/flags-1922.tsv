@@ -1,0 +1,43 @@
+play	page	line	ws_reading	ocr_reading	kind
+01-suppliant-maidens.txt	1	@scene SCENE: _Argos. A hill rises in the foreground, and on the summit of it stand altars and statues of many gods_. ENTER _the fifty_ DANAIDES, _with their slave girls, and_ DANAUS.	SCENE:	Cj3 Cjl tj3 ScEXE	block
+01-suppliant-maidens.txt	1	@scene SCENE: _Argos. A hill rises in the foreground, and on the summit of it stand altars and statues of many gods_. ENTER _the fifty_ DANAIDES, _with their slave girls, and_ DANAUS.	DANAIDES, _with	Daxaides, iffith	block
+01-suppliant-maidens.txt	18	Yet Justice champions these that fight for her.	that fight	mai tight	block
+01-suppliant-maidens.txt	23	That reverentially protects from wrong	That	I hat	block
+01-suppliant-maidens.txt	36	Forasmuch as they had pity;	pity;	pit}'	word
+01-suppliant-maidens.txt	48	Drive far away,		O	ocr-extra
+01-suppliant-maidens.txt	50	I	I		ws-extra
+01-suppliant-maidens.txt	52	’Twill cost ye nothing. Look upon myself	’Twill	'TavHI	word
+01-suppliant-maidens.txt	3	Of the child .she bore by her own hand slain,	 .she		artefact
+01-suppliant-maidens.txt	7	Look with a loving- eye on me,	g- e		artefact
+01-suppliant-maidens.txt	12	Were there no living- voice to clear the doubt.	g- v		artefact
+01-suppliant-maidens.txt	17	Where thou could ‘st point and say, ‘Here sorrow’s wing	d ‘st		artefact
+02-persians.txt	69	Nay,	Nay,	^^y	word
+02-persians.txt	71	@speaker MESSENGER		O	ocr-extra
+02-persians.txt	74	@speaker QUEEN		t a i r	ocr-extra
+02-persians.txt	83	For the staff is snapped in the King’s right hand.	King’s	Kings's	word
+02-persians.txt	91	Ill fruit: to doom the readiest way he went	Ill	I	word
+02-persians.txt	97	And thy namesake—thy parent—O thou, whose waves hide us,	waves	weaves	word
+02-persians.txt	58	The boding- heart is harried	g- h		artefact
+03-seven-against-thebes.txt	113	My eye shall watch with sure reconnaissance	My eye	Mv eve	block
+03-seven-against-thebes.txt	114	Oh, raise for us your battle-cry! This evil onward sweeping	sweeping	sweepings	word
+03-seven-against-thebes.txt	115	Be for our trembling, trembling souls a strong deliverer!	deliverer!	de- liverer I AESCHYLUS	block
+03-seven-against-thebes.txt	116	Cry, cry aloud with wailing! Hera, Mistress Supreme!	cry	en.'	word
+03-seven-against-thebes.txt	138	He shall possess his land, and come and go,	He	I-fe I-fe	block
+03-seven-against-thebes.txt	146	@speaker CHORUS		at- i	ocr-extra
+03-seven-against-thebes.txt	148	Then with the voice of mourning- and with rueful lips	g- a		artefact
+04-prometheus-bound.txt	163	In bonds of brass not easy to be loosed,	In	I	word
+04-prometheus-bound.txt	178	Thou knowest and I will fortify my heart	Thou	lliou	word
+04-prometheus-bound.txt	181	Nor of the spring when she comes decked with flowers,	flowers,	flower.<5.	word
+04-prometheus-bound.txt	189	The hest of Zeus, but ’twas Hephæstus’ hand.	The hest	Tlie best	block
+04-prometheus-bound.txt	189	@speaker IO	IO	Id.	word
+04-prometheus-bound.txt	195	@speaker IO	IO		ws-extra
+04-prometheus-bound.txt	196	@speaker IO	IO		ws-extra
+04-prometheus-bound.txt	196	Whelm him.	Whelm	\\'helm	word
+04-prometheus-bound.txt	197	@speaker IO	IO		ws-extra
+04-prometheus-bound.txt	205	Ay, they are wise	Ay, they are wise	^j^j^ ^j^^y ^j.^ ^^jg^	block
+04-prometheus-bound.txt	205	Zeus by thy dark defiance is not moved.	by thy	bv thv	block
+04-prometheus-bound.txt	206	Spoken like an underling of the Gods! Ye are young!	underling	underlings	word
+04-prometheus-bound.txt	206	You revel in your plight.	revel	re\el	word
+04-prometheus-bound.txt	211	Finally, let him fling my form	fling	flings	word
+04-prometheus-bound.txt	211	Rail not at fortune: but look back	but	l-)ut l-)ut	block
+04-prometheus-bound.txt	179	Watering- my virgin cheeks with these sad drops, that flow	g- m		artefact

@@ -1,0 +1,41 @@
+@page 100
+Do me the service to inform his parents
+Their son Orestes is no more; forget not;
+And whether they decide to have him home,
+Or leave him ours for ever, bury him
+In his adopted land, bring word again.
+Meantime, his urn clips in its brazen round
+The ashes of a man right nobly mourned.’
+That was his message; whether chance-delivered
+To whom it concerns, who may herein command,
+I cannot tell; but they whose son he is
+Must surely be apprised of it.
+
+@speaker CLYTAEMNESTRA
+                Oh me!
+%% indent capped at 8 em (print: about 11 em)
+How are we stormed upon, broke, breached, despoiled!
+Unmastered curse of our unhappy house
+How wide thy range! Things out of reach thy bolt
+Brings down from far, and thou dost pluck from me
+To the last hair all, all, that I hold dear!
+And now Orestes; he that thought to plant
+His foot out of the mire of muddy death,
+The hope that physicked this debauch of blood,
+Pricked in thy roster answers to his name.
+
+@speaker ORESTES
+Would I had better news to recommend me
+To my so honourable entertainers
+And grace their proffered welcome. What can warm
+The heart like kindness betwixt host and guest?
+And yet it had been wicked to my thinking
+Not to discharge an office laid on me
+Both by my pledged word and your courtesy.
+
+@speaker CLYTAEMNESTRA
+Oh, not for that will we scant your deserts
+Or make you the less welcome to our house.
+Another had brought these tidings, if not thou.
+But it is time that day-long travellers
+

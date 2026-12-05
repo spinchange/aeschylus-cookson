@@ -1,0 +1,51 @@
+@page 137
+@speaker CHORUS
+Where gladness is clean fallen out of
+fashion.
+
+@speaker ATHENA
+Is it in such wise ye beset yon man?
+
+@speaker CHORUS
+Yea; he ‘sdeigned not to shed his mother’s
+blood.
+
+@speaker ATHENA
+Under some strong constraint of menaced
+wrath?
+
+@speaker CHORUS
+Where is the goad compels to mother-murder?
+
+@speaker ATHENA
+There be twain here, and I have heard but
+one.
+
+@speaker CHORUS
+He is not to be bound, he will not take
+an oath.
+%% FLAG: p. 137 (pdf 146) Everyman diff: 1924 "oath." vs Everyman "oeth." [similar-word]
+
+@speaker ATHENA
+Ye would seem just, yet work iniquity,
+
+@speaker CHORUS
+How? Tell me that! Thou art not poor
+in wisdom.
+
+@speaker ATHENA
+Wrong shall not triumph here by force of
+oaths.
+
+@speaker CHORUS
+Question him then and give a righteous
+judgment.
+
+@speaker ATHENA
+What? Would ye leave the issue in my
+hands?
+
+@speaker CHORUS
+Yea, for Thine own worth and Thy wor-shipful Sire.
+%% FLAG: p. 137 (pdf 146) Everyman diff: 1924 "wor shipful" vs Everyman "worshipful" [hyphenation-1924]
+

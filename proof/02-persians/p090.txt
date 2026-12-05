@@ -1,0 +1,35 @@
+@page 90
+@speaker DARIUS
+Calamitous adventurer! thine emprise
+Hath drained the very sap of thine allies!
+
+@speaker QUEEN
+Xerxes, a lonely man, that few attend,
+They say —
+
+@speaker DARIUS
+          What say they? Draws he to an end
+Of his long march? And hath he haply found
+Some place of safety?
+
+@speaker QUEEN
+                      Yea, the stormy sound
+And the long bridge that spans the sundering sea,
+Which when he hailed a happy man was he!
+
+@speaker DARIUS
+So, he hath crossed the strait and touched the strand
+And journeys delicately through the land
+Of Asia—or thou hast heard things false and smooth?
+
+@speaker QUEEN
+None challengeth these tidings; they are clear truth
+And beyond cavil.
+
+@speaker DARIUS
+                      Ah, with how swift stride
+Hath come fulfilment of things prophesied!
+How on my son hath Zeus in anger sent
+The end foretold, which my fears did prevent!
+For long ago I knew the Gods would speed
+The final consummation of that rede,

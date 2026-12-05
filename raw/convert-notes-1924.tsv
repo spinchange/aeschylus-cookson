@@ -1,0 +1,102 @@
+play	pdf_page	printed_page	kind	text
+AGAMEMNON	14	5	dash-ambiguous	dash/hyphen glyph length 7.8pt at y=429: kept as hyphen
+AGAMEMNON	19	10	indent-capped	indent 15 em capped to 8: “
+AGAMEMNON	19	10	stray-quote-attached	lone closing quote (right margin) appended to: Thundered, unpityingly—“Artemis”
+AGAMEMNON	21	12	line-end-hyphen-joined	As doth the wishful Queen, our Apia’s lone watch-tower.
+AGAMEMNON	22	13	indent-capped	indent 9 em capped to 8: Troy is taken;
+AGAMEMNON	22	13	indent-capped	indent 10 em capped to 8: You rate me low,
+AGAMEMNON	22	13	indent-capped	indent 9 em capped to 8: This same night
+AGAMEMNON	24	15	line-end-hyphen-joined	Deals each; in the homes of Troy, the captive-homes,
+AGAMEMNON	27	18	numbered-speaker	printed label "1." rendered as @speaker CHORUS (1)
+AGAMEMNON	29	20	junk-row-dropped	4
+AGAMEMNON	30	21	numbered-speaker	printed label "1." rendered as @speaker CHORUS (1)
+AGAMEMNON	30	21	numbered-speaker	printed label "2." rendered as @speaker CHORUS (2)
+AGAMEMNON	30	21	numbered-speaker	printed label "3." rendered as @speaker CHORUS (3)
+AGAMEMNON	30	21	line-end-hyphen-joined	Soon shall we know this torch-race, these relays
+AGAMEMNON	33	24	indent-capped	indent 12 em capped to 8: Ay, oftentimes
+AGAMEMNON	33	24	indent-capped	indent 11 em capped to 8: In truth
+AGAMEMNON	34	25	stray-quote-dropped	duplicate quote mark row dropped before: “To the Gods of Hellas nailed these trop
+AGAMEMNON	34	25	indent-capped	indent 16 em capped to 8: But this
+AGAMEMNON	36	27	indent-capped	indent 14 em capped to 8: Alack
+AGAMEMNON	36	27	indent-capped	indent 11 em capped to 8: None
+AGAMEMNON	38	29	indent-capped	indent 11 em capped to 8: Hope for the best.
+AGAMEMNON	40	31	dash-ambiguous	dash/hyphen glyph length 7.8pt at y=119: kept as hyphen
+AGAMEMNON	43	34	stray-quote-attached	lone opening quote prefixed to: “Grief, thou wast welcome, since the end
+AGAMEMNON	45	36	indent-capped	indent 9 em capped to 8: Now let me pass within;
+AGAMEMNON	46	37	indent-capped	indent 11 em capped to 8: Dear Heart, come down;
+AGAMEMNON	47	38	indent-capped	indent 9 em capped to 8: Tell me this,
+AGAMEMNON	47	38	indent-capped	indent 10 em capped to 8: Would’st thou,
+AGAMEMNON	53	44	indent-capped	indent 9 em capped to 8: While she sticks
+AGAMEMNON	54	45	line-end-hyphen-joined	Ha! Her own grief’s her theme; the God-given Mind
+AGAMEMNON	56	47	inline-italic	inline direction at line start: (With a piercing shriek)
+AGAMEMNON	56	47	suspect-char	_(With a piercing shriek)_—Ah-h-h-h! look!
+AGAMEMNON	57	48	line-end-hyphen-joined	Thou art crazed, on gusts of God-sent mad-ness borne!
+AGAMEMNON	59	50	indent-capped	indent 9 em capped to 8: There was a time
+AGAMEMNON	60	51	indent-capped	indent 9 em capped to 8: We are nice
+AGAMEMNON	62	53	indent-capped	indent 9 em capped to 8: Name me the man!
+AGAMEMNON	62	53	indent-capped	indent 12 em capped to 8: Troth, I know
+AGAMEMNON	63	54	line-end-hyphen-joined	  That’s butchered first! But we’ll not die un-venged;
+AGAMEMNON	64	55	indent-capped	indent 11 em capped to 8: My hour is come:
+AGAMEMNON	64	55	indent-capped	indent 9 em capped to 8: Thou hast
+AGAMEMNON	64	55	indent-capped	indent 9 em capped to 8: You praise
+AGAMEMNON	64	55	indent-capped	indent 9 em capped to 8: Yet to die
+AGAMEMNON	64	55	indent-capped	indent 11 em capped to 8: No Syrian nard,
+AGAMEMNON	66	57	inline-italic	italic phrase after label: Within the palace.
+AGAMEMNON	66	57	suspect-char	_Within the palace._ Oh, I am wounded with
+AGAMEMNON	66	57	numbered-speaker	printed label "1." rendered as @speaker CHORUS (1)
+AGAMEMNON	66	57	indent-capped	indent 18 em capped to 8: Oh,
+AGAMEMNON	66	57	numbered-speaker	printed label "2." rendered as @speaker CHORUS (2)
+AGAMEMNON	66	57	indent-capped	indent 12 em capped to 8: Break in! Break in!
+AGAMEMNON	66	57	numbered-speaker	printed label "3." rendered as @speaker CHORUS (3)
+AGAMEMNON	66	57	indent-capped	indent 11 em capped to 8: There thou and I are one,
+AGAMEMNON	66	57	numbered-speaker	printed label "4." rendered as @speaker CHORUS (4)
+AGAMEMNON	67	58	numbered-speaker	printed label "5." rendered as @speaker CHORUS (5)
+AGAMEMNON	67	58	numbered-speaker	printed label "6." rendered as @speaker CHORUS (6)
+AGAMEMNON	67	58	numbered-speaker	printed label "7." rendered as @speaker CHORUS (7)
+AGAMEMNON	67	58	numbered-speaker	printed label "8." rendered as @speaker CHORUS (8)
+AGAMEMNON	67	58	numbered-speaker	printed label "9." rendered as @speaker CHORUS (9)
+AGAMEMNON	67	58	indent-capped	indent 18 em capped to 8: No!
+AGAMEMNON	67	58	numbered-speaker	printed label "10." rendered as @speaker CHORUS (10)
+AGAMEMNON	67	58	numbered-speaker	printed label "11." rendered as @speaker CHORUS (11)
+AGAMEMNON	67	58	numbered-speaker	printed label "12." rendered as @speaker CHORUS (12)
+AGAMEMNON	71	62	dash-ambiguous	dash/hyphen glyph length 5.0pt at y=334: kept as hyphen
+AGAMEMNON	71	62	line-end-hyphen-joined	Spirit that on these battlements, plumb-down,
+AGAMEMNON	75	66	line-end-hyphen-joined	Now is thine oracle come to the fountain-head
+AGAMEMNON	77	68	indent-capped	indent 10 em capped to 8: You, “my lord,”
+AGAMEMNON	79	70	indent-capped	indent 9 em capped to 8: When I crook
+AGAMEMNON	79	70	indent-capped	indent 12 em capped to 8: Not so
+CHOEPHOROE	87	78	indent-capped	indent 11 em capped to 8: Remember yet
+CHOEPHOROE	87	78	indent-capped	indent 13 em capped to 8: A stern
+CHOEPHOROE	91	82	indent-capped	indent 9 em capped to 8: Thou hast sight
+CHOEPHOROE	91	82	indent-capped	indent 14 em capped to 8: Here am I;
+CHOEPHOROE	91	82	indent-capped	indent 10 em capped to 8: You are slow
+CHOEPHOROE	96	87	line-end-hyphen-joined	They lift not white hands at heaven’s judgment-bar
+CHOEPHOROE	99	90	dash-ambiguous	dash/hyphen glyph length 7.2pt at y=277: kept as hyphen
+CHOEPHOROE	103	94	dash-ambiguous	dash/hyphen glyph length 7.8pt at y=209: kept as hyphen
+CHOEPHOROE	103	94	dash-ambiguous	dash/hyphen glyph length 7.8pt at y=396: kept as hyphen
+CHOEPHOROE	103	94	indent-capped	indent 9 em capped to 8: Well,
+CHOEPHOROE	104	95	dash-ambiguous	dash/hyphen glyph length 6.2pt at y=385: kept as hyphen
+CHOEPHOROE	108	99	indent-capped	indent 11 em capped to 8: Ay, have done!
+CHOEPHOROE	108	99	line-end-hyphen-joined	Sirs, what’s your will? Here is such entertain-ment
+CHOEPHOROE	109	100	indent-capped	indent 11 em capped to 8: Oh me!
+CHOEPHOROE	111	102	indent-capped	indent 13 em capped to 8: Heigh-ho!
+CHOEPHOROE	122	113	dash-ambiguous	dash/hyphen glyph length 7.5pt at y=416: kept as hyphen
+EUMENIDES	133	124	numbered-speaker	printed label "1." rendered as @speaker CHORUS (1)
+EUMENIDES	133	124	numbered-speaker	printed label "2." rendered as @speaker CHORUS (2)
+EUMENIDES	133	124	numbered-speaker	printed label "3." rendered as @speaker CHORUS (3)
+EUMENIDES	133	124	numbered-speaker	printed label "4." rendered as @speaker CHORUS (4)
+EUMENIDES	133	124	numbered-speaker	printed label "1." rendered as @speaker CHORUS (1)
+EUMENIDES	133	124	numbered-speaker	printed label "2." rendered as @speaker CHORUS (2)
+EUMENIDES	133	124	numbered-speaker	printed label "3." rendered as @speaker CHORUS (3)
+EUMENIDES	134	125	numbered-speaker	printed label "4." rendered as @speaker CHORUS (4)
+EUMENIDES	134	125	line-end-hyphen-joined	And we must see the world’s great Nombril-Stone
+EUMENIDES	136	127	line-end-hyphen-joined	What do ye to a wife that kills her hus-band?
+EUMENIDES	146	137	line-end-hyphen-joined	Where is the goad compels to mother-murder?
+EUMENIDES	146	137	line-end-hyphen-joined	Yea, for Thine own worth and Thy wor-shipful Sire.
+EUMENIDES	152	143	inline-italic	inline direction at line start: (To Athena)
+EUMENIDES	152	143	inline-italic	inline direction at line start: (To the Furies)
+EUMENIDES	152	143	suspect-char	_(To the Furies)_ The word’s with you; the
+EUMENIDES	152	143	line-end-hyphen-joined	By whom seduced? Whose ill admonish-ment?
+EUMENIDES	153	144	line-end-hyphen-joined	Do Thou bear witness for me now; pro-nounce,
+EUMENIDES	165	156	dash-ambiguous	dash/hyphen glyph length 7.8pt at y=407: kept as hyphen
+EUMENIDES	169	160	junk-row-dropped	BRISTOL: BURLEIGH LTD. AT THE BURLEIGH PRESS

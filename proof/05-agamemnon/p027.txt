@@ -1,0 +1,46 @@
+@page 27
+You understood her; noble rhetoric
+For wise interpreters. But, tell me, herald,
+Comes Menelaus with you? Is he safe,
+Our realm’s dear majesty?
+
+@speaker HERALD
+              What’s fair and false
+Is soon enjoyed; ’tis fruit that will not keep.
+
+@speaker CHORUS
+I would give much, couldst thou speak fair and true;
+For true and fair dissevered and at strife,
+The secret is soon out.
+
+@speaker HERALD
+            Why, not to glose
+And lie to thee, we have no trace at all
+Of the man or the ship whereon he sailed.
+
+@speaker CHORUS
+                Alack
+%% indent capped at 8 em (print: about 14 em)
+And did he put to sea from Ilium
+In sight of all? Or, caught in the track of storm
+That jeopardied the fleet, part company?
+
+@speaker HERALD
+Dextrously thou aimst; indeed you sum great grief
+In little space.
+
+@speaker CHORUS
+      And other mariners—
+Do they report him dead or living?
+
+@speaker HERALD
+                None
+%% indent capped at 8 em (print: about 11 em)
+Knows, nor can certainly resolve our doubts,
+Save Helios, the nurturer of all life
+Through the vast world.
+
+@speaker CHORUS
+            Tell me, how rose the storm
+And how it ended, with the wrath of Heaven?
+

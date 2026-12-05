@@ -1,0 +1,50 @@
+@page 124
+@speaker GHOST OF CLYTAEMNESTRA
+Thou hunt’st the hart in dream, and like a dog
+That ne’er hath done, criest on the trail in sleep.
+What would’st be at? Up, lest sloth master thee
+And with its dull balm numb the nerve of pain.
+Ache with that inward anguish thou dost owe,
+The rankle of remorse, stern virtue’s barb!
+Let loose on him thy breath, that reeks hot blood!
+Dry him up with smoke! Blast him with fire of thy belly!
+Make this fault good and follow to his fall!
+@dir She rushes out.
+
+@speaker CHORUS LEADER
+Rouse all! Rouse her and her! And I’ll rouse thee!
+Sleep’st? Get thee up! Shake off the shackling sleep!
+Let’s see if we have jeopardied our chase!
+
+@speaker CHORUS (1)
+          Undone! Undone!
+          Oho! Oho!
+          We are shamed! We are shent!
+
+@speaker CHORUS (2)
+          I have hunted my woe!
+
+@speaker CHORUS (3)
+          Ah, sister, and I,
+          And all of our cry!
+          Balked, baffled and foiled;
+          We panted and toiled,
+          As hounds on the trail,
+          While the thicket he kept,
+          But the deer leaped the pale,—
+
+@speaker CHORUS (4)
+          While I slumbered and slept!
+
+@speaker CHORUS (1)
+          A thief and a knave
+          Art thou, Zeus’ Son!
+
+@speaker CHORUS (2)
+          Our ancientry
+          Thy youth hath o’er-run!
+%% FLAG: p. 124 (pdf 133) Everyman diff: 1924 "o’er run!" vs Everyman "o’errun! 3." [phrase]
+
+@speaker CHORUS (3)
+          The suitor finds grace
+          At thy hands this day!

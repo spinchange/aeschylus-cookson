@@ -1,0 +1,43 @@
+@page 46
+@speaker CHORUS
+Oh, this is the Atreidæ’s royal home;
+Ay, truly to their high house thou art come.
+
+@speaker CASSANDRA
+Horrible dungeon! House of Sin!
+These stones have secrets, drenched in blood of kin!
+Out, human shambles, stifling halls,
+The red rain trickling down your walls!
+
+@speaker CHORUS
+A huntress-hound! Yea, and by all that’s ill,
+I fear this find will follow to a kill!
+
+@speaker CASSANDRA
+  I know it, by this wailing cry,
+%% FLAG: p. 46 (pdf 55) Everyman diff: 1924 "I" vs Everyman "J" [different-word]
+These shrieks of slaughtered infancy,
+Ta’en from their dam and roast with fire,
+Set in a dish, served up for their sire!
+
+@speaker CHORUS
+We know thou art a soothsayer; natheless,
+It skills not now; we seek no prophetess.
+
+@speaker CASSANDRA
+God, what’s conspiring here? What new
+And nameless horror cometh into view,
+To overtop and pale with bolder hue
+Ghosts of old crime that walk this bloody stage,
+Making Love weep and wring her anguished hands?
+There is no physic can this ache assuage,
+And from this woe far off all succour stands.
+
+@speaker CHORUS
+Oh, they are published sorrows, griefs that have been;
+But I know not what these dark sayings mean.
+
+@speaker CASSANDRA
+Miscreant, what make you there? Why dost thou brim
+Yon cauldron for thy lord? On breast and limb
+The cool stream glitters. Ah, mine eyes grow dim;

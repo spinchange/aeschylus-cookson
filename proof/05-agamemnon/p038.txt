@@ -1,0 +1,44 @@
+@page 38
+Thou royal man, must never stoop so low!
+Spread your rich stuffs before him, girls; make haste!
+That he may walk the purple-pavèd way
+Where Justice leads him to his undreamed home.
+My sleepless care shall manage all the rest
+As Justice and the Heavenly Will approve.
+
+@speaker AGAMEMNON
+Offspring of Leda, keeper of my house,
+You match your much speech to my absence, both
+Are something long; the rather that fine words
+Come best from others’ lips. Woman me not,
+Nor like an eastern slave grovel before me
+With your wide-mouthed, extravagant exclaim.
+Away with all these strewments! Pave for me
+No highway of offence! What can we more
+When we would deify the deathless Gods!
+But Man to walk these sacramental splendours,
+It likes me not, and I do fear it. No,
+Honour me as the mortal thing I am,
+Not as a God! A foot-cloth, that will pass;
+But think how ill will sound on the tongues of men
+These veilings of the precincts! God’s best gift
+Is to live free from wicked thoughts; call no man
+Happy, till his contented clay is cold.
+Now I have told thee how I mean to act,
+And keep my conscience easy.
+
+@speaker CLYTAEMNESTRA
+                Tell me this,
+%% indent capped at 8 em (print: about 9 em)
+And speak thy mind to me.
+
+@speaker AGAMEMNON
+                My mind’s made up;
+I’ll not rase out mine own decree.
+
+@speaker CLYTAEMNESTRA
+                Would’st thou,
+%% indent capped at 8 em (print: about 10 em)
+Faced with some fearful jeopardy, have made
+A vow to Heaven to do what now I ask thee?
+

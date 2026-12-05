@@ -1,0 +1,45 @@
+@page 50
+@speaker CASSANDRA
+Now shall mine oracle no more look forth
+Out of a dim veil like new-wedded bride,
+But put on brightness as a wind that blows
+Towards the sun’s uprising, ’gainst the light
+Hurl, like a hissing wave, a horror far
+Huger than this. I’ll riddle you no more.
+Ye shall take up the chase and bear me out
+Whilst I hark back upon the scent of crime.
+Oh, there are music-makers in this house
+That quit it never; a symphonious Quire,
+Yet ill to hear; for evil is their theme.
+Being in drink, the more to make them bold,
+They will not budge, these Revellers of the race
+Of Furies; they sit late, their drunken rouse
+The original sin; ay, that incestuous beast,
+Mounted on lust, that trampled his brother’s bed.
+Went that shaft wide, or have I struck the deer?
+Or am I but a lying prophetess
+That raps at street doors, gabbling as she goes?
+Now give me the assurance of your oaths
+%% FLAG: p. 50 (pdf 59) Everyman diff: 1924 "assurance" vs Everyman "sssurance" [similar-word]
+I know the iniquity of this ancient house.
+
+@speaker CHORUS
+What’s in an oath, though in all honour sworn,
+To help or heal? But I do marvel much
+That, bred beyond the seas, thou can’st discourse
+Of foreign horrors, alien to thy blood,
+As if thou hadst stood by.
+
+@speaker CASSANDRA
+                Prophet Apollo
+Ordained me to this office.
+
+@speaker CHORUS
+              Is’t not true
+He loved thee, though a God?
+
+@speaker CASSANDRA
+                There was a time
+%% indent capped at 8 em (print: about 9 em)
+When I had blushed to own it.
+

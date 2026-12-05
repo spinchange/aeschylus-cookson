@@ -1,0 +1,40 @@
+@page 89
+@speaker DARIUS
+A giant’s toil to shut with lock and key
+The wrathful Bosphorus!
+
+@speaker QUEEN
+                      The thing was done!
+Methinks, an unseen power helped our son.
+
+@speaker DARIUS
+A power of might indeed to send him mad!
+
+@speaker QUEEN
+Ay, since the achievement evil issue had!
+
+@speaker DARIUS
+What fate hath foiled our arms that ye make moan
+For fallen men?
+
+@speaker QUEEN
+                      The fleet is overthrown
+And in its ruin whelmed the host on shore.
+
+@speaker DARIUS
+Then hath my people perished? Hath grim war
+Ta’en toll of all?
+
+@speaker QUEEN
+                        Yea, Susa lieth bare,
+And mourns her perished youth, her manhood fair.
+
+@speaker DARIUS
+Oh, the lost levies! Oh, the bright array
+Of proud confederate peoples!
+
+@speaker QUEEN
+                            Bactria
+Through all her clans and Egypt’s commonalty
+For children lost lift up a bitter cry.
+

@@ -1,0 +1,49 @@
+@page 78
+@speaker CHORUS
+                Remember yet
+%% indent capped at 8 em (print: about 11 em)
+Absent Orestes in thine orisons.
+
+@speaker ELECTRA
+  Oh, well admonished! Excellently said!
+
+@speaker CHORUS
+Mindful of them that did the deed of blood,—
+
+@speaker ELECTRA
+What then? pray on and I’ll pray after thee.
+%% FLAG: p. 78 (pdf 87) Everyman diff: 1924 "I’ll" vs Everyman "PI" [different-word]
+
+@speaker CHORUS
+Ask that on them, carnal or ghostly,come—
+%% FLAG: p. 78 (pdf 87) Everyman diff: 1924 "ghostly,come" vs Everyman "ghostly, come" [run-together-1924]
+
+@speaker ELECTRA
+  Doomster or doom’s executant?
+
+@speaker CHORUS
+                A stern
+%% indent capped at 8 em (print: about 13 em)
+Avenger; ’twill suffice; ask nothing more.
+
+@speaker ELECTRA
+Is that a holy thing to ask the Gods?
+
+@speaker CHORUS
+Nay, how should it not be a holy thing
+With evil to reward an enemy?
+
+@speaker ELECTRA
+Great Herald of the Heights and Deeps, be thou
+My helper, Chthonian Hermes; cry for me,
+And bid the Spirits of the Depths give ear,
+That are the Stewards of my father’s house.
+Cry to the Earth that brings forth life and then
+Of all she nursed receives again the seed.
+I will pour these libations to the Shades,
+Saying, “O Father, have compassion on me
+And on Orestes; how shall we bring him home?
+We are sold for a price; yea, she that gave us birth
+Hath dispossessed us, taken to her bed
+Aegisthus, with her guilty of thy blood.
+I’m but a slave; banished Orestes hath

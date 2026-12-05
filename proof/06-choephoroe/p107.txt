@@ -1,0 +1,32 @@
+@page 107
+Now on the soilure of one slaughterous sword Hangs Doom and Death
+For all the race of Agamemnon Lord;
+    Or light and breath
+Of Liberty on its keen edge shall glance;
+    And, by those brandished fires,
+He shall possess a Kingdom’s governance
+    And the glory of his sires.
+And, in this gest, a solitary knight,
+    Two crafty foes grips he,
+Even Orestes, girt with a hero’s might;
+    God give him Victory!
+@dir A shriek is heard within the Palace.
+Hark!—Hush!—which way
+Went the battle? What is Heaven’s will,
+    O House, for thee this day?
+Let’s go aside that in this dark event
+It may be thought that we are innocent:
+What’s done is done; or be it good or ill.
+
+@scene The Inner Court.
+
+@speaker DOORKEEPER
+Alas, my master! Oh, my lord, Aegisthus!—
+A bloody, bloody end! Open!—Be quick!
+Unbar the women’s gates! Muscle and brawn,
+Mettle of manly youth, we need you now,—
+But not—God help us for the helpless dead!
+Ho there, within! Oho!
+’Tis shouting to the deaf; they are asleep;
+They heed me not! Where’s Clytaemnestra? What
+%% FLAG: p. 107 (pdf 116) Everyman diff: 1924 "heed" vs Everyman "need" [similar-word]

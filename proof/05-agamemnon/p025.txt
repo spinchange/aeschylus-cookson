@@ -1,0 +1,36 @@
+@page 25
+Distil from the low-lying fields her damps
+And rotting mildews, drenching our coats of hair,
+Which soon grew verminous. Or what of winter
+That froze the birds, so perishingly cold
+It came from Ida blanketed in snow?
+Or the hot months, when on his noon-day bed
+Windless and waveless, sank the swooning sea?
+Why moan all this? ’Tis past; and for the dead
+Is past the need ever to rise again.
+Or, why tell o’er the count of those cut off,
+Or call to mind that to survive is still
+To live obnoxious to calamity?
+Farewell, a long farewell, to all misfortune!
+For us, the remnant of the Argive power,
+Gain conquers, and no grief that good outweighs.
+Therefore, in this bright sun, over broad seas
+And the wide earth flying on wings of Fame,
+Well may we make our boast, “Takers of Troy,
+“Hard won, but won at last, the Argive power
+“To the Gods of Hellas nailed these trophies up
+  To be the glory of their temples old.”
+Then shall men hear, and sing our country’s laud
+And her great captains’, and extol the grace
+%% FLAG: p. 25 (pdf 34) Everyman diff: 1924 "extol" vs Everyman "extrol" [similar-word]
+Of Zeus that wrought these things. Sir, I have done.
+
+@speaker CHORUS
+This wins me; I deny no more; for age
+Still leaves us youth enough to learn.
+@dir Enter Clytæmnestra.
+                But this
+%% indent capped at 8 em (print: about 16 em)
+Touches the house and Clytæmnestra most,
+Though its largesse withal enriches me.
+

@@ -1,0 +1,41 @@
+@page 48
+@speaker CHORUS
+I have small skill in oracles,
+But something evil I divine;
+And troth, who ever heard that he who mells
+With them learnt aught of good at grot or shrine?
+No; all the answers prophet ever framed,
+All his high-sounding syllables, when the seer
+Speaks with the Voice of God, are evil, aimed
+To exercise us in a holy fear.
+
+@speaker CASSANDRA
+O death! O doom! Mine own
+In the cursed cauldron thrown!
+Wherefore hast brought me here! Ah, well I know
+I am to follow whither he must go.
+
+@speaker CHORUS
+Thou art crazed, on gusts of God-sent mad-ness borne!
+%% FLAG: p. 48 (pdf 57) Everyman diff: 1924 "mad ness" vs Everyman "madness" [hyphenation-1924]
+Thyself the theme of thy sad esctasy!
+%% FLAG: p. 48 (pdf 57) Everyman diff: 1924 "esctasy!" vs Everyman "ecstasy!" [similar-word]
+There is nor law nor measure in thy strain;
+Like the brown nightingale that still doth mourn,
+As if song sought but could not find relief;
+‘Itys—Itys’ a never-ending cry,
+Her life of sorrow telling o’er again
+In her undying bower of fadeless grief.
+
+@speaker CASSANDRA
+Ah, happy nightingale!
+Sweet singer; little, frail
+Form God gave wings to—sweet to live—sans tears!
+For me the edge of doom! How fast it nears!
+
+@speaker CHORUS
+Whence come these Heaven-sent transports, whence come they?
+The meaning of thine anguish none of us knows.
+Wherefore dost body forth in melody
+These terrors that thou can’st not put away?
+These notes, they pierce, they are exceeding shrill,

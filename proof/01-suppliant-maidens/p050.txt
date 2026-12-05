@@ -1,0 +1,39 @@
+@page 50
+@speaker KING
+First thou’rt an alien; yet most ignorant
+Of what becomes thee in that quality.
+
+@speaker HERALD
+Who? I? I found what had been lost: no more.
+
+@speaker KING
+Have not you aliens your officers?
+And which of these didst thou bespeak?
+
+@speaker HERALD
+                                  Hermes,
+The Lord of trover.
+
+@speaker KING
+                        O! are Gods thy patrons,
+And dost thou serve them with dishonour?
+
+@speaker HERALD
+                                      I
+%% FLAG: WS/OCR p. 50: WS "I" / OCR "-" (ws-extra)
+Pay worship to the Gods of mighty Nile.
+
+@speaker KING
+And ours are nought, if I hear thee aright.
+
+@speaker HERALD
+Look you, these women are mine and in my power:
+Let me see him who dares to take them from me.
+
+@speaker KING
+Lay hands upon them at thy peril.
+
+@speaker HERALD
+                                This
+To a stranger! ’Tis not hospitable.
+

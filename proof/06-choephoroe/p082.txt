@@ -1,0 +1,49 @@
+@page 82
+@speaker ORESTES
+@dir (disclosing himself)
+Henceforth pay fruitful vows to the good Gods
+For answered prayer.
+
+@speaker ELECTRA
+            Wherefore stand I now
+So high in heaven’s favour?
+
+@speaker ORESTES
+                Thou hast sight
+%% indent capped at 8 em (print: about 9 em)
+Of that which thou didst pray so long to see.
+
+@speaker ELECTRA
+Know’st thou whom my soul craves of all the world?
+
+@speaker ORESTES
+I know thy heart is woe for Orestes.
+
+@speaker ELECTRA
+How have my prayers prospered?
+
+@speaker ORESTES
+                Here am I;
+%% indent capped at 8 em (print: about 14 em)
+No further seek; for I am all thou lov’st.
+
+@speaker ELECTRA
+Sir, art thou come to take me in a snare?
+
+@speaker ORESTES
+An if I do, I plot against myself.
+
+@speaker ELECTRA
+I fear you mean to mock my misery.
+
+@speaker ORESTES
+I jest at mine, if yours can make me merry.
+
+@speaker ELECTRA
+Art thou indeed Orestes?
+
+@speaker ORESTES
+                You are slow
+%% indent capped at 8 em (print: about 10 em)
+To know me when you see me face to face;
+And yet this snip of hair could give you wings;

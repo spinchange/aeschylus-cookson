@@ -1,0 +1,42 @@
+@page 70
+@speaker AEGISTHUS
+And shall these crop all rankness tongue can breed;
+Drive their own fortune to the hazard; brook
+No rein; call no man master?
+
+@speaker CHORUS
+                When I crook
+%% indent capped at 8 em (print: about 9 em)
+The knee to evil you may call me hound;
+I am no son of this free Argive ground.
+
+@speaker AEGISTHUS
+I’ll be revenged upon ye yet.
+
+@speaker CHORUS
+                Not so
+%% indent capped at 8 em (print: about 12 em)
+If Fate bring back Orestes.
+
+@speaker AEGISTHUS
+                Tush! I know
+The exile’s wallet is with hope well-lined.
+
+@speaker CHORUS
+Enjoy thy fortune do! Is not Fate kind?
+Go on in sin; wax fat; make the strong power
+Of Justice reek to heaven; this is thine hour.
+
+@speaker AEGISTHUS
+Wild words, but they are reckoned to thy score.
+
+@speaker CHORUS
+Ay, strut and crow, a cock his dame before!
+
+@speaker CLYTAEMNESTRA
+Nay, never heed their howlings! Masterdom
+And kingly state are ours, come what may come.
+So in the palace thou and I will dwell
+And order all things excellently well.
+%% FLAG: p. 70 (pdf 79) Everyman diff: 1924 "" vs Everyman "*y P ka ree a E ee E ... 7 at) n hal [38 words]" [Everyman-extra]
+@dir [Exeunt.

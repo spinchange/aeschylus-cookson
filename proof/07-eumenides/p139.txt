@@ -1,0 +1,38 @@
+@page 139
+@speaker ATHENA
+If any man think he can judge herein,
+’Tis much too weighty; neither were it lawful
+That I try murder, wreaked in bitter wrath.
+And, namely, when thou com’st a sacrosanct
+Suitor, aneled and hurtless to my house:
+Preferred withal as guiltless to my realm;
+While these hold powers not easily dismissed,
+And, if they triumph not in the event,
+Poison of hurt pride will fall presently
+And the land ail with age-long pestilence.
+So stands it; whether they stay or I bid them hence
+I shall find trouble and perplexity.
+But, since so jump the business comes this way,
+I will appoint a court for murder sworn
+And make it a perpetual ordinance.
+Call up your witnesses, bring in your proofs,
+Justice’ sworn helpers and oath-bounden aids.
+The prime in worth I’ll choose from out my sons
+And come, and well and truly try the cause
+By the unswerving tenour of their troth.
+%% FLAG: p. 139 (pdf 148) Everyman diff: 1924 "tenour" vs Everyman "tenor" [similar-word]
+@dir Exit.
+
+@speaker CHORUS
+Now comes the crack of doom, by strong
+Subversive stroke of rebel laws,
+If he have room to plead his wrong,
+And justice vindicate his cause,
+Whose hands are stained with his mother’s blood.
+This knits all in one brotherhood,
+The easy fellowship of crime.
+And from this instance loom in long array
+Blood-boltered parents whom their sons shall slay
+Down the dark glimpses of disordered Time.
+And we that wont to watch mankind,
+That thirst for cups incarnadined,

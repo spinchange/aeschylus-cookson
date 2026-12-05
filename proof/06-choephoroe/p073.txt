@@ -1,0 +1,27 @@
+@page 73
+
+@scene Argos: the Tomb of Agamemnon.
+@dir Orestes and Pylades.
+
+@speaker ORESTES
+O Chthonian Hermes, Steward of thy Sire,
+Receive my prayer, save me, and fight for my cause;
+For I am journeyed back from banishment,
+And on this mounded sepulchre I call
+On my dead sire to listen and give ear.
+
+This lock to Inachus for nurture; this
+For mourning.
+
+Father, I was not by to wail thy death
+Or with stretched hand despatch thine exsequies.
+%% FLAG: p. 73 (pdf 82) Everyman diff: 1924 "despatch" vs Everyman "dispatch" [similar-word]
+
+What’s this? Look you; what company of women
+With such ostent of sable stoles attired
+Moves on its way? What trouble’s in the wind?
+Hath some fresh sorrow fallen on the house?
+Or bring they these libations for my father,
+As my heart tells me, to appease the Shades?
+It cannot be aught else; there is my sister,
+Electra, walking with them, and she wears

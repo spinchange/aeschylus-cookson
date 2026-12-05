@@ -1,0 +1,40 @@
+@page 122
+@speaker ETEOCLES
+                                    O Zeus!
+What stuff is woman made of, whom thou gav’st
+To man for helpmeet!
+
+@speaker CHORUS
+                          Blithesome are we not;
+And are men merrier when kingdoms fall?
+
+@speaker ETEOCLES
+Thy hand upon the holy images
+Speak’ st thou untowardly with thy tongue?
+
+@speaker CHORUS
+                                  My fears
+Are masters and my tongue a run-away.
+
+@speaker ETEOCLES
+If I cannot command let me entreat.
+Come! With a good grace grant me my request,
+And let this quarrel have a gentle close.
+
+@speaker CHORUS
+Speak with all speed then: haply thou shalt have
+As speedy answer.
+
+@speaker ETEOCLES
+                  Hush, poor weeping wretch,
+Or thou wilt scare thy friends.
+
+@speaker CHORUS
+                          Nay, I am dumb:
+The fate that they must suffer I can endure.
+
+@speaker ETEOCLES
+I more approve that utterance of thine
+Than all that went before: but stop not there!
+Away from these sequestered images,
+And pray to nobler purpose! Say, ‘Ye Gods,

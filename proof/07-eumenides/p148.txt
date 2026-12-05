@@ -1,0 +1,40 @@
+@page 148
+Wide as your land, as your imperial state;
+None mightier in the habitable world
+From Scythia to the parts of the Peloponnese.
+A Place of Judgement incorruptible,
+%% FLAG: p. 148 (pdf 157) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]
+Compassionate, yet quick in wrath, to wake
+And watch while Athens sleeps I stablish here.
+My large discourse these precepts would commend
+To my sons yet unborn. Rise from your seats;
+Take up your counters and upon your oaths
+Return a righteous verdict. I have done.
+@dir The Judges cast their votes during the ensuing dialogue
+
+@speaker CHORUS
+Take heed, we are ungentle visitors;
+Learn of our wisdom and misprise us not.
+
+@speaker APOLLO
+My words that are God’s Voice hold ye in awe;
+Make them not as blind plants that bear no fruit.
+
+@speaker CHORUS
+Thou hallowest deeds of blood that are not Thine,
+And shalt no more prophesy holy things.
+
+@speaker APOLLO
+Faileth the Father’s Wisdom, for that He
+Sheltered Ixion, the first murderer?
+
+@speaker CHORUS
+Thou sayest; but, if I am baulked of justice
+I’ll vex this land and visit it in wrath.
+
+@speaker APOLLO
+The younger Gods regard thee not; the old
+Pay thee no honour; victory is mine.
+
+@speaker CHORUS
+So didst thou sometime deal in Pheres’ house;

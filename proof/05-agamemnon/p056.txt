@@ -1,0 +1,42 @@
+@page 56
+@speaker CASSANDRA
+Hush! I’ll go in; and there too I’ll
+%% FLAG: p. 56 (pdf 65) Everyman diff: 1924 "I’ll" vs Everyman "IU" [different-word]
+Wail for my death and Agamemnon’s; what
+I had of life must be sufficient for me.
+O Sirs! Alack!
+I am no bird that shrills a wild alarm
+Scared at a bush. Bear witness what I am
+Hereafter, when, for this my death shall die
+Another of my sex, another man,
+For one most woefully ill-mated, fall.
+And this I ask you on the edge of death.
+
+@speaker CHORUS
+Oh! for thy doom foretold I am struck to the heart!
+
+@speaker CASSANDRA
+But one word more, or, rather, my last word,
+The dirge of mine own death. I pray the sun,
+Now in this last of light, that my avengers
+Pay home upon mine enemies the death
+I die—a slave despatched with one swift blow!
+%% FLAG: p. 56 (pdf 65) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar-word]
+@dir She enters the palace.
+
+@speaker CHORUS
+Oh, state of man! Thy happiness is but
+The pencilling of a shadow,—Misery
+With a wet sponge wipes out the picture! Ay,
+%% FLAG: p. 56 (pdf 65) Everyman diff: 1924 "Ay," vs Everyman "Ah," [different-word]
+And this is the more pitiable by far.
+
+Oh, maw and ravin of Prosperity!
+  Hunger, that lives of men can never appease!
+  There’s none stands guard o’er gorgeous palaces,
+Bidding thee enter not, neither draw nigh!
+
+Here is a man, the Gods in bliss alway
+  Gave Priam’s Town for spoil, and he hath come,
+  With divine honours, back to his own home.
+But if, for blood he shed not, he must pay,

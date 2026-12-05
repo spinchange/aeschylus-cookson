@@ -1,0 +1,40 @@
+@page 25
+@speaker KING
+                              I have heard:
+But speak: I mark thee closely.
+
+@speaker CHORUS
+                              I have scarves
+And girdles that hold up my raiment—
+
+@speaker KING
+                            Why,
+All women have them.
+
+@speaker CHORUS
+                        Out of these I’ll fashion
+An ornament and excellent device
+To keep mine honour safe.
+
+@speaker KING
+                      Give thy words meaning:
+What is it thou would’st say?
+
+@speaker CHORUS
+                              Give us a pledge,
+Plant on some ground of faith these feeble feet;
+If not—
+
+@speaker KING
+          These gatherings, girdlings up of robes,
+How shall they stead thee?
+
+@speaker CHORUS
+                        They shall serve to deck
+These shapes with votive tablets never yet
+Hanged up on hallowed images.
+
+@speaker KING
+                                A riddle!
+The manner of this: expound.
+

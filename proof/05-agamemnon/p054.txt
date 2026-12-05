@@ -1,0 +1,43 @@
+@page 54
+  Another with damnation! Look, ’tis Apollo
+  Strips off my godly robes! I am to him
+  A spectacle, grinned on by friends and foes.
+  They called me stroller, beggar, mountebank,
+  Poor drab, poor half-dead starveling; evil names
+%% FLAG: p. 54 (pdf 63) Everyman diff: 1924 "starveling;" vs Everyman "strarveling;" [similar-word]
+And ill to bear! But that was not enough;
+  The prophet who made me a prophetess
+Has brought me here to die a violent death!
+  And, for my father’s altar, waits for me
+  The block warm-reeking with the blood of him
+  That’s butchered first! But we’ll not die un-venged;
+%% FLAG: p. 54 (pdf 63) Everyman diff: 1924 "un venged;" vs Everyman "for nought;" [phrase]
+  We too shall have our champion, the child
+  For mother’s murder born and sire’s revenge.
+  A fugitive, a wandering outlaw, he,
+  To crown this fatal pyramid of woe,
+  Shall surely come! The Gods have sworn an oath
+  His father’s curse shall bring him back again!
+  Why do I shrink? Why do I wail? Since I
+  Have seen what hath befallen Ilium,
+  And Ilium’s captors come to this bad end,
+  By the judgement of the Gods, I will go in
+%% FLAG: p. 54 (pdf 63) Everyman diff: 1924 "judgement" vs Everyman "judgment" [similar-word]
+And meet my death. Ye Gates of Hell, I greet ye!
+  Pray God that I may get a mortal stroke,
+  Without a struggle, dying easily;
+A spurt of blood, and then these eyes fast-closed.
+
+@speaker CHORUS
+Lady of many sorrows, and in much
+  Most wise, thou hast discoursed at length; but if
+  Thou hast indeed foreknowledge of thy death,
+  How canst thou walk as boldly to the grave
+  As goes to the altar the God-driven ox?
+
+@speaker CASSANDRA
+Sirs, I must die; delay can stead me not.
+
+@speaker CHORUS
+Yet death deferred is best.
+
