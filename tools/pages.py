@@ -35,8 +35,11 @@ def split() -> None:
 
 
 def join() -> None:
+    if TEXT.exists() and any(TEXT.glob('0[1-7]-*.txt')) and '--force' not in sys.argv:
+        sys.exit('text/ exists and is canonical (block indents and fixes were applied there); '
+                 'joining would overwrite it. Use --force only on purpose.')
     TEXT.mkdir(exist_ok=True)
-    for d in sorted(p for p in PROOF.iterdir() if p.is_dir()):
+    for d in sorted(p for p in PROOF.iterdir() if p.is_dir() and p.name != "log"):
         parts = [f.read_text(encoding="utf-8").rstrip("\n") for f in sorted(d.glob("p*.txt"))]
         text = "\n".join(parts) + "\n"
         flags = sum(1 for l in text.splitlines() if l.startswith("%% FLAG"))
