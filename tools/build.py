@@ -264,6 +264,10 @@ def colophon_page() -> str:
         'The 1922 text began from the proofread transcription by the volunteers of English '
         'Wikisource.</p>'
         '<p>Edited and produced by Chris Duffy, with transcription and proofreading by Claude.</p>'
+        '<p>The new material in this edition (the note on the text, the corrections list, this '
+        'colophon, the cover and the ebook’s design and markup) is dedicated to the public domain '
+        'under the Creative Commons CC0 1.0 Universal Public Domain Dedication: '
+        'https://creativecommons.org/publicdomain/zero/1.0/</p>'
         f'<p class="date">Built {TODAY.isoformat()}.</p>'
         '</section>'), "backmatter")
 
@@ -415,7 +419,7 @@ def build() -> Path:
            '<dc:language>en-GB</dc:language>\n'
            f'<dc:description>{html.escape(SUBTITLE)}. The seven surviving tragedies, from the first editions of 1922 and 1924.</dc:description>\n'
            '<dc:subject>Greek drama (Tragedy) -- Translations into English</dc:subject>\n'
-           '<dc:rights>The translation is in the public domain.</dc:rights>\n'
+           '<dc:rights>The translation is in the public domain. The new material in this edition is dedicated to the public domain under CC0 1.0 Universal.</dc:rights>\n'
            f'<meta property="dcterms:modified">{modified}</meta>\n'
            '<meta name="cover" content="cover"/>\n'
            '</metadata>\n<manifest>\n' + "\n".join(manifest) + '\n</manifest>\n<spine toc="ncx">\n'
