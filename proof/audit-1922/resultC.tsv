@@ -1,0 +1,9 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+03-seven-against-thebes	158	-	-	-	clean	high
+03-seven-against-thebes	160	When thou to the grave art carried?	no indent	deeply indented (turnover-style, ~same as Race-wreckers line)	indent	high
+04-prometheus-bound	164	-	-	-	clean	high
+04-prometheus-bound	193	-	-	-	clean	high
+04-prometheus-bound	194	-	-	-	clean	high
+04-prometheus-bound	198	-	-	-	clean	high
+04-prometheus-bound	208	-	-	-	clean	high
+04-prometheus-bound	210	-	-	-	clean	high

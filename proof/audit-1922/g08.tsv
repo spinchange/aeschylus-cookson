@@ -1,0 +1,18 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+03-seven-against-thebes	150	11	From feigned grief no forced lament I borrow;	From feignéd grief no forced lament I borrow;	word	high
+03-seven-against-thebes	150	30	The drops that from these gnashes drip	The drops that from these gashes drip	word	high
+03-seven-against-thebes	151	-	-	-	clean	high
+03-seven-against-thebes	152	6	When host met host, the pledge was graced	When host met host, the pledge was graced ;	punctuation	high
+03-seven-against-thebes	153	16	There stands a trophy at the gate.	There stands a trophy at the gate,	punctuation	high
+03-seven-against-thebes	154	-	-	-	clean	high
+03-seven-against-thebes	155	-	-	-	clean	high
+03-seven-against-thebes	156	11	Now thou know’ St thou didst transgress!	Now thou know’st thou didst transgress!	word	medium
+03-seven-against-thebes	159	19	And wilt thou pay the honours cf the grave	And wilt thou pay the honours of the grave	word	high
+03-seven-against-thebes	161	-	-	-	clean	high
+04-prometheus-bound	162	-	-	-	clean	high
+04-prometheus-bound	166	-	-	-	clean	high
+04-prometheus-bound	167	-	-	-	clean	high
+04-prometheus-bound	168	26	But haste, post haste, through air my winged chariot flew.	But haste, post haste, through air my wingéd chariot flew.	word	high
+04-prometheus-bound	169	16	In shameful bonds the linked adamant locks.	In shameful bonds the linkéd adamant locks.	word	high
+04-prometheus-bound	169	25	In Tartarus, inimitably vast	In Tartarus, illimitably vast	word	high
+04-prometheus-bound	170	-	-	-	clean	high

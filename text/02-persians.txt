@@ -277,7 +277,7 @@ To Phoebus’ burning brazier! Good my friends,
 When I saw that I was struck dumb with fear.
 And presently a falcon flew at him,
 Beat him about the body with its wings,
-And with its claws his proud crest-feathers plucked,
+And with its claws his proud crest-feathers plucked.
 And strange—and passing strange—the eagle quailed
 Nor dared at all retaliate. What I saw
 Filled me with dread and will affright your ears.
@@ -300,7 +300,7 @@ Earth and the dead; and then entreat thy spouse,
 Darius, whom thou say’st that yesternight
 Thou did’st behold, for thee and for thy house
 Up from the underworld into the light
-To’ send good luck, and adverse things blindfold
+To send good luck, and adverse things blindfold
 Muffle in nether darkness. Not untaught
 By my prophetic soul have I made bold
 To speak, convinced so best may good be sought.
@@ -591,7 +591,7 @@ Of the divine purpose, presently fulfilled.
 And not at all in any disarray
 But with a disciplined obedience,
 They made their dinner ready, every seaman
-Lashing his oar-shank to the ’ell-turned thole;
+Lashing his oar-shank to the well-turned thole;
 And when the sun waxed dim and night came on,
 Each master oarsman went aboard his ship
 And every captain of the fighting crews,
@@ -612,7 +612,7 @@ Echo gave back an answering cheer. Thereat
 Seeing their judgment grievously at fault,
 Fear fell on the barbarians. Not for flight
 Did the Hellenes then chant that inspiring hymn,
-But resolutely goings into battle,
+But resolutely going into battle,
 Whereto the trumpet set all hearts on fire.
 The word was given, and, instantaneously,
 Oars smote the roaring waves in unison
@@ -887,7 +887,7 @@ Pressed from wild nature’s bosom, is strong wine,
 The jocund youngling of an ancient stem;
 And I have oil of olive, amber-clear,
 Sweet esence of a never-fading tree,
-And wreathed blossoms,—children all of earth
+And wreathéd blossoms,—children all of earth
 That yieldeth every fruit. Then, dear my friends,
 Accompany with song acceptable
 These luscious draughts that soothe the silent dead,
@@ -984,7 +984,7 @@ What strange, what heavy stroke hath smitten her?
 @speaker CHORUS
     I dare not meet thy gaze: I fear
     To speak what must offend thine ear;
-    With veiled eyes, I bow me prone,
+    With veiléd eyes, I bow me prone,
     As at the footstool of thy throne!
 
 @speaker DARIUS
@@ -1015,7 +1015,7 @@ If that Time lengthen out his little span.
 O of mankind the happiest by far,
 While thou didst yet behold the day’s bright star,
 How enviable in thy life wast thou!
-How like a god thy days were passed. And now
+How like a god thy days were passed And now
 @page 88
 I envy thee in death: yea, count it bliss
 Not to have lived to search the black abyss,
@@ -1252,7 +1252,7 @@ They are cut off; and there is reserved for them
 The culmination of their sufferings,
 A just reward of pride and godless thoughts,
 Because in Hellas they thought it no shame
-To’ strip the ancient statues of the Gods
+To strip the ancient statues of the Gods
 And burn their temples: yea, cast down the altars,
 And from their firm foundations overthrew,
 So that they lie in heaps, the builded fanes
@@ -1728,7 +1728,7 @@ Touch the hair-strung lute
 And teach it sorrow for my power laid low!
 
 @speaker CHORUS
-All mournful music else be dumb and mute.
+All mournful music else be dumb and mute,
 That shrill lament shall ever flow!
 
 @speaker XERXES

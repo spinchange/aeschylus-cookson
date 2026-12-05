@@ -1,0 +1,17 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+04-prometheus-bound	171	-	-	-	clean	high
+04-prometheus-bound	172	-	-	-	clean	high
+04-prometheus-bound	173	-	-	-	clean	high
+04-prometheus-bound	174	-	-	-	clean	high
+04-prometheus-bound	175	-	-	-	clean	high
+04-prometheus-bound	176	Rules by his own rough will. And now I leave thee,	Rules by his own rough will. And now I leave thee,	Rules by his own rough will. And now I leave thee. (or speck; low)	punctuation	low
+04-prometheus-bound	177	-	-	-	clean	high
+04-prometheus-bound	180	Yea, and they mourn who’ dwell beside the Colchian shore,	Yea, and they mourn who’ dwell beside the Colchian shore,	Yea, and they mourn who dwell beside the Colchian shore,	punctuation	high
+04-prometheus-bound	180	Under the burthen of... / Atlas in strength supreme, who gro	Under the burthen of... / Atlas in strength supreme, who groaning stoops, downbent	who groaning stoops, down-/bent (hyphen at line end)	word	low
+04-prometheus-bound	182	-	-	-	clean	high
+04-prometheus-bound	183	I staked the windings path of divination	I staked the windings path of divination	I staked the winding path of divination	word	high
+04-prometheus-bound	184	-	-	-	clean	high
+04-prometheus-bound	185	-	-	-	clean	high
+04-prometheus-bound	186	-	-	-	clean	high
+04-prometheus-bound	187	-	-	-	clean	high
+04-prometheus-bound	188	Can’st thou not sift	Can’st thou not sift	Can't thou not sift (print appears to read Can't)	word	low

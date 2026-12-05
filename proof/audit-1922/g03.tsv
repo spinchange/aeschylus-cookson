@@ -1,0 +1,16 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+01-suppliant-maidens	45	25	Fleeing-, whither shall I fly?	Fleeing, whither shall I fly?	punctuation	high
+01-suppliant-maidens	57	8	Due measure when thou prayest thou should’ st keep.	Due measure when thou prayest thou should'st keep.	punctuation	high
+01-suppliant-maidens	44	-	-	-	clean	high
+01-suppliant-maidens	46	-	-	-	clean	high
+01-suppliant-maidens	47	-	-	-	clean	high
+01-suppliant-maidens	49	-	-	-	clean	high
+01-suppliant-maidens	53	-	-	-	clean	high
+01-suppliant-maidens	55	-	-	-	clean	high
+01-suppliant-maidens	56	-	-	-	clean	high
+02-persians	60	-	-	-	clean	high
+02-persians	61	-	-	-	clean	high
+02-persians	62	-	-	-	clean	high
+02-persians	63	-	-	-	clean	high
+02-persians	64	-	-	-	clean	high
+02-persians	65	-	-	-	clean	high

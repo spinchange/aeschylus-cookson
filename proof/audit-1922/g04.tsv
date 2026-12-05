@@ -1,0 +1,17 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+02-persians	67	To’ send good luck, and adverse things blindfold	To’ send good luck	To send good luck	punctuation	medium
+02-persians	68	-	-	-	clean	high
+02-persians	70	-	-	-	clean	high
+02-persians	72	-	-	-	clean	high
+02-persians	75	Lashing his oar-shank to the ’ell-turned thole;	’ell-turned	well-turned	word	high
+02-persians	76	But resolutely goings into battle,	goings into battle	going into battle	word	high
+02-persians	77	-	-	-	clean	high
+02-persians	78	-	-	-	clean	high
+02-persians	79	-	-	-	clean	high
+02-persians	80	-	-	-	clean	high
+02-persians	81	-	-	-	clean	high
+02-persians	82	-	-	-	clean	high
+02-persians	84	And wreathed blossoms,—children all of earth	wreathed	wreathéd (acute accent on e)	word	medium
+02-persians	85	-	-	-	clean	high
+02-persians	87	With veiled eyes, I bow me prone,	veiled	veiléd (acute accent on e)	word	medium
+02-persians	87	How like a god thy days were passed. And now	passed. And now	passed   And now (no full stop visible, wide gap; may be worn type)	punctuation	low

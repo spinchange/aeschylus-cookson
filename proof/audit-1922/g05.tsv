@@ -1,0 +1,17 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+02-persians	88	-	-	-	clean	high
+02-persians	89	-	-	-	clean	high
+02-persians	90	-	-	-	clean	high
+02-persians	92	-	-	-	clean	high
+02-persians	93	-	-	-	clean	high
+02-persians	95	-	-	-	clean	high
+02-persians	98	-	-	-	clean	high
+02-persians	99	-	-	-	clean	high
+02-persians	102	-	-	-	clean	high
+02-persians	105	-	-	-	clean	high
+02-persians	106	-	-	-	clean	high
+02-persians	107	-	-	-	clean	high
+02-persians	109	-	-	-	clean	high
+02-persians	100	10	Ionia’s embattled might,	    Ionia’s embattled might, (block of lines at a modest indent, about half the depth of the Fraught-with-awe stanza above)	indent	medium
+02-persians	100	26	Where, where is that great multitude,	    Where, where is that great multitude, (same modest indent as the Ionia block; text has none)	indent	medium
+02-persians	108	24	All mournful music else be dumb and mute.	All mournful music else be dumb and mute,	punctuation	high

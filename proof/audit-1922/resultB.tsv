@@ -1,0 +1,10 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+02-persians	94	22	To’ strip the ancient statues of the Gods	To strip the ancient statues of the Gods (stray speck after To, not an apostrophe)	punctuation	medium
+02-persians	101	-	-	-	clean	high
+02-persians	103	-	-	-	clean	high
+02-persians	104	-	-	-	clean	high
+03-seven-against-thebes	118	-	-	-	clean	high
+03-seven-against-thebes	123	-	-	-	clean	high
+03-seven-against-thebes	130	23,25	turnover lines "    ere with leaping..." and "    and wrecker and ravisher!" kept as separate indented lines	print turns over long lines (ere... / and wrecker...) per convention should be joined to the preceding line	other	medium
+03-seven-against-thebes	157	38	integritv	integrity	word	high
+03-seven-against-thebes	157	5,14	@speaker ANTIGONE AND ISMENE	print italicises "and" (ANTIGONE and ISMENE)	italics	low

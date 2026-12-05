@@ -1,0 +1,14 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+04-prometheus-bound	190	-	-	-	clean	high
+04-prometheus-bound	191	-	-	-	clean	high
+04-prometheus-bound	192	-	-	-	clean	high
+04-prometheus-bound	199	-	-	-	clean	high
+04-prometheus-bound	201	-	-	-	clean	high
+04-prometheus-bound	202	-	-	-	clean	high
+04-prometheus-bound	204	-	-	-	clean	high
+04-prometheus-bound	207	-	-	-	clean	high
+04-prometheus-bound	200	19	Thesprotian, and—portent past belief —	Thesprotian, and—portent past belief—	punctuation	high
+04-prometheus-bound	203	31	Therefore let him, secure him in his seat,	Therefore let him secure him in his seat, (mark after him looks like a speck)	punctuation	low
+04-prometheus-bound	203	32	And put his trust in, airy noise, and swing	And put his trust in airy noise, and swing	punctuation	medium
+04-prometheus-bound	209	3	Patience! patience! thou rash fool!	(indented about 14 em-spaces after speaker heading) Patience! patience! thou rash fool!	indent	high
+04-prometheus-bound	209	34	The winged hound of Zeus, the tawny eagle,	The wingéd hound of Zeus, the tawny eagle,	word	medium

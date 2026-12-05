@@ -18,7 +18,7 @@ Of wail,—which I pray Zeus, whom we acclaim
 Averter, to keep far from Cadmus Town.
 And now the hour is ripe when all of you—
 Whether your prime’s to come or hath gone by—
-Must put on strength like buds thick-burgeoning.
+Must put on strength like buds thick-burgeoning,
 Each in such measure as his age allows,
 Both for the safety of the realm, her Gods—
 Lest their accounted glories be wiped out,—
@@ -290,7 +290,7 @@ Is submiss silence, and to bide within.
 @speaker CHORUS
 It is the Gods who keep yet unsubdued
 The land wherein we dwell; our walléd town
-Unravaged of this armed multitude:
+Unravaged of this arméd multitude:
 Shall what we do then call their vengeance down?
 
 @speaker ETEOCLES
@@ -367,7 +367,7 @@ And are men merrier when kingdoms fall?
 
 @speaker ETEOCLES
 Thy hand upon the holy images
-Speak’ st thou untowardly with thy tongue?
+Speak’st thou untowardly with thy tongue?
 
 @speaker CHORUS
                                   My fears
@@ -470,33 +470,25 @@ Of shields, when slain men fall:
 But dismiss not our prayers unheard, disowned,
 Our lamentable cry entoned:
 Save us and win for our land renown;
-Then reign within the walled town
+Then reign within the walléd town
 Unshakeably enthroned!
 
 Sorrow it were thus to send down to hell a city coeval with grandeurs of old
-Captive and spoil of an enemy spear, ’mid the crumbling of ashes;
-    her store and her gold
-Sacked by the Achaean as things of no worth, unregarded of Heaven;
-    sore sorrow it were
-Should mother and matron and maiden and bride as a horse by the forelock
-    be haled by the hair
-With rending of raiment. Loud, loud is the voice of a city made empty:
-    her children’s farewells—
-As they go to their ruin—confused with exultings; and heavy the doom that
-    my fear foretells.
+Captive and spoil of an enemy spear, ’mid the crumbling of ashes; her store and her gold
+Sacked by the Achaean as things of no worth, unregarded of Heaven; sore sorrow it were
+Should mother and matron and maiden and bride as a horse by the forelock be haled by the hair
+With rending of raiment. Loud, loud is the voice of a city made empty: her children’s farewells—
+As they go to their ruin—confused with exultings; and heavy the doom that my fear foretells.
 Woe for the lawless reaping of unripe corn; for the rape of the bride unwed,
-For the far strange home and the long, long way to it, travelled with hate,
-    she must tread!
+For the far strange home and the long, long way to it, travelled with hate, she must tread!
 Nay, of a truth, where dead men dwell, there is more of bliss; for with multiple ills
 When a city is taken man visiteth man; he leads away captive, he spills
 @page 126
-Blood, he thrusts in fire; he anoints with defilement of smoke
-    man’s home;
-The soul of all reverence a mad breath pollutes when
-    Ares hath masterdom!
+Blood, he thrusts in fire; he anoints with defilement of smoke man’s home;
+The soul of all reverence a mad breath pollutes when Ares hath masterdom!
 
 Tumult and roaring in all streets and wynds;
-The fenced bulwark fails; and man to man each finds
+The fencéd bulwark fails; and man to man each finds
 His foe; and, having found
 Lets drive his spear and bears him to the ground.
 And blood-bedabbled mothers of babes new-born
@@ -520,7 +512,7 @@ Whose only mark
 Of greatness is the slaver’s attribute,
 When fierce embraces in the lustful dark
 Exact with nightly ravishment his pay;
-And her bewailed griefs find this redress
+And her bewailéd griefs find this redress
 That tears let fall in day-long loneliness,
 Night’s all-abhorred endearments wipe away!
 @page 127
@@ -596,10 +588,8 @@ Commits to him in trust the life of her
 Who gave him birth, to shield from thrust of foes.
 
 @speaker CHORUS
-Just is his cause who fights for his land! Him may the just Gods prosper
-    and speed!
-Yet I see the pale forms of our loved ones lie bleeding, and tremble; for us,
-    their belovéd, they bleed!
+Just is his cause who fights for his land! Him may the just Gods prosper and speed!
+Yet I see the pale forms of our loved ones lie bleeding, and tremble; for us, their belovéd, they bleed!
 
 @speaker MESSENGER
 May the Gods grant your prayer—and prosper him!
@@ -642,10 +632,8 @@ And other Gods withal. Pray you proceed:
 Another and the gate that he hath drawn.
 
 @speaker CHORUS
-Death to the braggart! Fall, thunder, and stay him!
-    ere with leaping he come and with lifting of spear
-To despoil my fair home, my virginal bower,—robber
-    and wrecker and ravisher!
+Death to the braggart! Fall, thunder, and stay him! ere with leaping he come and with lifting of spear
+To despoil my fair home, my virginal bower,—robber and wrecker and ravisher!
 
 @speaker MESSENGER
 Now for the next gate and the man that drew it:
@@ -835,14 +823,14 @@ Thy fatherland, how will it profit thee?
 I shall make fat this earth! Yea, prophesy
 Here in my grave, in hostile ground interred.
 On then to battle! And for me—to death
-Not all unhonoured’! So the prophet spake.
+Not all unhonoured’! So the prophet spake,
 His shield of bronze at rest. It bore no blazon:
 For his affections hang not on the show
 Of seeming to be best, but being so!
 And he reaps only where the soil hath depth
 The golden wisdom of well-pondered thought!
 My counsel is that thou despatch against him
-Antagonists: as wise as they are brave;
+Antagonists as wise as they are brave;
 He’s to be feared who reverences the Gods!
 
 @speaker ETEOCLES
@@ -865,7 +853,7 @@ Caught in the snare of his compatriot’s guilt,
 Falls, smitten with the chastisement of Heaven
 That visiteth them all! So is it now
 With the seer, Œcles’ son! A man most staid,
-Just, valiant. God-fearing, greatly endowed
+Just, valiant, God-fearing, greatly endowed
 With prophecy, but ’gainst his better mind
 Consorting with blasphemers, when they take
 The road which to retrace is hard and long,—
@@ -1012,7 +1000,7 @@ Why cringe for respite from the final doom?
 Yield now, while yet thou hast the chance! The wind
 May change with time, that blows so contrary,
 And thy bad Genius at last be kind!
-But now thou battiest with a boiling sea!
+But now thou battlest with a boiling sea!
 
 @speaker ETEOCLES
 Ay! with the yeasty waves of Œdipus
@@ -1115,7 +1103,7 @@ Who eared the womb where he lay hid,
 Seed of a curse unborn,
 Sowing the sacred field forbid
 To reap in blood the corn.
-Their bridal torch Erinys fed.
+Their bridal torch Erinys fed,
 And madness strewed their nuptial bed.
 
 And now, as ’twere a sea of woe
@@ -1293,7 +1281,7 @@ Of death—dealt mutually by fraternal hands.
       And bright Apollo hath no shrine.
 
       Waft, waft her down the wind of sighs,
-        With, speed of plangent hand
+        With speed of plangent hand
       Row her beyond these happy skies
         Unto the sunless land,—
       Where across Acheron voices call,
@@ -1319,7 +1307,7 @@ Of death—dealt mutually by fraternal hands.
       Of all that e’er held brother dear,
       Or bound beneath a tender breast
       The cincture noble women wear;
-      From feigned grief no forced lament I borrow;
+      From feignéd grief no forced lament I borrow;
       The heart’s voice speaks when I shrill forth my sorrow.
 
       O ye perverse, to counsel blind
@@ -1338,7 +1326,7 @@ Of death—dealt mutually by fraternal hands.
 
       Oh, ill encounter! Fellowship
         Of hands that hatred joins!
-      The drops that from these gnashes drip
+      The drops that from these gashes drip
         Flow from the self-same loins!
       Woe for the curse with Heaven allied,
       Red with the blood of fratricide!
@@ -1382,7 +1370,7 @@ Of death—dealt mutually by fraternal hands.
         Their own should love them well,
       Seeing they wrought much in their day,
         Were wondrous hospitable?
-      When host met host, the pledge was graced
+      When host met host, the pledge was graced;
       They lavished all—in laying waste!
 
       O crown of women, woe-begone!
@@ -1427,7 +1415,7 @@ Of death—dealt mutually by fraternal hands.
       Wail for the line that broke and fled—
       And found a refuge with the dead!
 
-      There stands a trophy at the gate.
+      There stands a trophy at the gate,
         Where breast to breast they fell;
       The votive offering of Hate
         And Havoc hot from hell;
@@ -1543,7 +1531,7 @@ Offended ghost—Erinys black as hell,
 Surely thou art of might unconquerable!
 
 @speaker ANTIGONE
-Now thou know’ St thou didst transgress!
+Now thou know’st thou didst transgress!
 
 @speaker ISMENE
 Now thou own’st thy wickedness!
@@ -1611,7 +1599,7 @@ So much I am commanded to convey.
 But for his brother—Polyneices—ye
 Are to cast forth unburied his remains
 For dogs to gnaw; as a conspirator
-Against the integritv of Cadmus’ realm,
+Against the integrity of Cadmus’ realm,
 @page 158
 Who would have turned this kingdom upside down,
 Had not a God from heaven braced yonder arm.
@@ -1703,7 +1691,7 @@ With the dust of its dead shall be scattered!
 And how shall my heart incline?
 On thy poor corse shall I shed no tear?
 Shall I not walk before thy bier
-When thou to the grave art carried?
+      When thou to the grave art carried?
 
 Ah! maugre all pity,
   I am afraid!

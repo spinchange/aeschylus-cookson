@@ -110,7 +110,9 @@ def speaker(name: str) -> str:
     base, extra = m.group(1), m.group(2) or ""
     words = [w.lower() if (w in SMALL_WORDS and i) else w.capitalize() for i, w in enumerate(base.split())]
     words = ["-".join(p.capitalize() for p in w.split("-")) for w in words]
-    out = f'<span class="sc">{" ".join(words)}</span>'
+    # the print sets the joining "and" of a joint heading in italic lower case ("Antigone and Ismene")
+    out = " ".join(f'<span class="sc">{w}</span>' if w != "and" else "<i>and</i>" for w in words)
+    out = out.replace('</span> <span class="sc">', " ")
     return out + (f" {html.escape(extra)}" if extra else "")
 
 

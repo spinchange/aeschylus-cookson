@@ -388,7 +388,7 @@ And purged this land of man-devouring beasts,
 Which Earth, by bloody deeds done long ago,
 Polluted and estranged, in mood most like
 A step-dame, gendered, to dispute her soil
-With man, his fanned and serpent brood-fellow.
+With man, his fanged and serpent brood-fellow.
 For these did Apis on this Argive ground,
 To its no small relief, with shredded herbs
 And wholesome charms effect a perfect cure,
@@ -401,7 +401,7 @@ Hath little liking for long-drawn discourse.
 @speaker CHORUS
 Briefly and clearly then: Of Argive blood
 We boast to be: the mother of our race
-A cow made happy in the son she bare,
+A cow made happy in the son she bare.
 And I will fix upon this frame of truth
 Its proper parts until the whole cohere.
 
@@ -850,7 +850,7 @@ We’ll hang ourselves upon these holy Gods.
 Thy menace lays the lash across my heart.
 
 @speaker CHORUS
-I see thou understand’ st me: now have I
+I see thou understand’st me: now have I
 Opened thine eyes to clearer vision.
 
 @speaker KING
@@ -878,7 +878,7 @@ Thou venerable father of these maids,
 @page 27
 Take in thy hands branches like these and lay them
 On other altars of my country’s Gods,
-That of your comings all the citizens
+That of your coming all the citizens
 May see a visible token: let not fall
 One word of me: the commonalty loves
 To cast reproach upon their rulers. But,
@@ -1013,7 +1013,7 @@ Persuasion and fair fortune follow us.
       The eye of the earthborn herd.
         Far hence lies her road,
         By the gadfly goad,
-      As a skiff with the oar-blade, spurred
+      As a skiff with the oar-blade, spurred:
         She must know the pain
         Of a maddened brain
 @page 31
@@ -1052,7 +1052,7 @@ Persuasion and fair fortune follow us.
       And in, and out with darting sting
 @page 32
       In dizzy reel and dazzling ring
-      The wingéd herdsman flitted.
+        The wingéd herdsman flitted.
 
 She has reached at last Zeus’ own demesne
   That is to all Nature boon,
@@ -1083,8 +1083,8 @@ And rested the far-wandered feet
 Even Zeus, Lord Paramount, whose reign
 Expects no earthly tyrant’s bloody doom;
 He eased her of her pain
-With sweet constraint from, all enforcement free
-And breathings of his love divinely mild,
+With sweet constraint from all enforcement free
+And breathings of his love divinely mild.
 Tears as of one half-reconciled
 @page 33
 She shed—warm tears of bitter memory;
@@ -1145,7 +1145,7 @@ Points it?
 @speaker DANAUS
                     Unwaveringly, and in such wise
 As made my old heart young—for the free air,
-While: all freemen made this decision law,
+While all freemen made this decision law,
 Rustled with multitudes of lifted hands—
 The Argives have decreed that we shall hold
 This soil with them, immune from all reprisals,
@@ -1298,7 +1298,7 @@ But Zeus determined what the end should be.
       Not jealous to exclude
       The sovran multitude,
     But rather guide them. And abroad
-    Let them! be slow to draw the sword,
+    Let them be slow to draw the sword,
       Much readier to maintain
       By processes humane
     Their legal right, than prompt to act:
@@ -1343,7 +1343,7 @@ Be of good cheer then; where is he who scorns
 The Gods and shall not in Time’s great assize
 Upon the day appointed, answer it?
 
-@dir [He descends from the hill.
+@dir [He descends from the hill
 
 @speaker CHORUS
 Father, I am afraid: the ships have come
@@ -1352,6 +1352,7 @@ So quickly, with scant interval between.
     Doubts and fears importune me,
     Lest that my flight far-sped
     No way should fortune me.
+
     Oh, when the goal is won,
     The struggle nought availeth me;
     Father, I am fordone;
@@ -1406,7 +1407,7 @@ Arrow or thunderbolt restrain their hands.
 They are too much swollen with their own conceit
 For awe to sway them; and in violent pride
 Have run too far to stay their reckless feet
-For aught that preacheth from, these holy bounds:
+For aught that preacheth from these holy bounds:
 But like a pack of disobedient hounds
 They would not hear, though all the Gods should chide.
 
@@ -1521,7 +1522,7 @@ Here in my heart it needs must prompt my tongue.
     Zeus, who hold’st the world in awe.
 
     For the male hath sought and found me.
-    Fleeing-, whither shall I fly?
+    Fleeing, whither shall I fly?
     Egypt’s sons will soon have bound me
     Wildered with their battle-cry.
 
@@ -1917,7 +1918,7 @@ And thou can’st not discern futurity.
 @speaker SEMI-CHORUS
 Can I behold the mind of Zeus? Can I
 Look into that unfathomable deep?
-Due measure when thou prayest thou should’ st keep.
+Due measure when thou prayest thou should’st keep.
 
 @speaker SEMI-CHORUS
 Where lies the mark that may not be o’ertrod?

@@ -1,0 +1,18 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+03-seven-against-thebes	132	-	-	-	clean	high
+03-seven-against-thebes	133	-	-	-	clean	high
+03-seven-against-thebes	134	-	-	-	clean	high
+03-seven-against-thebes	135	-	-	-	clean	high
+03-seven-against-thebes	139	-	-	-	clean	high
+03-seven-against-thebes	140	-	-	-	clean	high
+03-seven-against-thebes	142	-	-	-	clean	high
+03-seven-against-thebes	143	-	-	-	clean	high
+03-seven-against-thebes	145	-	-	-	clean	high
+03-seven-against-thebes	147	-	-	-	clean	high
+03-seven-against-thebes	136	Not all unhonoured’! So the prophet spake.	Not all unhonoured’! So the prophet spake.	Not all unhonoured ’ ! So the prophet spake,	punctuation	high
+03-seven-against-thebes	136	Antagonists: as wise as they are brave;	Antagonists: as wise as they are brave;	Antagonists as wise as they are brave;	punctuation	high
+03-seven-against-thebes	137	Just, valiant. God-fearing, greatly endowed	Just, valiant. God-fearing, greatly endowed	Just, valiant, God-fearing, greatly endowed	punctuation	high
+03-seven-against-thebes	141	But now thou battiest with a boiling sea!	But now thou battiest with a boiling sea!	But now thou battlest with a boiling sea!	word	high
+03-seven-against-thebes	141	As our perdition! Why then pay them court?	As our perdition! Why then pay them court?	As our perdition ! Why then pay them court?	punctuation	low
+03-seven-against-thebes	144	Their bridal torch Erinys fed.	Their bridal torch Erinys fed.	Their bridal torch Erinys fed,	punctuation	high
+03-seven-against-thebes	149	With, speed of plangent hand	With, speed of plangent hand	With speed of plangent hand (low dot after With, probably a speck)	punctuation	low

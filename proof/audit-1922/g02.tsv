@@ -1,0 +1,19 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+01-suppliant-maidens	26	10	I see thou understand’ st me: now have I	I see thou understand’st me : now have I	punctuation	high
+01-suppliant-maidens	27	4	That of your comings all the citizens	That of your coming all the citizens	word	high
+01-suppliant-maidens	28	-	-	-	clean	high
+01-suppliant-maidens	29	-	-	-	clean	high
+01-suppliant-maidens	30	31	As a skiff with the oar-blade, spurred	As a skiff with the oar-blade, spurred :	punctuation	high
+01-suppliant-maidens	31	-	-	-	clean	high
+01-suppliant-maidens	32	3	      The wingéd herdsman flitted.	second line of the pair is indented one level deeper than the first (x~135 vs ~115)	indent	medium
+01-suppliant-maidens	32	34	With sweet constraint from, all enforcement free	With sweet constraint from all enforcement free	punctuation	high
+01-suppliant-maidens	32	35	And breathings of his love divinely mild,	And breathings of his love divinely mild.	punctuation	high
+01-suppliant-maidens	33	-	-	-	clean	high
+01-suppliant-maidens	37	-	-	-	clean	high
+01-suppliant-maidens	38	-	-	-	clean	high
+01-suppliant-maidens	39	11	Let them! be slow to draw the sword,	Let them| be slow to draw the sword, (small tick, likely speck)	punctuation	medium
+01-suppliant-maidens	40	23	[He descends from the hill.	[He descends from the hill (no full stop)	punctuation	medium
+01-suppliant-maidens	40	31/32	No way should fortune me. / Oh, when the goal is won,	blank line between the two (stanza break) in print	stanza-break	high
+01-suppliant-maidens	41	-	-	-	clean	high
+01-suppliant-maidens	42	14	For aught that preacheth from, these holy bounds:	For aught that preacheth from these holy bounds:	punctuation	high
+01-suppliant-maidens	43	-	-	-	clean	high
