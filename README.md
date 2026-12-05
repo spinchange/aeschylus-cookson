@@ -38,7 +38,10 @@ To build: `python tools/build.py` (Python 3.10+ with Pillow). Set `EPUBCHECK` to
 
 ## Credits and licence
 
-Edited and produced by Chris Duffy, with transcription and proofreading by Claude (Anthropic).
+Made by Chris Duffy with Claude Code.
+
+Transcribed and proofread against the 1922 and 1924 page images by Claude (Anthropic's AI), working in
+Claude Code; every reported discrepancy was checked against the scan before correction.
 
 Cookson's translations (1922 and 1924) are in the public domain. Everything new in this repository,
 including the edited text, markup, notes, corrections, tools and ebook design, is dedicated to the
