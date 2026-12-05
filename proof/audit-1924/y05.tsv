@@ -1,0 +1,15 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+05-agamemnon	59	-	-	-	clean	high
+05-agamemnon	60	-	-	-	clean	high
+05-agamemnon	61	-	-	-	clean	high
+05-agamemnon	62	-	-	-	clean	high
+05-agamemnon	63	-	-	-	clean	high
+05-agamemnon	64	-	-	-	clean	high
+05-agamemnon	65	-	-	-	clean	high
+05-agamemnon	66	-	-	-	clean	high
+05-agamemnon	67	-	-	-	clean	high
+05-agamemnon	68	-	-	-	clean	high
+05-agamemnon	69	-	-	-	clean	high
+05-agamemnon	70	-	And kingly state are ours, come what may come.	And kingly state are ours. come what may come. (mark after "ours" looks like a full stop, possibly a damaged comma)	punctuation	low
+06-choephoroe	73	-	-	-	clean	high
+06-choephoroe	74	-	-	-	clean	high

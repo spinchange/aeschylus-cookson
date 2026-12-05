@@ -280,12 +280,10 @@ Thou art,—I say not the abettor of this,—
 But the sole Doer; Thou and only Thou.
 
 @speaker APOLLO
-How, I beseech thee? So far thou may’st
-speak.
+How, I beseech thee? So far thou may’st speak.
 
 @speaker CHORUS
-Thou bad’st the guestling feigned do
-matricide.
+Thou bad’st the guestling feigned do matricide.
 
 @speaker APOLLO
 I bade him venge his father; what of that?
@@ -294,12 +292,10 @@ I bade him venge his father; what of that?
 Red-handed Thou receivedst the murderer.
 
 @speaker APOLLO
-I charged him haste for cleansing to My
-house.
+I charged him haste for cleansing to My house.
 
 @speaker CHORUS
-And dost Thou rail at them that holp him
-hither?
+And dost Thou rail at them that holp him hither?
 
 @speaker APOLLO
 Ye are not fit to enter where I dwell.
@@ -311,8 +307,7 @@ It is our bounden duty and our charge.
 What dignity is this? Cry me your worth!
 
 @speaker CHORUS
-We harry mother-murderers from men’s
-homes.
+We harry mother-murderers from men’s homes.
 
 @speaker APOLLO
 What do ye to a wife that kills her husband?
@@ -643,63 +638,52 @@ In Hell, our home, called maledictions dire.
 This tells your title and your lineage.
 
 @speaker CHORUS
-Thou art yet to know our state and our high
-charge.
+Thou art yet to know our state and our high charge.
 
 @speaker ATHENA
 Clearly expound and I shall quickly learn.
 
 @speaker CHORUS
-Man-slayers we drive forth from the homes
-of men.
+Man-slayers we drive forth from the homes of men.
 
 @speaker ATHENA
 Where is the bound set for the slayer’s feet?
 @page 137
 @speaker CHORUS
-Where gladness is clean fallen out of
-fashion.
+Where gladness is clean fallen out of fashion.
 
 @speaker ATHENA
 Is it in such wise ye beset yon man?
 
 @speaker CHORUS
-Yea; he ’sdeigned not to shed his mother’s
-blood.
+Yea; he ’sdeigned not to shed his mother’s blood.
 
 @speaker ATHENA
-Under some strong constraint of menaced
-wrath?
+Under some strong constraint of menaced wrath?
 
 @speaker CHORUS
 Where is the goad compels to mother-murder?
 
 @speaker ATHENA
-There be twain here, and I have heard but
-one.
+There be twain here, and I have heard but one.
 
 @speaker CHORUS
-He is not to be bound, he will not take
-an oath.
+He is not to be bound, he will not take an oath.
 
 @speaker ATHENA
 Ye would seem just, yet work iniquity,
 
 @speaker CHORUS
-How? Tell me that! Thou art not poor
-in wisdom.
+How? Tell me that! Thou art not poor in wisdom.
 
 @speaker ATHENA
-Wrong shall not triumph here by force of
-oaths.
+Wrong shall not triumph here by force of oaths.
 
 @speaker CHORUS
-Question him then and give a righteous
-judgment.
+Question him then and give a righteous judgment.
 
 @speaker ATHENA
-What? Would ye leave the issue in my
-hands?
+What? Would ye leave the issue in my hands?
 
 @speaker CHORUS
 Yea, for Thine own worth and Thy worshipful Sire.
@@ -882,7 +866,7 @@ Of mine; his blood-guilt I did purge and cleanse.
 Next, I am in the bill, myself arraigned
 @page 143
 For this man’s mother’s murder.
-_(To Athena)_ Call the case;
+                _(To Athena)_ Call the case;
 And, as thou knowest how, maintain the Right.
 
 @speaker ATHENA

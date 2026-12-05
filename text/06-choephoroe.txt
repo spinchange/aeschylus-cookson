@@ -176,7 +176,7 @@ And add no name beside?
 Absent Orestes in thine orisons.
 
 @speaker ELECTRA
-  Oh, well admonished! Excellently said!
+Oh, well admonished! Excellently said!
 
 @speaker CHORUS
 Mindful of them that did the deed of blood,—
@@ -188,7 +188,7 @@ What then? pray on and I’ll pray after thee.
 Ask that on them, carnal or ghostly, come—
 
 @speaker ELECTRA
-  Doomster or doom’s executant?
+Doomster or doom’s executant?
 
 @speaker CHORUS
                 A stern
@@ -1309,7 +1309,8 @@ Open my lips, order my prayers aright,
 Give them the strength, the breadth, the depth, the height,
     Of my exceeding love!
 @page 107
-Now on the soilure of one slaughterous sword Hangs Doom and Death
+Now on the soilure of one slaughterous sword
+    Hangs Doom and Death
 For all the race of Agamemnon Lord;
     Or light and breath
 Of Liberty on its keen edge shall glance;
@@ -1335,7 +1336,7 @@ Alas, my master! Oh, my lord, Aegisthus!—
 A bloody, bloody end! Open!—Be quick!
 Unbar the women’s gates! Muscle and brawn,
 Mettle of manly youth, we need you now,—
-But not—God help us for the helpless dead!
+But not—God help us—for the helpless dead!
 Ho there, within! Oho!
 ’Tis shouting to the deaf; they are asleep;
 They heed me not! Where’s Clytaemnestra? What
