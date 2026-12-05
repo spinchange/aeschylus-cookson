@@ -1,0 +1,15 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+03-seven-against-thebes	146	-	-	-	clean	high
+03-seven-against-thebes	148	-	-	-	clean	high
+03-seven-against-thebes	157	-	-	-	clean	high
+03-seven-against-thebes	158	-	-	-	clean	high
+03-seven-against-thebes	160	-	-	-	clean	high
+04-prometheus-bound	163	-	-	-	clean	high
+04-prometheus-bound	164	-	-	-	clean	high
+04-prometheus-bound	165	-	-	-	clean	high
+04-prometheus-bound	178	-	-	-	clean	high
+04-prometheus-bound	179	-	-	-	clean	high
+04-prometheus-bound	181	-	-	-	clean	high
+04-prometheus-bound	189	-	-	-	clean	high
+04-prometheus-bound	193	-	-	-	clean	high
+04-prometheus-bound	194	-	-	-	clean	high

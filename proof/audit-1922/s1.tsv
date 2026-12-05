@@ -1,0 +1,15 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+01-suppliant-maidens	1	-	-	-	clean	high
+01-suppliant-maidens	2	-	-	-	clean	high
+01-suppliant-maidens	3	-	-	-	clean	high
+01-suppliant-maidens	4	-	-	-	clean	high
+01-suppliant-maidens	10	-	-	-	clean	high
+01-suppliant-maidens	12	-	-	-	clean	high
+01-suppliant-maidens	17	-	-	-	clean	high
+01-suppliant-maidens	18	-	-	-	clean	high
+01-suppliant-maidens	23	-	-	-	clean	high
+01-suppliant-maidens	36	-	-	-	clean	high
+01-suppliant-maidens	48	-	-	-	clean	high
+01-suppliant-maidens	7	With all thy power in this sore chase,	With all thy power in this sore chase.	punctuation	low
+01-suppliant-maidens	34	-	-	-	clean	high
+01-suppliant-maidens	35	To Zeus, who cares for the stranger	To Zeus who cares for the stranger	punctuation	medium

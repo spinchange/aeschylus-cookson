@@ -1,0 +1,11 @@
+play	page	line_in_text	text_reading	scan_reading	kind	confidence
+04-prometheus-bound	195	6	And then torments her with these wanderings,	And then torments her with these wanderings.	punctuation	high
+04-prometheus-bound	196	-	-	-	clean	high
+04-prometheus-bound	197	-	-	-	clean	high
+04-prometheus-bound	198	-	-	-	clean	high
+04-prometheus-bound	205	-	-	-	clean	high
+04-prometheus-bound	206	-	-	-	clean	high
+04-prometheus-bound	208	-	-	-	clean	high
+04-prometheus-bound	210	-	-	-	clean	high
+04-prometheus-bound	211	-	-	-	clean	high
+04-prometheus-bound	212	-	-	-	clean	high
