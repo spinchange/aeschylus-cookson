@@ -22,6 +22,8 @@ Every page of both volumes was proofread against the scans. Obvious misprints in
 corrected at build time from `corrections.tsv`, and each correction is listed in the book. The text
 files themselves keep what was printed. Later reprints (Everyman's Library, 1956 onward) were not used.
 
+Found a mistake? Write to errata@spinchange.com, or open an issue here.
+
 ## Layout
 
 - `text/`: the edited text, one file per play, in the light markup described in `CONVENTIONS.md`.
