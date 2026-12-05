@@ -5,7 +5,7 @@
 
 Reads text/ (the proofed layer, see CONVENTIONS.md) and corrections.tsv (obvious misprints
 corrected at build time; text/ keeps the print). Refuses to build while any `%% FLAG` remains.
-The EPUB is validated with epubcheck (EPUBCHECK env var, or the Bindery's usual jar), then the
+The EPUB is validated with epubcheck (set the EPUBCHECK env var to the path of epubcheck.jar), then the
 KEPUB (tools/kepub.py) and the AZW3 (Calibre ebook-convert) are made from it.
 """
 from __future__ import annotations
@@ -29,7 +29,7 @@ NAME = "aeschylus-cookson"
 TITLE = "The Seven Plays of Aeschylus"
 SUBTITLE = "Rendered into English verse by G. M. Cookson"
 BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "bindery/aeschylus_plays_g-m-cookson"))
-EPUBCHECK = os.environ.get("EPUBCHECK", r"C:\Users\executor\Documents\calcidius-timaeus\build\epubcheck\epubcheck-5.4.0\epubcheck.jar")
+EPUBCHECK = os.environ.get("EPUBCHECK", "")  # path to epubcheck.jar; validation is skipped if unset
 TODAY = dt.date.today()
 
 PLAYS = [  # file stem, display title, volume
@@ -220,8 +220,7 @@ def note_page(corrections: list[dict]) -> str:
         'punctuation. The 1922 plays were taken from the Wikisource transcription of that edition '
         'and checked against the University of Toronto copy at the Internet Archive; the 1924 '
         'plays were transcribed from the University of Illinois copy at HathiTrust. Every page of '
-        'the 1924 volume, and every doubtful page of the 1922, was proofread against the page '
-        'images. The first editions do not number the lines, and neither does this one.</p>'
+        'both volumes was proofread against the page images. The first editions do not number the lines, and neither does this one.</p>'
         f'<p>{len(corrections)} obvious misprints have been corrected; they are listed under '
         '<a href="corrections.xhtml">Corrections</a> at the end of the book. Archaic words and '
         'spellings (<i>vaded</i>, <i>vailed</i>, <i>rased</i>, <i>despatch</i>, <i>tenour</i>) '
@@ -449,7 +448,7 @@ def build() -> Path:
 
 def main() -> int:
     epub = build()
-    if Path(EPUBCHECK).exists() and shutil.which("java"):
+    if EPUBCHECK and Path(EPUBCHECK).exists() and shutil.which("java"):
         res = subprocess.run(["java", "-jar", EPUBCHECK, "-q", str(epub)], capture_output=True,
                              text=True, encoding="utf-8", errors="replace")
         print("epubcheck:", "clean" if res.returncode == 0 else "FAILED")
