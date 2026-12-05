@@ -24,13 +24,13 @@ So passing piteous is thine agony.
 @speaker CASSANDRA
 Oh, lost lost labour! Low the city lies,
 A wreck, a ruin; rased are tower and wall;
-%% FLAG: p. 49 (pdf 58) Everyman diff: 1924 "rased" vs Everyman "razed" [similar-word]
+%% print has "rased"; kept as printed
 Vainly my father lavished sacrifice
       With holocausts of kine,
 Poor, pastoral beasts, that nothing stayed her fall!
 Oh, heart of flame, Oh, fiery heart of mine,
       Go, burn among the dead!
-I come—I come-—for me the net is spread.
+I come—I come—for me the net is spread.
 
 @speaker CHORUS
 Still harping on that chord of coming fate!

@@ -17,20 +17,17 @@ Again! O God!
 @speaker CHORUS
 Now by the crying of the king I know
 The deed is done; but what shall we do?
-%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "ifr" [Everyman-extra]
 
 @speaker CHORUS (1)
                 Oh,
 %% indent capped at 8 em (print: about 18 em)
       Summon the citizens!
-%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "Ph" [Everyman-extra]
 
 @speaker CHORUS (2)
                 Break in! Break in!
 %% indent capped at 8 em (print: about 12 em)
       And put to proof this corrigible sin
       At the sword’s point!
-%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "Sh," [Everyman-extra]
 
 @speaker CHORUS (3)
                 There thou and I are one,

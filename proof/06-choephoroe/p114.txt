@@ -10,7 +10,6 @@ Mark this: for I know not where it will end,
 Dragged like a driver of hot, headlong horses
 Quite from the track; beaten and borne afar
 By break-neck thoughts; fear at my heart, at stretch
-%% FLAG: p. 114 (pdf 123) Everyman diff: 1924 "break neck" vs Everyman "breakneck" [hyphenation-1924]
 To strike up the grim tune, whereto ’twill dance.
 While I am in my senses, I protest
 I slew not, friends, my mother save with cause,
@@ -18,11 +17,11 @@ My father’s blood upon her, and Heaven’s hate.
 I lay it on the charm that made me bold;
 On Pytho’s prophet, Loxias, that charged
 Me do the deed, and sware to hold me guiltless
-If done; if not, I sink the consequence:
+If done; if not,—I sink the consequence:
 No bolt ere shot can hit that height of suffering.
 And now behold and see how I am furnished
 With branch and wreath, and, thus apparelled, go
-To earth’s great nombril-precincts, Loxias ‘ground,
+To earth’s great nombril-precincts, Loxias’ ground,
 And that famed fount of indestructible fire,
 Kin-murder’s outlaw; at no hearth but His
 Did Loxias bid me look for sanctuary.
@@ -37,5 +36,4 @@ Thou hast done well; let words of evil note
 Be far from thy lips: give not ill fancies speech.
 Thou hast delivered all the land of Argos;
 Sawn off with one sword-sweep two dragon-heads.
-%% FLAG: p. 114 (pdf 123) Everyman diff: 1924 "" vs Everyman "Iroo" [Everyman-extra]
 

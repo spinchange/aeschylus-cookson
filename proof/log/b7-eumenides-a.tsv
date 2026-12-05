@@ -1,0 +1,23 @@
+play	page	before	after	reason
+07-eumenides	120	%% FLAG feast;	(flag removed; print reads "feast;")	flag-resolved
+07-eumenides	123	Acd yet all this is trampled in the dust;	Acd yet ... (kept, %% misprint comment)	flag-resolved
+07-eumenides	124	Rouse her and her!	Rouse her—and her!	ocr
+07-eumenides	124	o’er-run! (flag)	o’er-run!	flag-resolved
+07-eumenides	125	They must engross, ... come of age, They will have all!	split into two lines (second indented 4)	layout
+07-eumenides	127	Thou art, I say not	Thou art,—I say not	ocr
+07-eumenides	127	hus-band? (flag)	husband?	flag-resolved
+07-eumenides	128	tenour / abridgement flags	kept as printed, flags removed	flag-resolved
+07-eumenides	130	There, there, there.	There,—there,—there.	ocr
+07-eumenides	130	damned souls (flag)	damnèd souls	flag-resolved
+07-eumenides	131	I am bid....	I am bid (+ %% comment)	ocr
+07-eumenides	131	Apollo / judgement flags	kept as printed, flags removed	flag-resolved
+07-eumenides	132	Like him, to cloak up	Like _him_, to cloak up	italic
+07-eumenides	133	fane flag	kept as printed, flag removed	flag-resolved
+07-eumenides	135	slacken / Judgement flags	kept as printed, flags removed	flag-resolved
+07-eumenides	135	Sundered ... sink of Hell And sunless gulfs forlorn,	split into two lines (second indented 4)	layout
+07-eumenides	136	amongst flag	kept as printed, flag removed	flag-resolved
+07-eumenides	137	he ‘sdeigned	he ’sdeigned	ocr
+07-eumenides	137	wor-shipful (flag)	worshipful (turnover joined)	flag-resolved
+07-eumenides	137	oath. flag	flag removed	flag-resolved
+07-eumenides	138	Whate’er flag	flag removed	flag-resolved
+07-eumenides	139	tenour flag	flag removed	flag-resolved

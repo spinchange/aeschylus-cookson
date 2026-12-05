@@ -1,5 +1,5 @@
 @page 77
-‘Husband from wedded wife? ‘Oh, not from her,
+‘Husband from wedded wife?’ Oh, not from her,
 Not from my mother; I should want for that
 A tongue of brass; I have no form of prayer
 To pour these offerings on my father’s grave.
@@ -19,7 +19,6 @@ Know you a better way acquaint me with it.
 
 @speaker CHORUS
 Awful as altar is thy father’s tomb;
-%% FLAG: p. 77 (pdf 86) Everyman diff: 1924 "thy" vs Everyman "they" [similar-word]
 And at thy bidding I will speak my mind.
 
 @speaker ELECTRA
@@ -29,13 +28,13 @@ Speak by that awe thou ow’st his sepulchre.
 Pour on; but ask good things for all leal souls.
 
 @speaker ELECTRA
-  Which of my friends be they? how shall I name them?
+Which of my friends be they? how shall I name them?
 
 @speaker CHORUS
 Thyself, and, after, all that hate Aegisthus.
 
 @speaker ELECTRA
-  Then shall I offer prayer for thee and me?
+Then shall I offer prayer for thee and me?
 
 @speaker CHORUS
 I see thy heart instructs thee how to pray.

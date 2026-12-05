@@ -4,7 +4,6 @@ Will take my tidings with a greedy ear.
 
 @speaker CHORUS
 How did she bid him come,—in what array?
-%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "K" [Everyman-extra]
 
 @speaker NURSE
 How? Say’t again: I do not understand thee.
@@ -43,6 +42,5 @@ Safe in Heaven’s Hands is all that touches Heaven.
 @speaker NURSE
 Well, I will suffer ye to have it so;
 And by the bounty of God may all end well.
-%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "CHORAL HyMN" [Everyman-extra]
 @dir [Exit Nurse.
 

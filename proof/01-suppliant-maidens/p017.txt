@@ -16,11 +16,10 @@ Hath fallen on ye?
 Calamity is as a ruffling breeze
 That glances through a thousand shifting forms;
 Nor is there anywhere on earth a place
-Where thou could ‘st point and say, ‘Here sorrow’s wing
-%% FLAG: WS/OCR p. 17: odd spacing/punctuation "d ‘st" in WS text (stray hyphen or space?); check against scan (artefact)
+Where thou could’st point and say, ‘Here sorrow’s wing
 Keeps darkly constant to its native hue.’
 For which of us in fancy ever dreamed
-Of this unlocked for flight; or that a ship
+Of this unlooked for flight; or that a ship
 Whereon we sailed should touch this Argive strand
 Wherewith we had affinity of old;
 Or that in distant Egypt wedlock scorned,

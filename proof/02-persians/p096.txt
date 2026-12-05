@@ -8,18 +8,18 @@ O Fate, how endless is the train of sorrow
 That entereth my soul! But there’s no pang
 That gnaws with keener tooth than picturing
 My son, his royal person clothed wtih shame
-%% FLAG: misprint kept as printed: "wtih" (WS corrects to "with"), p. 96
+%% misprint as printed: "wtih" for "with", p. 96
 And trappings of dishonour. I will hence
 And take me handsome robes and make essay
 To meet him. In the hour of evil fortune
-We’ll not be false to all we hold! most dear.
+We’ll not be false to all we hold most dear.
 
 @dir [Exit QUEEN.
 
 @speaker CHORUS
 All of earth’s fullness was ours, all the spacious
   Amplitude life yields or law can uphold,
-When the unvanquished, the grief less, all-gracious,
+When the unvanquished, the griefless, all-gracious,
   Godlike Darius ruled Persia of old.
 
 Glory of conquest and gift of good order

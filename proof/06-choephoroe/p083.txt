@@ -9,8 +9,7 @@ For our dear kin are our most mortal foes.
 
 @speaker CHORUS
 Thou darling of thy father’s house; sole hope
-Of saving seed, watered with many tears! many.
-%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "many." vs Everyman "" [1924-extra]
+Of saving seed, watered with many tears!
 Now show thy mettle; win back thine own home.
 
 @speaker ELECTRA
@@ -28,14 +27,10 @@ And Zeus, the greatest of the trinity.
 Zeus, Zeus, be perfect witness of these woes.
 Lo, the young eagles desolate: their sire
 Dead in the tight-drawn knot, the twisted spire
-%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "spire" vs Everyman "coils" [different-word]
 Of a fell viperess. Orphans are we
 And faint, unfed; unable for the prey
 Our father took and to our eyrie bear—
-%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "bear" vs Everyman "bare" [similar-word]
 So stand I in thy sight; so standeth she,
-%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "standeth" vs Everyman "" [1924-extra]
-%% FLAG: p. 83 (pdf 92) Everyman diff: 1924 "" vs Everyman "stands," [Everyman-extra]
 The sad Electra; fatherless children both;
 And either’s home is outcast homelessness.
 The young of him, Thy sacrificial priest,

@@ -14,7 +14,7 @@ Now is thine oracle come to the fountain-head
 Of bitter Truth. As God lives, I would swear
 Great oaths to that cursed Spirit, Whose ghostly tread
 Haunteth the House of Pleistenes, to bear
-%% FLAG: p. 66 (pdf 75) Everyman diff: 1924 "Pleistenes," vs Everyman "Pleisthenes," [similar-word]
+%% print reads "Pleistenes" here, "Pleisthenes" on p. 67; kept
 What’s past endurance, and take heart of grace
 To pluck these rooted sorrows from my mind,
 Would he avaunt, and harry some other race

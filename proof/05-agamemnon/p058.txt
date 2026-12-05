@@ -1,15 +1,12 @@
 @page 58
 @speaker CHORUS (5)
 Yes, for, while we are trifling with the time,
-%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "trifling" vs Everyman "triflng" [similar-word]
 Procrastination the armed heel of Crime
 Treads under; neither doth their sword-hand sleep!
-%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "hand" vs Everyman "hard" [similar-word]
 
 @speaker CHORUS (6)
 My wit is out: who dares the dangerous leap
 Let him advise.
-%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "" vs Everyman "Ta" [Everyman-extra]
 
 @speaker CHORUS (7)
             Ay, truly; that’s well said;
@@ -27,20 +24,16 @@ Better lie down in death than stoop so low!
 Death is not half so curst as tyranny.
 
 @speaker CHORUS (10)
-Here’s too much haste; because we heard a
-%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "Here’s" vs Everyman "10. Here ’s" [phrase]
-  cry
+Here’s too much haste; because we heard a cry
 Are we to argue that the king is slain?
 
 @speaker CHORUS (11)
-You’re in the right on’t! Give not wrath the
-  rein
+You’re in the right on’t! Give not wrath the rein
 Until thou hast assurance of the deed.
 Hasard surmise and certitude are twain.
-%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "Hasard" vs Everyman "Hazard" [similar-word]
+%% print reads "Hasard" (misprint or archaic spelling kept)
 
 @speaker CHORUS (12)
 Why, then as most would have it let’s proceed:
 And, first, ere fears to acted folly run,
 We’ll know what hath befallen Atreus’ son.
-%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "" vs Everyman "The scene opens and discloses CLY TAEMNESTRA Standing ... of AGAMEMNON and CASSANDRA. [15 words]" [Everyman-extra]

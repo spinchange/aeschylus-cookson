@@ -3,14 +3,12 @@
 Son, I was there; she was so shook with dreams
 And terrors of the night, her wicked heart
 So scared, she tremblingly despatched these cups.
-%% FLAG: p. 94 (pdf 103) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar-word]
-%% FLAG: p. 94 (pdf 103) Everyman diff: 1924 "" vs Everyman "K" [Everyman-extra]
 
 @speaker ORESTES
 Told she her dream?
 
 @speaker CHORUS
-        She did; ‘Methought ‘she cried
+        She did; ‘Methought’ she cried
 ‘I was delivered of a viper!’
 
 @speaker ORESTES

@@ -6,7 +6,6 @@
 Injurious hags, ye make of no account
 High Hera’s nuptial bond and Zeus’ troth-plight:
 Cypris the tenour of your pleading scoffs,
-%% FLAG: p. 128 (pdf 137) Everyman diff: 1924 "tenour" vs Everyman "tenor" [similar-word]
 That gives to men the dearest joys flesh knows.
 The marriage-bed a parcel is of Fate,
 Hedged by a holier law than all oaths else.
@@ -25,7 +24,6 @@ Pursue him then and multiply thy travail.
 
 @speaker CHORUS
 Breathe no abridgement of my majesty.
-%% FLAG: p. 128 (pdf 137) Everyman diff: 1924 "abridgement" vs Everyman "abridgment" [similar-word]
 
 @speaker APOLLO
 Nay, were it tendered me I’d none of it.

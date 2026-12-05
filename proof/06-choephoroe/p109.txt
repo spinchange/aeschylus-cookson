@@ -1,7 +1,6 @@
 @page 109
 My breast; be tender to it; thy soft gums
 Did in thy drowze so often drink its milk.
-%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "drowze" vs Everyman "drowse" [similar-word]
 
 @speaker ORESTES
 Pylades, what now? Shall I be tender to her?
@@ -23,7 +22,6 @@ I nursed thee; I would fain grow old with thee!
 
 @speaker ORESTES
 What? Kill my father and make thy home with me!
-%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "Kill" vs Everyman "Kiil" [similar-word]
 
 @speaker CLYTAEMNESTRA
 Destiny, dear child, was partner in my guilt.

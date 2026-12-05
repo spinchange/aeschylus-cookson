@@ -14,8 +14,7 @@ Fretted of Argive chivalry the flower.
 But when was mooted to the Chiefs a way
 To work a calm more dread than tempest is,
 And clarion-voiced the Prophet in that day
-Thundered, unpityingly—“Artemis”
-%% FLAG: p. 10 (pdf 19) a lone quote mark in the text layer was attached to this line; check image
+Thundered, unpityingly—“Artemis”—
 The Atreidæ with their sceptres smote the earth,
 Nor could keep back their tears; and thus in birth
 

@@ -12,11 +12,9 @@ King, my king, how shall I weep for thee?
       What shall my fond heart say?
 Thou liest in spider’s web-work; gaspingly
 In hideous death, the fleet life ebbs away!
-%% FLAG: p. 64 (pdf 73) Everyman diff: 1924 "fleet" vs Everyman "ficet" [different-word]
       Woe, woe, that thou shouldst bow thy head
       On this unkingly bed!
 By dagger-hand despatched and treason’s felony!
-%% FLAG: p. 64 (pdf 73) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar-word]
 
 @speaker CLYTAEMNESTRA
 Is he guile-free?

@@ -16,14 +16,13 @@ Wherefore hast brought me here! Ah, well I know
 I am to follow whither he must go.
 
 @speaker CHORUS
-Thou art crazed, on gusts of God-sent mad-ness borne!
-%% FLAG: p. 48 (pdf 57) Everyman diff: 1924 "mad ness" vs Everyman "madness" [hyphenation-1924]
+Thou art crazed, on gusts of God-sent madness borne!
 Thyself the theme of thy sad esctasy!
-%% FLAG: p. 48 (pdf 57) Everyman diff: 1924 "esctasy!" vs Everyman "ecstasy!" [similar-word]
+%% print has misprint "esctasy" (for ecstasy); kept as printed
 There is nor law nor measure in thy strain;
 Like the brown nightingale that still doth mourn,
 As if song sought but could not find relief;
-‘Itys—Itys’ a never-ending cry,
+‘Itys—Itys’—a never-ending cry,
 Her life of sorrow telling o’er again
 In her undying bower of fadeless grief.
 

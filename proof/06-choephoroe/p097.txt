@@ -1,7 +1,8 @@
 @page 97
 Is that a fetch of thought beyond thy wing?
 Learn of the plot that ill-starred Thestias fired,
-And her own child’s untimely death conspired, Casting into the flame
+And her own child’s untimely death conspired,
+    Casting into the flame
 The rusty brand, of his nativity
 Prime comrade and coeval, numbering
 His minutes, from that hour when with a cry
@@ -29,7 +30,6 @@ These dark imaginings of woman’s wit
 Whose mien the foe with darkness smit,
       The majesty of war.
 Bright shines the hearth were no fierce passions throng
-%% FLAG: p. 97 (pdf 106) Everyman diff: 1924 "were" vs Everyman "where" [similar-word]
 And woman’s valour when she shrinks from wrong.
 
 So in the roll of antique time

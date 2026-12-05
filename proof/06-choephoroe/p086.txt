@@ -11,7 +11,6 @@ A hunter is, that rallies to the trail
 
 @speaker ORESTES
 Harken then, father, our lament,
-%% FLAG: p. 86 (pdf 95) Everyman diff: 1924 "Harken" vs Everyman "Hearken" [similar-word]
 While at thy mounded tomb our salt tears flow;
 An alternating song, of sad concent,
 Dirged by thy children; suppliants that crave
@@ -21,7 +20,8 @@ What’s here of good? Where’s aught that is not woe?
 And is not Doom the master of us all?
 
 @speaker CHORUS
-But God can touch the broken strings To melody divine;
+But God can touch the broken strings
+  To melody divine;
 And for this unrejoicing round,
 The burden of sepulchral ground,
 In the high banquet-hall of kings

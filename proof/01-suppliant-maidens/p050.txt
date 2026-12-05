@@ -20,7 +20,6 @@ And dost thou serve them with dishonour?
 
 @speaker HERALD
                                       I
-%% FLAG: WS/OCR p. 50: WS "I" / OCR "-" (ws-extra)
 Pay worship to the Gods of mighty Nile.
 
 @speaker KING

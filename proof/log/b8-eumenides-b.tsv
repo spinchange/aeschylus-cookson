@@ -1,0 +1,44 @@
+play	page	before	after	reason
+eumenides	140	%% FLAG: p. 140 (pdf 149) Everyman diff: 1924 "bootless" vs Everyman "boctless" [similar-word] /	(flag removed)	flag-resolved
+eumenides	140	the comely /       Mean and just.	the comely Mean and just.	layout
+eumenides	141	the Prodigal; But he that doth possess	the Prodigal; /     But he that doth possess	layout
+eumenides	141	master-stroke of all; Honour, ye sons of men,	master-stroke of all; /     Honour, ye sons of men,	layout
+eumenides	141	stranger in /       your hall.	stranger in your hall.	layout
+eumenides	142	%% FLAG: p. 142 (pdf 151) Everyman diff: 1924 "unchartered" vs Everyman "uncharted" [similar-word] /	(flag removed)	flag-resolved
+eumenides	142	%% FLAG: p. 142 (pdf 151) Everyman diff: 1924 "synod" vs Everyman "synods" [similar-word] /	(flag removed)	flag-resolved
+eumenides	142	%% FLAG: p. 142 (pdf 151) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word] /	(flag removed)	flag-resolved
+eumenides	143	And’tis	And ’tis	ocr
+eumenides	143	ye crow too / soon.	ye crow too soon.	layout
+eumenides	143	didst take her / life?	didst take her life?	layout
+eumenides	143	answer,--with	answer,—with	ocr
+eumenides	143	admonish-ment? / %% FLAG: p. 143 (pdf 152) Everyman diff: 1924 "admonish ment?" vs Everyman "admonishment" [hyphenation-1924] /	admonishment? /	flag-resolved
+eumenides	143	thine own / mother?	thine own mother?	layout
+eumenides	143	change thy / tune.	change thy tune.	layout
+eumenides	144	from his / grave.	from his grave.	layout
+eumenides	144	put trust in / ghosts!	put trust in ghosts!	layout
+eumenides	144	%% FLAG: p. 144 (pdf 153) Everyman diff: 1924 "two fold" vs Everyman "twofold" [hyphenation-1924] /	(flag removed)	flag-resolved
+eumenides	144	tell the / court.	tell the court.	layout
+eumenides	144	struck down my / father.	struck down my father.	layout
+eumenides	144	bloody / death.	bloody death.	layout
+eumenides	144	pro-nounce, / %% FLAG: p. 144 (pdf 153) Everyman diff: 1924 "pro nounce," vs Everyman "pronounce," [hyphenation-1924] /	pronounce, /	flag-resolved
+eumenides	146	%% FLAG: p. 146 (pdf 155) Everyman diff: 1924 "here" vs Everyman "there" [similar-word] /	(flag removed)	flag-resolved
+eumenides	147	And how / shall I do right by you?	And how shall I do right by you?	layout
+eumenides	147	(To Apollo and Orestes)	_(To Apollo and Orestes)_	italic
+eumenides	147	%% FLAG: p. 147 (pdf 156) Everyman diff: 1924 "Aegeus’" vs Everyman "Aegus’" [similar-word] /	(flag removed)	flag-resolved
+eumenides	148	%% FLAG: p. 148 (pdf 157) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word] /	(flag removed)	flag-resolved
+eumenides	149	%% FLAG: p. 149 (pdf 158) Everyman diff: 1924 "judgement;" vs Everyman "judgment;" [similar-word] /	(flag removed)	flag-resolved
+eumenides	149	%% FLAG: p. 149 (pdf 158) Everyman diff: 1924 "despatch;" vs Everyman "dispatch;" [similar-word] /	(flag removed)	flag-resolved
+eumenides	150	%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word] /	(flag removed)	flag-resolved
+eumenides	150	%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "o’er looked" vs Everyman "o’erlooked" [hyphenation-1924] /	(flag removed)	flag-resolved
+eumenides	150	‘not guilty ‘of	‘not guilty’ of	ocr
+eumenides	150	the barbed spear. / %% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "barbed" vs Everyman "barbéd" [similar-word] /	the barbèd spear. /	flag-resolved
+eumenides	150	%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "victory" vs Everyman "" [1924-extra] /	(flag removed)	flag-resolved
+eumenides	150	%% FLAG: p. 150 (pdf 159) Everyman diff: 1924 "" vs Everyman "victory!" [Everyman-extra] /	(flag removed)	flag-resolved
+eumenides	152	ridden the /     old laws down, ye have reft	ridden the old laws down, ye have reft	layout
+eumenides	152	%% FLAG: p. 152 (pdf 161) Everyman diff: 1924 "Or" vs Everyman "Of" [different-word] /	(flag removed)	flag-resolved
+eumenides	153	Pain, pain, pain,—	Pain,—pain,—pain,—	ocr
+eumenides	154	scoffed at, be	scoffed at,—be	ocr
+eumenides	154	Pain, pain, pain, /	Pain,—pain,—pain, /	ocr
+eumenides	157	wombed wealth, God-sealed, / %% FLAG: p. 157 (pdf 166) Everyman diff: 1924 "wombed" vs Everyman "wombéd" [similar-word] /	wombèd wealth, God-sealed, /	flag-resolved
+eumenides	159	Pallas’ rock-built	Pallas’ rock-built	layout
+eumenides	149	%% FLAG judgement (x2)	(flag removed)	flag-resolved

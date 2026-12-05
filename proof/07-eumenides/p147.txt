@@ -8,8 +8,7 @@ We have shot every arrow from our bow;
 Nothing remains but to abide the event.
 
 @speaker ATHENA
-Surely. (To Apollo and Orestes) And how
-shall I do right by you?
+Surely. _(To Apollo and Orestes)_ And how shall I do right by you?
 
 @speaker APOLLO
 Ye have heard what ye have heard: think on your oaths;
@@ -19,7 +18,6 @@ Carry to the urn the verdict of your hearts.
 Ye men of Athens, hear my law; ye judges
 That try this cause, the first for man’s blood shed.
 Henceforth to Aegeus’ congregated host
-%% FLAG: p. 147 (pdf 156) Everyman diff: 1924 "Aegeus’" vs Everyman "Aegus’" [similar-word]
 This Court shall be an ordinance for ever;
 This Hill of Ares, once a place of arms
 Where leaguering Amazons pitched their tents, what time

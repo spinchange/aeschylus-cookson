@@ -1,7 +1,6 @@
 @page 108
 Doth she? Fore God, her neck is for the knife;
 Yea, by the hand of Judgement she must fall!
-%% FLAG: p. 108 (pdf 117) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]
 @dir Enter Clytæmnestra.
 
 @speaker CLYTAEMNESTRA
@@ -16,18 +15,17 @@ Are to perish even as we slaughtered him,
 Tricked and betrayed! Bring me a battle-axe!
 We’ll know if we mount high or fall full low;
 I touch the bound and bourn of all my woe.
-%% FLAG: p. 108 (pdf 117) Everyman diff: 1924 "" vs Everyman "of AEGISTHUS" [Everyman-extra]
 @dir Enter Orestes, Pylades with him.
 
 @speaker ORESTES
 I am come to fetch thee; thy fellow hath his fill.
 
 @speaker CLYTAEMNESTRA
-Oh, my dear’st love, Aegisthus,—dead -dead—dead!
+Oh,—my dear’st love,—Aegisthus,—dead—dead—dead!
 
 @speaker ORESTES
 Thou lov’st him? Good! Then thou shalt lie with him
 In’s grave; there thy false heart can never betray him.
 
 @speaker CLYTAEMNESTRA
-Oh, hold thy hand! My child,—my babe -look here!
+Oh, hold thy hand! My child,—my babe—look here!

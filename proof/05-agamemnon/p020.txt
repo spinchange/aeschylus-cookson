@@ -8,7 +8,7 @@ For them that mourn a grievous weight,
 All in a clay-cold jar so civilly inurned.
 
 And they mourn them, and praise them; and sadly one saith,
-          “Ah, what a soldier was this!
+      “Ah, what a soldier was this!
         And he died nobly, dealing death”;
         And ever a mutter of surly breath—
           “For a woman that was not his.”
@@ -30,7 +30,6 @@ It falls, as with loud thunder leaps the levin.
 Something remains behind of dark, adverse
       And night-involved, and I
       Listen forbodingly;
-%% FLAG: p. 20 (pdf 29) Everyman diff: 1924 "forbodingly;" vs Everyman "forebodingly;" [similar-word]
       And in this black, unquiet mood
       I call to mind, men deep in blood
 Shall not live out their days, hid from the sight of Heaven.

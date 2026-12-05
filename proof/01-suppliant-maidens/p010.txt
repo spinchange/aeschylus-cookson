@@ -24,8 +24,7 @@ Which of these Gods shall I next invoke?
 The trident of the Isthmian King.
 
 @speaker DANAUS
-%% FLAG: misprint kept as printed: "Danaus" (WS corrects to "Chorus"), p. 10
-
+%% misprint as printed: second speaker "Danaus" here (Wikisource corrects to Chorus), p. 10
                             He gave
 Fair passage to our vessel: welcome fair
 May he accord on land.

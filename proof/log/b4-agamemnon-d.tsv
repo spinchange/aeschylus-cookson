@@ -1,0 +1,41 @@
+play	page	before	after	reason
+05-agamemnon	54	%% FLAG: p. 54 (pdf 63) Everyman diff: 1924 "starveling;" vs Everyman "strarveling;" [simi		flag-resolved
+05-agamemnon	54	  Another with damnation! Look, ’tis Apollo /   Strips off my godly robes! I am to him /   A spectacle, grinned on by friends and foes. /   They called me stroller, beggar, mountebank, /   Poor drab, poor half-dead starveling; evil names	Another with damnation! Look, ’tis Apollo / Strips off my godly robes! I am to him / A spectacle, grinned on by friends and foes. / They called me stroller, beggar, mountebank, / Poor drab, poor half-dead starveling; evil names	layout
+05-agamemnon	54	  The prophet who made me a prophetess	The prophet who made me a prophetess	layout
+05-agamemnon	54	%% FLAG: p. 54 (pdf 63) Everyman diff: 1924 "un venged;" vs Everyman "for nought;" [phrase		flag-resolved
+05-agamemnon	54	%% FLAG: p. 54 (pdf 63) Everyman diff: 1924 "judgement" vs Everyman "judgment" [similar-wo		flag-resolved
+05-agamemnon	54	  And, for my father’s altar, waits for me /   The block warm-reeking with the blood of him /   That’s butchered first! But we’ll not die un-venged; /   We too shall have our champion, the child /   For mother’s murder born and sire’s revenge. /   A fugitive, a wandering outlaw, he, /   To crown this fatal pyramid of woe, /   Shall surely come! The Gods have sworn an oath /   His father’s curse shall bring him back again! /   Why do I shrink? Why do I wail? Since I /   Have seen what hath befallen Ilium, /   And Ilium’s captors come to this bad end, /   By the judgement of the Gods, I will go in	And, for my father’s altar, waits for me / The block warm-reeking with the blood of him / That’s butchered first! But we’ll not die un-venged; / We too shall have our champion, the child / For mother’s murder born and sire’s revenge. / A fugitive, a wandering outlaw, he, / To crown this fatal pyramid of woe, / Shall surely come! The Gods have sworn an oath / His father’s curse shall bring him back again! / Why do I shrink? Why do I wail? Since I / Have seen what hath befallen Ilium, / And Ilium’s captors come to this bad end, / By the judgement of the Gods, I will go in	layout
+05-agamemnon	54	  Pray God that I may get a mortal stroke, /   Without a struggle, dying easily;	Pray God that I may get a mortal stroke, / Without a struggle, dying easily;	layout
+05-agamemnon	54	  Most wise, thou hast discoursed at length; but if /   Thou hast indeed foreknowledge of thy death, /   How canst thou walk as boldly to the grave /   As goes to the altar the God-driven ox?	Most wise, thou hast discoursed at length; but if / Thou hast indeed foreknowledge of thy death, / How canst thou walk as boldly to the grave / As goes to the altar the God-driven ox?	layout
+05-agamemnon	56	%% FLAG: p. 56 (pdf 65) Everyman diff: 1924 "I’ll" vs Everyman "IU" [different-word]		flag-resolved
+05-agamemnon	56	%% FLAG: p. 56 (pdf 65) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar		flag-resolved
+05-agamemnon	56	%% FLAG: p. 56 (pdf 65) Everyman diff: 1924 "Ay," vs Everyman "Ah," [different-word]		flag-resolved
+05-agamemnon	57	%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "ifr" [Everyman-extra]		flag-resolved
+05-agamemnon	57	%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "Ph" [Everyman-extra]		flag-resolved
+05-agamemnon	57	%% FLAG: p. 57 (pdf 66) Everyman diff: 1924 "" vs Everyman "Sh," [Everyman-extra]		flag-resolved
+05-agamemnon	58	%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "trifling" vs Everyman "triflng" [similar-word		flag-resolved
+05-agamemnon	58	%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "hand" vs Everyman "hard" [similar-word]		flag-resolved
+05-agamemnon	58	%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "" vs Everyman "Ta" [Everyman-extra]		flag-resolved
+05-agamemnon	58	%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "Here’s" vs Everyman "10. Here ’s" [phrase]		flag-resolved
+05-agamemnon	58	Here’s too much haste; because we heard a /   cry	Here’s too much haste; because we heard a cry	layout
+05-agamemnon	58	You’re in the right on’t! Give not wrath the /   rein	You’re in the right on’t! Give not wrath the rein	layout
+05-agamemnon	58	%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "Hasard" vs Everyman "Hazard" [similar-word]		flag-resolved
+05-agamemnon	58		%% print reads "Hasard" (misprint or archaic spelling kept)	other
+05-agamemnon	58	%% FLAG: p. 58 (pdf 67) Everyman diff: 1924 "" vs Everyman "The scene opens and discloses 		flag-resolved
+05-agamemnon	60	%% FLAG: p. 60 (pdf 69) Everyman diff: 1924 "shall" vs Everyman "shail" [similar-word]		flag-resolved
+05-agamemnon	61	%% FLAG: p. 61 (pdf 70) Everyman diff: 1924 "tenour" vs Everyman "tenor" [similar-word]		flag-resolved
+05-agamemnon	61	How ’tis with him; and she, that like the swan	How ’tis with _him_; and she, that like the swan	italic
+05-agamemnon	62	Thou didst raise up two Queens, and give the /   twain	Thou didst raise up two Queens, and give the twain	layout
+05-agamemnon	63	%% FLAG: p. 63 (pdf 72) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar		flag-resolved
+05-agamemnon	64	%% FLAG: p. 64 (pdf 73) Everyman diff: 1924 "fleet" vs Everyman "ficet" [different-word]		flag-resolved
+05-agamemnon	64	%% FLAG: p. 64 (pdf 73) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar		flag-resolved
+05-agamemnon	65	Oh, who will bury him, dirge him to his rest? Wilt thou sing his death-song,	Oh, who will bury him, dirge him to his rest? /   Wilt thou sing his death-song,	layout
+05-agamemnon	65	The hero’s praise, with passionate weeping knolled Over his low grave-mound!	The hero’s praise, with passionate weeping knolled /   Over his low grave-mound!	layout
+05-agamemnon	65	So taunt meets taunt; but Judgment Is bitter hard to gain.	So taunt meets taunt; but Judgment /   Is bitter hard to gain.	layout
+05-agamemnon	66	%% FLAG: p. 66 (pdf 75) Everyman diff: 1924 "Pleistenes," vs Everyman "Pleisthenes," [simi		flag-resolved
+05-agamemnon	66		%% print reads "Pleistenes" here, "Pleisthenes" on p. 67; kept	other
+05-agamemnon	67	%% FLAG: p. 67 (pdf 76) Everyman diff: 1924 "bear" vs Everyman "bore" [different-word]		flag-resolved
+05-agamemnon	67	%% FLAG: p. 67 (pdf 76) Everyman diff: 1924 "stitchery;" vs Everyman "stichery" [similar-w		flag-resolved
+05-agamemnon	68	%% FLAG: p. 68 (pdf 77) Everyman diff: 1924 "You" vs Everyman "Yon" [different-word]		flag-resolved
+05-agamemnon	69	%% FLAG: p. 69 (pdf 78) Everyman diff: 1924 "to" vs Everyman "is" [different-word]		flag-resolved
+05-agamemnon	70	%% FLAG: p. 70 (pdf 79) Everyman diff: 1924 "" vs Everyman "*y P ka ree a E ee E ... 7 at)		flag-resolved

@@ -32,10 +32,9 @@ When they demand us of thee.
 Grave matters, that envisage dangerous war.
 
 @speaker CHORUS
-Yet Justice champions these that fight for her.
-%% FLAG: WS/OCR p. 18: WS "that fight" / OCR "mai tight" (block)
+Yet Justice champions those that fight for her.
 
 @speaker KING
 If I had had my share in these events
-From the beginning—
+From the beginning——
 

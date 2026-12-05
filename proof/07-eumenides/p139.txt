@@ -20,7 +20,6 @@ Justice’ sworn helpers and oath-bounden aids.
 The prime in worth I’ll choose from out my sons
 And come, and well and truly try the cause
 By the unswerving tenour of their troth.
-%% FLAG: p. 139 (pdf 148) Everyman diff: 1924 "tenour" vs Everyman "tenor" [similar-word]
 @dir Exit.
 
 @speaker CHORUS

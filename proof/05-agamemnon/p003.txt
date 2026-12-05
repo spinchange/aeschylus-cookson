@@ -1,6 +1,6 @@
 @page 3
 
-@scene Argos: The Atreida’s Palace.
+@scene Argos: The Atreidæ’s Palace.
 
 @speaker WATCHMAN
 I have made suit to Heaven for release

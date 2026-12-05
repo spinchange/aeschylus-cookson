@@ -1,6 +1,5 @@
 @page 211
 Finally, let him fling my form
-%% FLAG: WS/OCR p. 211: WS "fling" / OCR "flings" (word)
 Down whirling gulfs, the central storm
     Of being; let me lie
 Plunged in the black Tartarean gloom;
@@ -35,4 +34,3 @@ At treachery my gorge doth rise:—
 @speaker HERMES
 Only,—with ruin on your track,—
 Rail not at fortune: but look back
-%% FLAG: WS/OCR p. 211: WS "but" / OCR "l-)ut l-)ut" (block)

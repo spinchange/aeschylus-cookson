@@ -4,7 +4,7 @@ No Son of Heaven would deign to pasture ye!
 
 @speaker CHORUS
 Now listen to our answer, King Apollo!
-Thou art, I say not the abettor of this,—
+Thou art,—I say not the abettor of this,—
 But the sole Doer; Thou and only Thou.
 
 @speaker APOLLO
@@ -43,6 +43,5 @@ We harry mother-murderers from men’s
 homes.
 
 @speaker APOLLO
-What do ye to a wife that kills her hus-band?
-%% FLAG: p. 127 (pdf 136) Everyman diff: 1924 "hus band?" vs Everyman "husband" [hyphenation-1924]
+What do ye to a wife that kills her husband?
 

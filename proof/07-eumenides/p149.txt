@@ -16,12 +16,10 @@ It hath no power to hurt thine adversaries.
 @speaker CHORUS
 Since Thy hot youth o’er-rides our ancientry
 I wait on judgement; doubtful yet to launch
-%% FLAG: p. 149 (pdf 158) Everyman diff: 1924 "judgement;" vs Everyman "judgment;" [similar-word]
 My indignation ’gainst the State of Athens.
 
 @speaker ATHENA
 It shall be mine, if judgement hang in poise,
-%% FLAG: p. 149 (pdf 158) Everyman diff: 1924 "judgement" vs Everyman "judgment" [similar-word]
 To cast this counter that Orestes live.
 Mother is none that gave my Godhead life;
 I am the male’s; saving my never-wed
@@ -30,12 +28,10 @@ Therefore I rate not high a woman’s death
 That slew her lord, the master of her house.
 Orestes wins, yea, though the votes be paired.
 Come, Sirs, despatch; ye whose the office is
-%% FLAG: p. 149 (pdf 158) Everyman diff: 1924 "despatch;" vs Everyman "dispatch;" [similar-word]
 To make an end, empty me out the urns.
 
 @speaker ORESTES
 Phoebus Apollo, how will judgement go?
-%% FLAG: p. 149 (pdf 158) Everyman diff: 1924 "judgement" vs Everyman "judgment" [similar-word]
 
 @speaker CHORUS
 Swarth Night, my Mother, watchest Thou unseen?

@@ -27,7 +27,6 @@ Declare to me who chained thee in this gorge.
 
 @speaker PROMETHEUS
 The hest of Zeus, but ’twas Hephæstus’ hand.
-%% FLAG: WS/OCR p. 189: WS "The hest" / OCR "Tlie best" (block)
 
 @speaker IO
 But what transgression dost thou expiate?
@@ -36,7 +35,6 @@ But what transgression dost thou expiate?
 Let this suffice thee: thou shalt know no more.
 
 @speaker IO
-%% FLAG: WS/OCR p. 189: WS "IO" / OCR "Id." (word)
 Nay, but the end of my long wandering
 When shall it be? This too thou must declare.
 

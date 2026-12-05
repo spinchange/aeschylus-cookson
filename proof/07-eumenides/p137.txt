@@ -7,7 +7,7 @@ fashion.
 Is it in such wise ye beset yon man?
 
 @speaker CHORUS
-Yea; he ‘sdeigned not to shed his mother’s
+Yea; he ’sdeigned not to shed his mother’s
 blood.
 
 @speaker ATHENA
@@ -24,7 +24,6 @@ one.
 @speaker CHORUS
 He is not to be bound, he will not take
 an oath.
-%% FLAG: p. 137 (pdf 146) Everyman diff: 1924 "oath." vs Everyman "oeth." [similar-word]
 
 @speaker ATHENA
 Ye would seem just, yet work iniquity,
@@ -46,6 +45,5 @@ What? Would ye leave the issue in my
 hands?
 
 @speaker CHORUS
-Yea, for Thine own worth and Thy wor-shipful Sire.
-%% FLAG: p. 137 (pdf 146) Everyman diff: 1924 "wor shipful" vs Everyman "worshipful" [hyphenation-1924]
+Yea, for Thine own worth and Thy worshipful Sire.
 

@@ -14,7 +14,6 @@ The rub of doom, with many a fateful pass,
 Will hear his prayer; yea, heaven lays
 On all his friends the evil done,
       When in his hey-day chase, a madcap boy,
-%% FLAG: p. 18 (pdf 27) Everyman diff: 1924 "hey day" vs Everyman "heyday" [hyphenation-1924]
 He hunts the gaudy bird that shall his realm destroy.
 
       Such was Childe Paris when he came,
@@ -30,8 +29,6 @@ She took with her to Ilium,
 When she went lightly through the gate
 And broke the bond inviolate.
 And voices in the palace cried,
-
-@speaker CHORUS (1)
 “Woe’s thee, high house! My princes, woe!
 Thou deep-sunk bed, whose down doth show
 Where love-locked limbs lay side by side!”

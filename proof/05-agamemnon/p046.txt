@@ -14,8 +14,7 @@ A huntress-hound! Yea, and by all that’s ill,
 I fear this find will follow to a kill!
 
 @speaker CASSANDRA
-  I know it, by this wailing cry,
-%% FLAG: p. 46 (pdf 55) Everyman diff: 1924 "I" vs Everyman "J" [different-word]
+I know it, by this wailing cry,
 These shrieks of slaughtered infancy,
 Ta’en from their dam and roast with fire,
 Set in a dish, served up for their sire!

@@ -7,7 +7,7 @@ Your draughts not mixed with wine, abstemious cups;
 Your solemn midnight suppers I have roast
 At mine own hearth, when no God else is served.
 Acd yet all this is trampled in the dust;
-%% FLAG: p. 123 (pdf 132) Everyman diff: 1924 "Acd" vs Everyman "And" [different-word]
+%% misprint in print: "Acd" for "And"
 And he is fled, gone like a fleet-foot fawn,
 As lightsome leapt the toils, and laughs full loud.
 Give ear! For I have pled for soul, for life,

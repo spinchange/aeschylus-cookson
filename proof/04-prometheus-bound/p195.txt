@@ -11,7 +11,6 @@ Thou art not even in the overture
 And prelude of the song.
 
 @speaker IO
-%% FLAG: WS/OCR p. 195: WS "IO" / OCR "-" (ws-extra)
                             Alas! Oh! Oh!
 
 @speaker PROMETHEUS

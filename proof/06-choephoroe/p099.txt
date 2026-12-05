@@ -16,15 +16,13 @@ For then nice manners need not overcast
 Frank speech; a man is to his brother man
 Open in converse, free without offence.
 
-Clytæmnestra appears at the Palace-door with Electra.
+@dir Clytæmnestra appears at the Palace-door with Electra.
 
 @speaker CLYTAEMNESTRA
-Sirs, what’s your will? Here is such entertain-ment
-%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "entertain ment" vs Everyman "entertainment" [hyphenation-1924]
+Sirs, what’s your will? Here is such entertainment
 As fits my house; warm baths, an easy couch
 For tired limbs, and looks of honest welcome.
 But if there’s graver business to despatch,
-%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "despatch, That’s" vs Everyman "dispatch, That ’s" [phrase]
 That’s men’s concern and they must hear of it.
 
 @speaker ORESTES
@@ -33,6 +31,5 @@ And on the road with mine own merchandise
 To Argos here, which is my journey’s end,
 A man to me unknown, as I to him,
 Met me, enquired my way and told me his;
-%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "enquired" vs Everyman "inquired" [similar-word]
 Strophius the Phocian, as appeared anon.
 ‘Sir’ quoth he, ‘since you are travelling to Argos,

@@ -1,0 +1,30 @@
+play	page	before	after	reason
+01	1	FLAG scene (OCR garbage)	(deleted; WS correct)	flag-resolved
+01	1	FLAG Danaides (OCR garbage)	(deleted; WS correct)	flag-resolved
+01	3	Child .she bore	Child she bore	flag-resolved
+01	7	loving- eye	loving eye	flag-resolved
+01	10	FLAG Danaus (sic)	misprint comment, stray blank line removed	flag-resolved
+01	12	living- voice	living voice	flag-resolved
+01	17	could ‘st	could’st	flag-resolved
+01	17	unlocked for flight	unlooked for flight	ocr
+01	18	Yet Justice champions these that fight	those that fight	flag-resolved
+01	18	From the beginning—	From the beginning——	other
+01	23	stand’ st by	stand’st by	ocr
+01	23	FLAG That (OCR garbage)	(deleted)	flag-resolved
+01	36	FLAG pity; (OCR garbage)	(deleted)	flag-resolved
+01	48	Mother Earth! O Father Zeus, I pray!	O Mother Earth! O Father Zeus, I pray!	flag-resolved
+01	50	FLAG I (OCR)	(deleted; I present in print)	flag-resolved
+01	52	FLAG ’Twill (OCR garbage)	(deleted)	flag-resolved
+02	58	boding- heart	boding heart	flag-resolved
+02	59	FLAG Or Thebes ({{sic}})	misprint comment (print has Or)	flag-resolved
+02	69	FLAG Nay, (OCR garbage)	(deleted)	flag-resolved
+02	69	FLAG vaded ({{sic}})	misprint comment; print has vaded	flag-resolved
+02	71	Salamis! thou execrable name!	O Salamis! thou execrable name!	flag-resolved
+02	74	FLAG (OCR garbage)	(deleted)	flag-resolved
+02	83	FLAG King’s (OCR garbage)	(deleted)	flag-resolved
+02	86	FLAG vailed ({{sic}})	comment: print reads vailed	flag-resolved
+02	91	FLAG Ill (OCR)	(deleted)	flag-resolved
+02	96	grief less	griefless	ocr
+02	96	hold! most dear	hold most dear	ocr
+02	96	FLAG wtih	misprint comment (print has wtih)	flag-resolved
+02	97	FLAG waves (OCR)	(deleted)	flag-resolved

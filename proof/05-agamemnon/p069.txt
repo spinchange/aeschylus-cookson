@@ -19,7 +19,6 @@ Far for this fray.
 @speaker AEGISTHUS
                 As God’s my judge,
         My sword to yours, I fear not death, not I.
-%% FLAG: p. 69 (pdf 78) Everyman diff: 1924 "to" vs Everyman "is" [different-word]
 
 @speaker CHORUS
 Not? Then we take the omen, thou shalt die!

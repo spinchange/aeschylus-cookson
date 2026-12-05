@@ -12,7 +12,7 @@ Make this fault good and follow to his fall!
 @dir She rushes out.
 
 @speaker CHORUS LEADER
-Rouse all! Rouse her and her! And I’ll rouse thee!
+Rouse all! Rouse her—and her! And I’ll rouse thee!
 Sleep’st? Get thee up! Shake off the shackling sleep!
 Let’s see if we have jeopardied our chase!
 
@@ -43,7 +43,6 @@ Let’s see if we have jeopardied our chase!
 @speaker CHORUS (2)
           Our ancientry
           Thy youth hath o’er-run!
-%% FLAG: p. 124 (pdf 133) Everyman diff: 1924 "o’er run!" vs Everyman "o’errun! 3." [phrase]
 
 @speaker CHORUS (3)
           The suitor finds grace

@@ -14,7 +14,7 @@ Leapt tower and wall, and lapped a bellyful
 Of tyrant blood.
 
               So have I opened me
-Unto the Gods. And yet I call your words
+Unto the Gods.—And yet I call your words
 To mind; your counsel squares with my own thoughts.
 How rare it is in nature, when a man
 Can spare his friend, if he stands well with Fortune,
@@ -27,7 +27,6 @@ That which I speak; I am too well acquaint
 With friendship’s glass, the reflex of a shadow;
 I mean my professed friends. There was not one
 Except Odysseus, the most loth to sail,
-%% FLAG: p. 35 (pdf 44) Everyman diff: 1924 "loth" vs Everyman "loath" [similar-word]
 That like a horse of mettle pulled his weight,
 And whether he be dead or alive, God knows.
 Enough of this. We purpose presently

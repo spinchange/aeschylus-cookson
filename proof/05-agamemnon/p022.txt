@@ -7,7 +7,7 @@ And droughty dust, mire’s twin-born sister, tells
 He hath a voice; his message he’ll not vent
 In flame, with smoke of fire from hill-top pines;
 But either cry aloud our joy’s increase,
-Or else but I am out of love with words
+Or else—but I am out of love with words
 That contradict our hopes. May this fair show
 Find fair addition; and, who wills not so,
 But for his country’s ruin maketh suit,
@@ -15,9 +15,8 @@ Of his misprision reap the bitter fruit.
 @dir Enter a Herald.
 
 @speaker HERALD
-O parent earth! SweetArgos! Past are the years,
-%% FLAG: p. 22 (pdf 31) Everyman diff: 1924 "SweetArgos!" vs Everyman "Sweet Argos!" [run-together-1924]
-Ten weary years—dawn breaks and I am home.
+O parent earth! Sweet Argos! Past are the years,
+Ten weary years—dawn breaks—and I am home.
 Some hopes have parted since, but this hope holds.
 I never thought to have in this Argive earth
 A fathom of ground to be my wished-for grave.
@@ -30,7 +29,6 @@ Kingly Apollo! Greetings to the Twelve
 Great Gathering-Gods! To Hermes, my Defence,
 Herald of Heaven whom earthly heralds worship.
 Heroes, whose blessing help our setting forth,
-%% FLAG: p. 22 (pdf 31) Everyman diff: 1924 "help" vs Everyman "holp" [similar-word]
 Receive these remnant ranks, the spear hath spared!
 And you, high house of kings, halls ever dear,
 Majestic thrones, Godheads the sun salutes,

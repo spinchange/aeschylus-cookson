@@ -1,0 +1,27 @@
+play	page	before	after	reason
+05-agamemnon	20	      “Ah, what a soldier was this! (10 spaces)	6 spaces	layout
+05-agamemnon	20	%% FLAG forbodingly	(removed; print reads "forbodingly")	flag-resolved
+05-agamemnon	21	@speaker CHORUS (1)-(3) stanza lines indents (4/0/4/4)	0/2/0/2 per print	layout
+05-agamemnon	22	Or else but I am out of love with words	Or else—but I am out of love with words	ocr
+05-agamemnon	22	O parent earth! SweetArgos!	O parent earth! Sweet Argos!	flag-resolved
+05-agamemnon	22	Ten weary years—dawn breaks and I am home.	Ten weary years—dawn breaks—and I am home.	ocr
+05-agamemnon	22	%% FLAG help	(removed; print reads "help")	flag-resolved
+05-agamemnon	23	%% FLAG I’ll / Coo	(removed; print reads I’ll)	flag-resolved
+05-agamemnon	23	withtears + FLAG	kept "withtears", FLAG replaced by misprint comment	flag-resolved
+05-agamemnon	24	And we lay hard with all our miseries,	And we lay hard—with all our miseries,	ocr
+05-agamemnon	25	  To be the glory of their temples old.”	“To be the glory of their temples old.”	ocr
+05-agamemnon	25	%% FLAG extol	(removed; print reads "extol")	flag-resolved
+05-agamemnon	26	Cold steel in blood.
+@dir [Exit.	Cold steel in blood. _[Exit._ (same printed line)	direction
+05-agamemnon	26	%% FLAG Rased / despatch	(removed; print reads Rased, despatch)	flag-resolved
+05-agamemnon	28	smote the
+      Achæans?	smote the Achæans?	layout
+05-agamemnon	28	%% FLAG or / H	(removed; print reads "or")	flag-resolved
+05-agamemnon	29	%% FLAG Ay / bear	(removed; print reads "Ay", "bear")	flag-resolved
+05-agamemnon	33	‘Fore God	’Fore God	ocr
+05-agamemnon	34	I said, a madman grips.”	I said, “a madman grips.”	ocr
+05-agamemnon	34	heroes’ blood?	heroes’ blood?”	ocr
+05-agamemnon	34	    “Grief, thou wast welcome	  “Grief, thou wast welcome	layout
+05-agamemnon	34	%% FLAG lone quote	(removed; quotes restored per print)	flag-resolved
+05-agamemnon	35	Unto the Gods. And yet	Unto the Gods.—And yet	ocr
+05-agamemnon	35	%% FLAG loth	(removed; print reads "loth")	flag-resolved

@@ -1,7 +1,6 @@
 @page 93
 @speaker ELECTRA
 Wilt not lift up thy well-beloved head?
-%% FLAG: p. 93 (pdf 102) Everyman diff: 1924 "beloved" vs Everyman "belovéd" [similar-word]
 
 @speaker ORESTES
 Bid Justice rise and battle for thine own;

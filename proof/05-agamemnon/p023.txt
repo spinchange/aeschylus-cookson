@@ -25,8 +25,6 @@ Joy to thee, herald of the Achæan host!
 @speaker HERALD
 My joy is at the full; now let me die;
 I’ll not complain to the Gods, death comes too soon.
-%% FLAG: p. 23 (pdf 32) Everyman diff: 1924 "I’ll" vs Everyman "I Il" [phrase]
-%% FLAG: p. 23 (pdf 32) Everyman diff: 1924 "" vs Everyman "Coo" [Everyman-extra]
 
 @speaker CHORUS
 I see how ’tis with thee: love of thy land
@@ -34,7 +32,7 @@ Proved a sore exerciser of thy heart.
 
 @speaker HERALD
 So sore, that now mine eyes are wet withtears
-%% FLAG: p. 23 (pdf 32) Everyman diff: 1924 "withtears" vs Everyman "with tears" [run-together-1924]
+%% misprint in print: "withtears" (one word), kept
 In joy’s revulsion.
 
 @speaker CHORUS

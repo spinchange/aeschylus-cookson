@@ -1,11 +1,9 @@
 @page 135
   And the strong limbs quake and reel,
 And the stride of the runner shall slacken full slow
-%% FLAG: p. 135 (pdf 144) Everyman diff: 1924 "shall slacken" vs Everyman "slackens" [phrase]
 When I trample him down to the night of woe!
 
 Ay, Judgement may be stayed,
-%% FLAG: p. 135 (pdf 144) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]
     But it will come!
 Skilled craftsmen are we at our trade,
     Perfect in masterdom!
@@ -15,7 +13,8 @@ To Man implacable, much wooed,
     But hardly won!
 Jealous of honours indefeasible,
 Though by the Gods held in despite and scorn,
-Sundered from them by the great sink of Hell And sunless gulfs forlorn,
+Sundered from them by the great sink of Hell
+    And sunless gulfs forlorn,
 Where who hath eyes, and who hath none
 Grope in one twilight over scraes and scars,
 And evil are the ways and dusky set the stars.

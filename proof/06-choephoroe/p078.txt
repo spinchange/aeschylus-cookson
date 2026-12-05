@@ -12,11 +12,9 @@ Mindful of them that did the deed of blood,—
 
 @speaker ELECTRA
 What then? pray on and I’ll pray after thee.
-%% FLAG: p. 78 (pdf 87) Everyman diff: 1924 "I’ll" vs Everyman "PI" [different-word]
 
 @speaker CHORUS
-Ask that on them, carnal or ghostly,come—
-%% FLAG: p. 78 (pdf 87) Everyman diff: 1924 "ghostly,come" vs Everyman "ghostly, come" [run-together-1924]
+Ask that on them, carnal or ghostly, come—
 
 @speaker ELECTRA
   Doomster or doom’s executant?

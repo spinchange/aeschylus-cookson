@@ -1,7 +1,6 @@
 @page 7
 Zeus’ daughter, vowed to maidenhead,
-Look with a loving- eye on me,
-%% FLAG: WS/OCR p. 7: odd spacing/punctuation "g- e" in WS text (stray hyphen or space?); check against scan (artefact)
+Look with a loving eye on me,
 That would keep chaste and pure as she,
 Whose virgin arm the arrow sped
 And slew the Hunter in his lust

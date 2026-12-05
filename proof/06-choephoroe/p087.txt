@@ -1,11 +1,10 @@
 @page 87
 @speaker CHORUS
-  And in the Kingdom of the Dark,
+And in the Kingdom of the Dark,
 Welcome wert thou to souls that nobly died;
     A lord of majesty and mark,
         The cupbearer
-Of Hell’s vast Thrones; for while thou yet hadst
-      breath
+Of Hell’s vast Thrones; for while thou yet hadst breath
 Thou wast a King; and, in that Kingdom wide,
 Next them that the huge orb of Fate upbear,
     Their rod and sceptre Death!
@@ -23,8 +22,8 @@ And never ate the bread of sighing
 Nor tasted of this cup of Woe.
 
 @speaker CHORUS
-Thy tongue, child, tells of things more worth Than any weight of gold,
-%% FLAG: p. 87 (pdf 96) Everyman diff: 1924 "tongue," vs Everyman "tongve," [similar-word]
+Thy tongue, child, tells of things more worth
+    Than any weight of gold,
     Or aught of fabled bliss that’s told
 Of that far bourne beyond the bright North Star.
 So may’st thou range in fancy uncontrolled;
@@ -38,4 +37,3 @@ Yea, and by this the children’s cause is won.
 @speaker ORESTES
 Oh, ’twas fledged, that word, it clave
 The dull ear that sleeps in the grave.
-%% FLAG: p. 87 (pdf 96) Everyman diff: 1924 "dull" vs Everyman "duil" [similar-word]

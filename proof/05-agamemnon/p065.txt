@@ -11,12 +11,14 @@ Oh, Earth, Earth, Earth! Would God I had lain dead,
   Deep in thy mould,
 Ere on his silver-sided pallet-bed
   I saw my lord lie cold!
-Oh, who will bury him, dirge him to his rest? Wilt thou sing his death-song,
+Oh, who will bury him, dirge him to his rest?
+  Wilt thou sing his death-song,
 Murderess of thine own man; wail and beat breast
   For thy most grievous wrong?
 Mock his great spirit with such comfort cold?
   Oh, for a voice to sound
-The hero’s praise, with passionate weeping knolled Over his low grave-mound!
+The hero’s praise, with passionate weeping knolled
+  Over his low grave-mound!
 
 @speaker CLYTAEMNESTRA
 Let that alone; it matters not to thee:
@@ -29,6 +31,7 @@ Shall come; and fling her arms about his neck,
 And greet her loving father with a kiss.
 
 @speaker CHORUS
-So taunt meets taunt; but Judgment Is bitter hard to gain.
+So taunt meets taunt; but Judgment
+  Is bitter hard to gain.
 Now spoiled is the despoiler,
   Now is the slayer slain.

@@ -31,7 +31,7 @@ Thou seest what eyes scarce bear to look upon!
 
 @speaker KRATOS
 I see this fellow getting his deserts!
-%% FLAG: Wikisource marks a misprint ({{sic}}) at this word; kept as transcribed, p. 165
+%% misprint as printed: print has "deserts" (Wikisource {{sic}}; "deserts" is the printed word)
 But strap him with a belt about his ribs.
 
 @speaker HEPHAESTUS

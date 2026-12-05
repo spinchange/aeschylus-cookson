@@ -2,7 +2,6 @@
 @speaker NURSE
 Why, I am bidden by my lady run
 And fetch Aegisthus; she’ll have this confirmed;
-%% FLAG: p. 102 (pdf 111) Everyman diff: 1924 "she’ll" vs Everyman "she °l" [phrase]
 And man to man before it has time to cool
 They are to piece it out. Among her slaves
 She wears a knitted brow, but in her eyes
@@ -14,7 +13,6 @@ How will his spirit dance for joy.
                 Heigh-ho!
 %% indent capped at 8 em (print: about 13 em)
 Sorrows bygone, ill with worse ill confounding,
-%% FLAG: p. 102 (pdf 111) Everyman diff: 1924 "bygone," vs Everyman "begone," [similar-word]
 The long, sick agonies of Atreus’ line,
 Did, in the coming of them, wring my heart.
 But none of them were half so grievous-heavy,

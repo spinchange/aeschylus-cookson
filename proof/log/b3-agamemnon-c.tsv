@@ -1,0 +1,39 @@
+play	page	before	after	reason
+05-agamemnon	40	@dir He descends from his chariot.	(blank line before)	layout
+05-agamemnon	41	@dir Agamemnon and Clytæmnestra enter the Palace.	(blank line before)	layout
+05-agamemnon	43	@dir Shall come to no man’s call.	  Shall come to no man’s call.	direction
+05-agamemnon	43	@dir Enter Clytæmnestra.	(blank before)	layout
+05-agamemnon	43	@speaker CLYTAEMNESTRA (duplicate)		speaker
+05-agamemnon	43	  But the blood of life once shed	But the blood of life once shed	layout
+05-agamemnon	43	  Shall come to no man’s call.	Shall come to no man’s call.	layout
+05-agamemnon	43	  He that could raise the dead	He that could raise the dead	layout
+05-agamemnon	43	    And the flocking Shadows all,	  And the flocking Shadows all,	layout
+05-agamemnon	43	  Did not Zeus stop his breath	Did not Zeus stop his breath	layout
+05-agamemnon	43	    And bring him to his pause,	  And bring him to his pause,	layout
+05-agamemnon	43	  Lest who would heal the wound of death	Lest who would heal the wound of death	layout
+05-agamemnon	43	    Strike at Eternal Laws?	  Strike at Eternal Laws?	layout
+05-agamemnon	43	  Oh, we are straitened sore;	Oh, we are straitened sore;	layout
+05-agamemnon	43	    If by strict rule dispensed,	  If by strict rule dispensed,	layout
+05-agamemnon	43	  Jealous of less or more,	Jealous of less or more,	layout
+05-agamemnon	43	    Heaven’s liberties be fenced,	  Heaven’s liberties be fenced,	layout
+05-agamemnon	43	  What wish dare mortal frame?	What wish dare mortal frame?	layout
+05-agamemnon	43	    Else had my hot heart flung	  Else had my hot heart flung	layout
+05-agamemnon	43	  All out, and put to shame	All out, and put to shame	layout
+05-agamemnon	43	    This inexpressive tongue.	  This inexpressive tongue.	layout
+05-agamemnon	43	  Now I’ve no hope to unwind	Now I’ve no hope to unwind	layout
+05-agamemnon	43	    The clew of Heart’s desire;	  The clew of Heart’s desire;	layout
+05-agamemnon	43	  To think is pain when thought is blind,	To think is pain when thought is blind,	layout
+05-agamemnon	43	    The smoke of a soul on fire.	  The smoke of a soul on fire.	layout
+05-agamemnon	44	%% FLAG: p. 44 (pdf 53) Everyman diff: 1924 "waggon" vs Everyman "wagon" [similar-word]		flag-resolved
+05-agamemnon	44	%% FLAG: p. 44 (pdf 53) Everyman diff: 1924 "waggon" vs Everyman "wagon" [similar-word]		flag-resolved
+05-agamemnon	46	%% FLAG: p. 46 (pdf 55) Everyman diff: 1924 "I" vs Everyman "J" [different-word]		flag-resolved
+05-agamemnon	46	  I know it, by this wailing cry,	I know it, by this wailing cry,	layout
+05-agamemnon	48	Thou art crazed, on gusts of God-sent mad-ness borne!	Thou art crazed, on gusts of God-sent madness borne!	ocr
+05-agamemnon	48	%% FLAG: p. 48 (pdf 57) Everyman diff: 1924 "mad ness" vs Everyman "madness" [hyphenation-1924]		flag-resolved
+05-agamemnon	48	%% FLAG: p. 48 (pdf 57) Everyman diff: 1924 "esctasy!" vs Everyman "ecstasy!" [similar-word]	%% print has misprint "esctasy"; kept	flag-resolved
+05-agamemnon	48	‘Itys—Itys’ a never-ending cry,	‘Itys—Itys’—a never-ending cry,	ocr
+05-agamemnon	49	I come—I come-—for me the net is spread.	I come—I come—for me the net is spread.	ocr
+05-agamemnon	49	%% FLAG: p. 49 (pdf 58) Everyman diff: 1924 "rased" vs Everyman "razed" [similar-word]	%% print "rased" kept	flag-resolved
+05-agamemnon	50	%% FLAG: p. 50 (pdf 59) Everyman diff: 1924 "assurance" vs Everyman "sssurance" [similar-word]		flag-resolved
+05-agamemnon	51	%% FLAG: p. 51 (pdf 60) Everyman diff: 1924 "pang the" vs Everyman "aces" [phrase]		flag-resolved
+05-agamemnon	52	Who is my master—oh, a slave am I!!	Who is my master—oh, a slave am I!	ocr

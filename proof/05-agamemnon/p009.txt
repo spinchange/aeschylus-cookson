@@ -1,9 +1,8 @@
 @page 9
 Tuned to the prophet’s bodeful tongue,
   Let your song sink and soar.
-Be Sorrow, Sorrow’s burden sung,
-  But crown Joy conqueror!
-%% FLAG: p. 9 (pdf 18) Everyman diff: 1924 "Joy" vs Everyman "Foy" [different-word]
+_Be Sorrow, Sorrow’s burden sung,_
+  _But crown Joy conqueror!_
 
 Zeus—whosoe’er He be, Whose state excels
 All language syllables,
@@ -30,8 +29,7 @@ Of Knowledge. At the heart remembered Pain,
 As of a wound that bleeds, waketh in sleep.
 Though we reject her, Wisdom finds a road.
 Then ’tis a gift untenderly bestowed
-By Throned Spirits that austerely reign.
-%% FLAG: p. 9 (pdf 18) Everyman diff: 1924 "Throned" vs Everyman "Thronéd" [similar-word]
+By Thronèd Spirits that austerely reign.
 
 So with the Elder Captain of the power
 Achæan in that hour;

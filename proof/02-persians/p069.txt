@@ -1,7 +1,6 @@
 @page 69
 @speaker CHORUS
                                   Nay,
-%% FLAG: WS/OCR p. 69: WS "Nay," / OCR "^^y" (word)
 Darius’ armament this kingless folk
 For all its splendour and its numbers broke
 And utterly destroyed.
@@ -27,7 +26,7 @@ And thou, O land of Persia, receipt
 Of affluent wealth, how much and how great glory
 Hath perished at a blow! Of Persian men
 The flower is fall’n and vaded! Woe is me!
-%% FLAG: Wikisource marks a misprint ({{sic}}) at this word; kept as transcribed, p. 69
+%% misprint as printed: "vaded" (print), p. 69
 Ill is it to be the bearer of bad tidings,
 And yet, for hard necessity constrains,
 I am to cloak up nothing, Persians—tell

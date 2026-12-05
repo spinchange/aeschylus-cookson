@@ -4,12 +4,10 @@
 “Wroth with her Father’s wingèd hounds,
   “That shed the trembler’s blood,
 
-“Poor doe, that limped with wombed young:
-%% FLAG: p. 8 (pdf 17) Everyman diff: 1924 "wombed" vs Everyman "wombéd" [similar-word]
+“Poor doe, that limped with wombèd young:
   “That meat she doth abhor.
-“Be Sorrow, Sorrow’s burden sung,
-  “But crown Joy conqueror!
-%% FLAG: p. 8 (pdf 17) Everyman diff: 1924 "Joy" vs Everyman "Foy" [different-word]
+“_Be Sorrow, Sorrow’s burden sung,_
+  “_But crown Joy conqueror!_
 
 “Fair One, as thy love can bless
 “Little whelps as weak as dew

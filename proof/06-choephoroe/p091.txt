@@ -3,7 +3,8 @@
 And I with heavy heart and streaming eyes!
 
 @speaker CHORUS
-And all our many voices sound as one! Rise, oh, rise,
+And all our many voices sound as one!
+    Rise, oh, rise,
     And feel the sun:
 Be with us ’gainst the common enemy of all!
 
@@ -12,10 +13,10 @@ Plea shall encounter Plea, Power grapple Power!
 
 @speaker ELECTRA
 The righteous cause, ye Gods, judge righteously!
-%% FLAG: p. 91 (pdf 100) Everyman diff: 1924 "righteously!" vs Everyman "righzeously!" [similar-word]
 
 @speaker CHORUS
-I listen, and I shudder while ye pray: Destiny
+I listen, and I shudder while ye pray:
+    Destiny
     Abides alway,
 But prayer can hasten on the inevitable hour!
 

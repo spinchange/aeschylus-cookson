@@ -22,7 +22,6 @@ In hideous death the fleet life ebbs away.
       Woe, woe, that thou should’st bow thy head
       On this unkingly bed,
 By dagger-hand despatched and treason’s felony!
-%% FLAG: p. 63 (pdf 72) Everyman diff: 1924 "despatched" vs Everyman "dispatched" [similar-word]
 
 @speaker CLYTAEMNESTRA
 Nay, sink thy proud boast;

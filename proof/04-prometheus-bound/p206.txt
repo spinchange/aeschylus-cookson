@@ -2,7 +2,6 @@
 @speaker PROMETHEUS
 A very solemn piece of insolence
 Spoken like an underling of the Gods! Ye are young!
-%% FLAG: WS/OCR p. 206: WS "underling" / OCR "underlings" (word)
 Ye are young! New come to power! And ye suppose
 Your towered citadel Calamity
 Can never enter! Ah, and have not I
@@ -20,6 +19,7 @@ In nothing wiser for thy questionings.
 
 @speaker HERMES
 This is that former stubborness of thine
+%% misprint as printed: "stubborness"
 That brought thee hither to foul anchorage.
 
 @speaker PROMETHEUS
@@ -37,5 +37,4 @@ With insolence. How else should it be answered?
 @speaker HERMES
 Surely;—and, being in trouble, it is plain
 You revel in your plight.
-%% FLAG: WS/OCR p. 206: WS "revel" / OCR "re\el" (word)
 

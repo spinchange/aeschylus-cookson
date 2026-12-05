@@ -10,7 +10,6 @@ Mount, Agamemnon’s wife, starlike from sleep,
 Ascend, and wake the palace with thy rouse!
 For by this fiery courier Ilium
 Is taken! Heigh! but I will trip it first!
-%% FLAG: p. 4 (pdf 13) Everyman diff: 1924 "Heigh!" vs Everyman "MHeigh!" [similar-word]
 This is king’s luck, but it shall vantage me!
 This bully brand hath thrown me sixes three!
 
@@ -21,13 +20,12 @@ Hath trampled on my tongue. And yet these walls
 Could tell a plain tale. Give me a man that knows,
 And I’ll discourse with him; else am I mute
 And all my memory oblivion.
-@dir Exit. Enter Chorus.
+@dir Exit.—Enter Chorus.
 
 @speaker CHORUS
 Nine years have fled on Time’s eternal wings
 And now the tenth is well nigh flown,
 Since the Atreidæ, of this two-fold throne,
-%% FLAG: p. 4 (pdf 13) Everyman diff: 1924 "two fold" vs Everyman "twofold" [hyphenation-1924]
 By grace of God, the double-sceptred kings—
 Prince Menelaus, Priam’s adversary,
 

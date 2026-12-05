@@ -1,6 +1,5 @@
 @page 44
 Step from thy waggon then and be not proud.
-%% FLAG: p. 44 (pdf 53) Everyman diff: 1924 "waggon" vs Everyman "wagon" [similar-word]
 Alcmena’s son, thou know’st, was sold for a price
 And did endure to eat slave’s barley-bread.
 He that must call Wealth lord may bless his stars
@@ -23,7 +22,6 @@ To take my meaning?
           Lady, ’twere best submit;
 She offers all that thy extremity
 Gives room to hope for: leave thy waggon-throne,
-%% FLAG: p. 44 (pdf 53) Everyman diff: 1924 "waggon" vs Everyman "wagon" [similar-word]
 And follow her, poor princess.
 
 @speaker CLYTAEMNESTRA

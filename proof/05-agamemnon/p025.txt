@@ -19,10 +19,9 @@ And the wide earth flying on wings of Fame,
 Well may we make our boast, “Takers of Troy,
 “Hard won, but won at last, the Argive power
 “To the Gods of Hellas nailed these trophies up
-  To be the glory of their temples old.”
+“To be the glory of their temples old.”
 Then shall men hear, and sing our country’s laud
 And her great captains’, and extol the grace
-%% FLAG: p. 25 (pdf 34) Everyman diff: 1924 "extol" vs Everyman "extrol" [similar-word]
 Of Zeus that wrought these things. Sir, I have done.
 
 @speaker CHORUS

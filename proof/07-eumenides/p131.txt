@@ -1,5 +1,6 @@
 @page 131
-And when refrain. But on this theme I am bid....
+And when refrain. But on this theme I am bid
+%% print shows "bid" followed by specks that may be stray marks; four dots in the text layer judged OCR noise
 By a most wise Preceptor ope my lips.
 The blood from off this hand fades, fallen on sleep;
 The spot of mother-murder is washed white;
@@ -22,7 +23,6 @@ And from this sore distress redeem my soul.
 
 @speaker CHORUS
 Maugre Apollo and Athena’s might
-%% FLAG: p. 131 (pdf 140) Everyman diff: 1924 "Apollo" vs Everyman "Apoilo" [similar-word]
 Thou goest to perdition, derelict
 And damned; no place for joy in thy lost soul;
 A calf bled white for fiends to munch, a shadow.
@@ -36,5 +36,4 @@ Come, dance and song, in linkèd round!
 We’ll make these groaning chanters sound
     Our governance over Man!
 No parley! Give us judgement swift!
-%% FLAG: p. 131 (pdf 140) Everyman diff: 1924 "judgement" vs Everyman "judgment" [similar-word]
 We vex not in our wrath who spread

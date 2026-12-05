@@ -22,7 +22,6 @@ Doth like a straining vessel breast
 And when will Zeus, the strong Godhead,
 Grasp the bolt with grapplings dread
 To cleave their climbing crests amain?
-%% FLAG: p. 88 (pdf 97) Everyman diff: 1924 "" vs Everyman "Cia AESCHYLUS: PLAYS" [Everyman-extra]
 May firm affiance keep our land;
 I sue for nothing at God’s hand
 But that after oppression long
@@ -33,7 +32,7 @@ Throned in the darkness of the dead!
 @speaker CHORUS
 It is the Law; when man’s blood falls
     Man’s blood shall pay full cess:
-With ‘Haro! Haro! ‘Murder calls
+With ‘Haro! Haro!’ Murder calls
     God’s fell Erinyes,
 And in some late succeeding age
     For souls slain long ago

@@ -3,7 +3,6 @@ A woeful look. O Zeus, give me to venge
 My father’s murder, fight upon my side.
 Pylades, let’s withdraw; I would fain know
 What may this woman’s supplication mean.
-%% FLAG: p. 74 (pdf 83) Everyman diff: 1924 "" vs Everyman "I0 [They withdraw, and the CHORUS enters in ... rectangle about the altar. [18 words]" [Everyman-extra]
 @dir They withdraw, and the Chorus enter, with Electra;
 
 @speaker CHORUS

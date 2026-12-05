@@ -20,7 +20,8 @@ Thou canst or may’st declare,
 Speak on, and be physician to my thought,
 Which oft is sick, and oft
 When Hope from these brave altars leaps aloft,
-Biddeth good-bye to Cark and Care.
+Biddeth good-bye to Cark. and Care.
+%% print misprint: "Cark. and Care" (stray full stop after Cark)
 
 Now am I minstrel and master
   Of music to chant the Lay

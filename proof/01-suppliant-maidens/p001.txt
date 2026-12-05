@@ -1,7 +1,5 @@
 @page 1
 @scene SCENE: _Argos. A hill rises in the foreground, and on the summit of it stand altars and statues of many gods_. ENTER _the fifty_ DANAIDES, _with their slave girls, and_ DANAUS.
-%% FLAG: WS/OCR p. 1: WS "SCENE:" / OCR "Cj3 Cjl tj3 ScEXE" (block)
-%% FLAG: WS/OCR p. 1: WS "DANAIDES, _with" / OCR "Daxaides, iffith" (block)
 
 @speaker CHORUS
 Zeus, the Suppliant’s God, be gracious to us,

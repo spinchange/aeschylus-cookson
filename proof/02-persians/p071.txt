@@ -10,8 +10,7 @@ All evil that their hearts devised they wrought!
 Mourn for the mighty host that they have brought to nought!
 
 @speaker MESSENGER
-%% FLAG: WS/OCR p. 71: WS "-" / OCR "O" (ocr-extra)
-Salamis! thou execrable name!
+O Salamis! thou execrable name!
 Athens! My spirit mourns remembering thee!
 
 @speaker CHORUS

@@ -14,8 +14,7 @@ Fortune shall throw a main and sweep the board;
   And we shall see her face and hear her cry;
 ‘Here will I make my home, to your fair house restored.’
 
-The scene discovers Orestes and Pylades standing over
-the dead bodies of Clytæmnestra and Aegisthus.
+@dir The scene discovers Orestes and Pylades standing over the dead bodies of Clytæmnestra and Aegisthus.
 
 @speaker ORESTES
 Behold the tyrants that oppressed your land,

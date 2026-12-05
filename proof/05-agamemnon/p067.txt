@@ -1,6 +1,5 @@
 @page 67
 Atreus, his sire, who here bear rule, because
-%% FLAG: p. 67 (pdf 76) Everyman diff: 1924 "bear" vs Everyman "bore" [different-word]
 His power was challenged, did his father’s son
 Thyestes, my dear father—dost thou mark me?
 Outlaw and ban from home and kingdom both.
@@ -24,7 +23,6 @@ Yea, kicking over board and banquet, cried,
 “So perish all the house of Pleisthenes!”
 And with that push great Agamemnon fell.
 My grudge in this employed some stitchery;
-%% FLAG: p. 67 (pdf 76) Everyman diff: 1924 "stitchery;" vs Everyman "stichery" [similar-word]
 I was my poor sire’s third son and sole hope;
 And he thrust me out with him; in cradle-clothes;
 But I grew up and Justice called me home.

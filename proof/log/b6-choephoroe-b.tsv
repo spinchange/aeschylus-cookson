@@ -1,0 +1,43 @@
+play	page	before	after	reason
+06-choephoroe	96	%% FLAG: p. 96 (pdf 105) Everyman diff: 1924 "truth" vs Everyman "troth" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	97	%% FLAG: p. 97 (pdf 106) Everyman diff: 1924 "were" vs Everyman "where" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	99	%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "entertain ment" vs Everyman "entertainment" [hyphenation-1924]	(deleted)	flag-resolved
+06-choephoroe	99	%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "despatch, That’s" vs Everyman "dispatch, That ’s" [phrase]	(deleted)	flag-resolved
+06-choephoroe	99	%% FLAG: p. 99 (pdf 108) Everyman diff: 1924 "enquired" vs Everyman "inquired" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	101	%% FLAG: p. 101 (pdf 110) Everyman diff: 1924 "fully" vs Everyman "full" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	102	%% FLAG: p. 102 (pdf 111) Everyman diff: 1924 "she’ll" vs Everyman "she °l" [phrase]	(deleted)	flag-resolved
+06-choephoroe	102	%% FLAG: p. 102 (pdf 111) Everyman diff: 1924 "bygone," vs Everyman "begone," [similar-word]	(deleted)	flag-resolved
+06-choephoroe	103	%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "K" [Everyman-extra]	(deleted)	flag-resolved
+06-choephoroe	103	%% FLAG: p. 103 (pdf 112) Everyman diff: 1924 "" vs Everyman "CHORAL HyMN" [Everyman-extra]	(deleted)	flag-resolved
+06-choephoroe	106	%% FLAG: p. 106 (pdf 115) Everyman diff: 1924 "Or" vs Everyman "Of" [different-word]	(deleted)	flag-resolved
+06-choephoroe	107	%% FLAG: p. 107 (pdf 116) Everyman diff: 1924 "heed" vs Everyman "need" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	108	%% FLAG: p. 108 (pdf 117) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	108	%% FLAG: p. 108 (pdf 117) Everyman diff: 1924 "" vs Everyman "of AEGISTHUS" [Everyman-extra]	(deleted)	flag-resolved
+06-choephoroe	109	%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "drowze" vs Everyman "drowse" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	109	%% FLAG: p. 109 (pdf 118) Everyman diff: 1924 "Kill" vs Everyman "Kiil" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	110	%% FLAG: p. 110 (pdf 119) Everyman diff: 1924 "ban dogs" vs Everyman "bandogs" [hyphenation-1924]	(deleted)	flag-resolved
+06-choephoroe	111	%% FLAG: p. 111 (pdf 120) Everyman diff: 1924 "Judgement" vs Everyman "Judgment" [similar-word]	(deleted)	flag-resolved
+06-choephoroe	114	%% FLAG: p. 114 (pdf 123) Everyman diff: 1924 "break neck" vs Everyman "breakneck" [hyphenation-1924]	(deleted)	flag-resolved
+06-choephoroe	114	%% FLAG: p. 114 (pdf 123) Everyman diff: 1924 "" vs Everyman "Iroo" [Everyman-extra]	(deleted)	flag-resolved
+06-choephoroe	96	country? ‘I	country? ’ I	ocr
+06-choephoroe	97	conspired, Casting into the flame	conspired,
+    Casting into the flame	layout
+06-choephoroe	99	entertain-ment	entertainment	ocr
+06-choephoroe	99	Clytæmnestra appears at the Palace-door with Electra.	@dir Clytæmnestra appears at the Palace-door with Electra.	direction
+06-choephoroe	101	@speaker IOI		speaker
+06-choephoroe	105	‘Yea ‘and ‘Nay’	‘Yea’ and ‘Nay’	ocr
+06-choephoroe	105	boon of a broken Curse.’	boon of a broken Curse.”	ocr
+06-choephoroe	105	Relax not, pause, repent not!	Relax not,—pause, repent not!	ocr
+06-choephoroe	108	Aegisthus,—dead -dead—dead!	Aegisthus,—dead—dead—dead!	ocr
+06-choephoroe	108	Oh, my dear’st love,	Oh,—my dear’st love,—	ocr
+06-choephoroe	108	my babe -look here!	my babe—look here!	ocr
+06-choephoroe	110	  Thou slay’st thyself	Thou slay’st thyself	layout
+06-choephoroe	110	  My father’s fate	My father’s fate	layout
+06-choephoroe	110	@dir Orestes drags in Clytemnestra	@dir Orestes drags in Clytæmnestra	ocr
+06-choephoroe	112	The scene discovers Orestes and Pylades standing over
+the dead bodies of Clytæmnestra and Aegisthus.	@dir The scene discovers Orestes and Pylades standing over the dead bodies of Clytæmnestra and Aegisthus.	direction
+06-choephoroe	113	handiwork;;	handiwork;	ocr
+06-choephoroe	113	sometime love, but	sometime love,—but	ocr
+06-choephoroe	113	With me, I’d liefer	With me,—I’d liefer	ocr
+06-choephoroe	114	Loxias ‘ground	Loxias’ ground	ocr
+06-choephoroe	114	if not, I sink	if not,—I sink	ocr

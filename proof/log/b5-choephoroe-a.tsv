@@ -1,0 +1,35 @@
+play	page	before	after	reason
+choephoroe	73	%% FLAG despatch	(deleted; print reads despatch)	flag-resolved
+choephoroe	74	%% FLAG (stage direction)	(deleted; direction already present)	flag-resolved
+choephoroe	75	And’tis against	And ’tis against	ocr
+choephoroe	76	%% FLAG strains	(deleted; print reads strains)	flag-resolved
+choephoroe	77	‘Husband from wedded wife? ‘Oh	‘Husband from wedded wife?’ Oh	ocr
+choephoroe	77	%% FLAG thy	(deleted; print reads thy)	flag-resolved
+choephoroe	77	  Which of my friends be they? / "  Then shall I offer	indent removed (speech opening, print has none)	layout
+choephoroe	78	ghostly,come	ghostly, come	ocr
+choephoroe	78	%% FLAG I’ll; %% FLAG ghostly,come	(deleted)	flag-resolved
+choephoroe	79	%% FLAG befal,	(deleted; print reads befal)	flag-resolved
+choephoroe	80	speech-opening lines indented 2	indent removed	layout
+choephoroe	80	%% FLAG (none substantive)	(deleted)	flag-resolved
+choephoroe	81	speech-opening lines indented 2	indent removed	layout
+choephoroe	81	%% FLAG Or	(deleted; print reads Or)	flag-resolved
+choephoroe	83	many tears! many.	many tears!	ocr
+choephoroe	83	%% FLAG x5 (many, spire, bear, standeth)	(deleted; print agrees with text)	flag-resolved
+choephoroe	84	%% FLAG rased	(deleted; print reads rased)	flag-resolved
+choephoroe	85	Well, should I hearken	Well,—should I hearken	ocr
+choephoroe	86	But God can touch the broken strings To melody divine;	two lines; second indented 2	layout
+choephoroe	86	%% FLAG Harken	(deleted; print reads Harken)	flag-resolved
+choephoroe	87	  And in the Kingdom of the Dark,	And in the Kingdom of the Dark,	layout
+choephoroe	87	thou yet hadst / breath	thou yet hadst breath (turnover joined)	layout
+choephoroe	87	more worth Than any weight of gold,	split into two lines	layout
+choephoroe	87	%% FLAG tongue, ; dull	(deleted)	flag-resolved
+choephoroe	88	‘Haro! Haro! ‘Murder	‘Haro! Haro!’ Murder	ocr
+choephoroe	88	%% FLAG (Everyman-extra)	(deleted)	flag-resolved
+choephoroe	89	thy cry of dole Fevers my heart; anon	split; second line indented 4	layout
+choephoroe	89	surging; Faster, faster, never ending;	split; second line indented 2	layout
+choephoroe	91	sound as one! Rise, oh, rise,	split into three lines	layout
+choephoroe	91	pray: Destiny	pray: / Destiny on own line	layout
+choephoroe	91	%% FLAG righteously	(deleted)	flag-resolved
+choephoroe	93	%% FLAG beloved	(deleted; print well-beloved)	flag-resolved
+choephoroe	94	‘Methought ‘she cried	‘Methought’ she cried	ocr
+choephoroe	94	%% FLAG despatched; Everyman-extra	(deleted)	flag-resolved

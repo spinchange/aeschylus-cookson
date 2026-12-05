@@ -1,5 +1,4 @@
 @page 101
-@speaker IOI
 Find full suppliance for the weary road.
 @dir (To Electra)
 Do you bestow him in the men’s guest-chambers,
@@ -15,7 +14,6 @@ Take counsel touching this calamity.
 @speaker CHORUS
 Content! Content! Oh, when shall we,
 Dear’st handmaidens, fully lustily
-%% FLAG: p. 101 (pdf 110) Everyman diff: 1924 "fully" vs Everyman "full" [similar-word]
 Orestes’ triumph-song resound?
 Majestic earth! Thou cliff high-shored,
 Whose shadow sleeps on the longships’ lord,

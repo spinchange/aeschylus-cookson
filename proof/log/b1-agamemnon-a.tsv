@@ -1,0 +1,23 @@
+play	page	before	after	reason
+05-agamemnon	3	@scene Argos: The Atreida’s Palace.	@scene Argos: The Atreidæ’s Palace.	ocr
+05-agamemnon	4	%% FLAG Heigh!	(deleted; print reads Heigh!)	flag-resolved
+05-agamemnon	4	%% FLAG two-fold	(deleted; print reads two-fold)	flag-resolved
+05-agamemnon	4	@dir Exit. Enter Chorus.	@dir Exit.—Enter Chorus.	direction
+05-agamemnon	5	Like eagles ‘scream	Like eagles’ scream	ocr
+05-agamemnon	5	There is no room	_There_ is no room	italic
+05-agamemnon	6	Cark and Care.	Cark. and Care. (print misprint, commented)	other
+05-agamemnon	7	Be Sorrow... Joy conqueror! (+FLAG)	italic refrain, flag deleted (Joy)	italic
+05-agamemnon	7	flag Joy	deleted	flag-resolved
+05-agamemnon	7	led the host to war	led the host to war.	ocr
+05-agamemnon	7	wrath-cloud’s lower “To dull with dark alloy	split into two lines	layout
+05-agamemnon	8	wombed young: (+FLAG)	wombèd young:	flag-resolved
+05-agamemnon	8	refrain+FLAG Joy	italic, flag deleted	italic
+05-agamemnon	9	refrain +FLAG Joy	italic, flag deleted	italic
+05-agamemnon	9	Throned (+FLAG)	Thronèd	flag-resolved
+05-agamemnon	10	unpityingly—“Artemis” (+FLAG)	unpityingly—“Artemis”—	flag-resolved
+05-agamemnon	14	flag dallying/dailying	deleted; print reads dallying	flag-resolved
+05-agamemnon	15	flag Tell/Teil	deleted; print reads Tell	flag-resolved
+05-agamemnon	17	“Zeus smote them”	“_Zeus smote them_”	italic
+05-agamemnon	17	  What list the Gods your lovely Sanctities?”	“What list the Gods your lovely Sanctities?”	layout
+05-agamemnon	18	flag hey-day	deleted; print reads hey-day	flag-resolved
+05-agamemnon	18	@speaker CHORUS (1)	(removed)	speaker

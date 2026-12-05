@@ -11,7 +11,6 @@ Such feeble physic as despair commends.
 Who reeleth then to the fatal blow
     Let him look not for redress,
 Nor bootless clamour “Justice, Ho!
-%% FLAG: p. 140 (pdf 149) Everyman diff: 1924 "bootless" vs Everyman "boctless" [similar-word]
     “Ho, the Throned Erinyes!”
 
 Fathers, mothers, let your loud
@@ -34,5 +33,4 @@ Nor tends her as a blessed birth,
 Thy fulsome breath to fan a tyrant’s lust;
     God doth to power advance,
     Though His wise governance
-Change with the shifting forms of things, the comely
-      Mean and just.
+Change with the shifting forms of things, the comely Mean and just.
