@@ -63,6 +63,14 @@ def load_corrections() -> list[dict]:
     return rows
 
 
+LIGATURES = str.maketrans({"æ": "ae", "Æ": "Ae", "œ": "oe", "Œ": "Oe"})
+
+
+def modernize(text: str) -> str:
+    """Display spelling: the printed æ/œ ligatures become ae/oe (text/ keeps the print)."""
+    return text.translate(LIGATURES)
+
+
 def apply_corrections(stem: str, text: str, rows: list[dict]) -> str:
     for r in (r for r in rows if r["play"] == stem):
         m = re.search(rf"^@page {r['page']}$", text, re.M)
@@ -224,7 +232,8 @@ def note_page(corrections: list[dict]) -> str:
         f'<p>{len(corrections)} obvious misprints have been corrected; they are listed under '
         '<a href="corrections.xhtml">Corrections</a> at the end of the book. Archaic words and '
         'spellings (<i>vaded</i>, <i>vailed</i>, <i>rased</i>, <i>despatch</i>, <i>tenour</i>) '
-        'are kept as printed.</p>'
+        'are kept as printed, but the ligatures æ and œ are written out as <i>ae</i> and '
+        '<i>oe</i> (Clytaemnestra, Oedipus).</p>'
         '</section>'), "frontmatter")
 
 
@@ -358,7 +367,7 @@ def build() -> Path:
             text = (TEXT / f"{stem}.txt").read_text(encoding="utf-8")
             if "%% FLAG" in text:
                 raise SystemExit(f"{stem}: unresolved %% FLAG lines; clear them first")
-            body, st = play_body(stem, title, apply_corrections(stem, text, corrections))
+            body, st = play_body(stem, title, modernize(apply_corrections(stem, text, corrections)))
             for k in totals:
                 totals[k] += st[k]
             pages.append((f"{stem}.xhtml", title, xhtml(title, body, "bodymatter"), True))
